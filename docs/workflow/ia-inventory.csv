@@ -1,308 +1,308 @@
 ﻿source_sheet,source_row,source_no,screen_id,category,depth_1,depth_2,depth_3,depth_4,page_type,native,webview,api,app,pc,mo,app_view,source_sha256
-TO-BE  FO_APPWEB,4,1.0,FO-CMM-A010000,공통,앱 실행,,,,Page,ㅇ,,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,5,2.0,FO-CMM-B020100,,헤더,알림 목록,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,6,3.0,FO-CMM-B020200,,,키워드 검색,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,7,4.0,FO-CMM-B020201,,,,사용처,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,8,5.0,FO-CMM-B020202,,,,이용권,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,9,6.0,FO-CMM-C000000,,플로팅 메뉴,,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,10,7.0,FO-CMM-D000000,,전체 보기,,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,11,8.0,FO-CMM-D010000,,,유튜브,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,12,9.0,FO-CMM-D020000,,,네이버 블로그,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,13,10.0,FO-CMM-D030000,,,카카오톡 채널,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,14,11.0,FO-CMM-D030000,,,인스타그램,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,15,,,,GNB,,,,,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,16,,,,Footer,,,,,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,17,12.0,FO-CMM-J010000,,네비게이션,뒤로가기 공통 처리,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,18,13.0,FO-CMM-K010000,,노티피케이션,알림 공통 처리,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,19,14.0,FO-CMM-I000000,,보안 위협 탐지 안내,,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,20,15.0,FO-CMM-F000000,,장애 대응 안내,,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,21,16.0,FO-CMM-F000000,,이메일 Form,,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,22,,FO-CMM-E000000,,오프라인 모드,,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,23,17.0,FO-MYP-A010900,앱설정,목록,기본화면,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,24,18.0,FO-MYP-A010600,,,다국어 설정,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,25,20.0,FO-CMM-G000000,,,앱 접근권한 안내,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,26,21.0,FO-CMM-H000000,,,앱 업데이트 안내,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,27,22.0,FO-MYP-A110000,,,사업자 정보,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,28,23.0,FO-MEM-A010000,회원/로그인,로그인-로그인 선택,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,29,24.0,FO-MEM-A010100,,,ID/비번 로그인,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,30,25.0,FO-MEM-A010200,,,생체인증 로그인,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,31,26.0,FO-MEM-A010300,,,SNS 토큰 인증,,,Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,32,27.0,FO-MEM-A010400,,,잠금 비밀번호 입력,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,33,28.0,FO-MEM-A020100,,아이디-비번 찾기,아이디 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,34,29.0,FO-MEM-A020200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,35,30.0,FO-MEM-A020201,,,,,ID 찾기 결과,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,36,31.0,FO-MEM-A030100,,,비밀번호 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,37,32.0,FO-MEM-A030200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,38,33.0,FO-MEM-A030201,,,,,새 비밀번호 입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,39,34.0,FO-MEM-A030202,,,,,비밀번호 변경완료,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,40,35.0,FO-MEM-B010000,,회원가입-회원 유형 선택,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,41,36.0,FO-MEM-B010100,,,"내국인, 외국인",본인인증 요청,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,42,37.0,FO-MEM-B010200,,,,본인인증 결과,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,43,38.0,FO-MEM-B010300,,,,로그인 방법 선택,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,44,39.0,FO-MEM-B010400,,,,ID/PW 설정하기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,45,40.0,FO-MEM-B010500,,,,약관 동의,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,46,41.0,FO-MEM-B010501,,,,,약관보기 상세,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,47,42.0,FO-MEM-B010600,,,,회원정보 추가입력,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,48,43.0,FO-MEM-B010700,,,,회원가입 완료,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,49,44.0,FO-MEM-B010800,,,,핀번호 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,50,45.0,FO-MEM-B020100,,,어린이 회원,보호자 결제 동의,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,51,46.0,FO-MEM-B020200,,,,보호자(법정 대리인) 동의,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,52,47.0,FO-MAI-A010000,메인,홈,기본화면,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,53,48.0,,,,팝업,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,54,49.0,,,,스플래시,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,55,50.0,,,,전체 보기,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,56,51.0,FO-MAI-A010000,,,회원가입 혜택,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,57,52.0,FO-MAI-A010100,,,개인화 서비스 안내,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,58,53.0,FO-MAI-A010200,,,GPS 감지 안내 (공항 내),,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,59,54.0,FO-MAI-A010300,,,GPS 감지 안내 (공항 외),,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,60,55.0,FO-MYP-A000000,마이페이지,마이페이지,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,61,56.0,FO-MYP-A010100,,,내 번호,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,62,57.0,FO-MYP-A010101,,,내 정보관리,간편 로그인 연결,생체인증,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,63,58.0,FO-MYP-A010102,,,,,간편비밀번호,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,64,59.0,FO-MYP-A010200,,,,회원정보 변경,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,65,60.0,FO-MYP-A010201,,,,,본인인증 정보 변경,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,66,61.0,FO-MYP-A010300,,,,비밀번호 변경,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,67,62.0,FO-MYP-A010400,,,,정보수신 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,68,63.0,FO-MYP-A010500,,,,기업회원 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,69,64.0,FO-MYP-A010700,,,,이용약관,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,70,65.0,FO-MYP-A010800,,,,개인정보처리방침,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,71,66.0,FO-MYP-A011000,,,,로그아웃,,function,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,72,67.0,FO-MYP-A011100,,,,회원탈퇴,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,73,68.0,FO-MYP-A020100,,,이용권,이용권 보관함,,Swipe View,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,74,69.0,FO-MYP-A020201,,,,사용내역,목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,75,70.0,FO-MYP-A020202,,,,,상세_카드 혜택용,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,76,71.0,FO-MYP-A020203,,,,,상세_구매/증정용,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,77,72.0,FO-MYP-A020300,,,,이용권 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,78,73.0,FO-MYP-A020301,,,,,QR/바코드 스캔,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,79,74.0,FO-MYP-A020400,,,,유효기간 연장,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,80,75.0,FO-MYP-A030100,,,내 카드,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,81,76.0,FO-MYP-A030200,,,,상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,82,77.0,FO-MYP-A030201,,,,,이용권 발급 내역,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,83,78.0,FO-MYP-A040101,,,내 주문관리,주문 내역,주문 목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,84,79.0,FO-MYP-A040102,,,,,주문 상세,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,85,80.0,FO-MYP-A040103,,,,,취소신청 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,86,81.0,FO-MYP-A040104,,,,,교환신청 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,87,82.0,FO-MYP-A040105,,,,,선물하기 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,88,83.0,FO-MYP-A040200,,,,취소/교환 내역,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,89,84.0,FO-MYP-A050100,,,내 활동관리,위시 리스트,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,90,85.0,FO-MYP-A050201,,,,내 리뷰,작성한 리뷰,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,91,86.0,FO-MYP-A050202,,,,,작성 가능한 리뷰,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,92,87.0,FO-MYP-A050301,,,,1:1문의,목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,93,88.0,FO-MYP-A050302,,,,,상세,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,94,89.0,FO-MYP-A050400,,,,참여 이벤트,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,95,90.0,FO-MYP-A060000,,,포인트 현황,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,96,91.0,FO-MYP-A070000,,,등급 혜택,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,97,92.0,FO-MYP-A080100,,,선물함,보낸 선물 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,98,93.0,FO-MYP-A080201,,,,,이용권,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,99,94.0,FO-MYP-A080202,,,,,보낸 선물 이력보기,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,100,95.0,FO-MYP-A080203,,,,,선물 취소,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,101,96.0,FO-MYP-A080200,,,,받은 선물 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,102,97.0,FO-MYP-A090101,,,내 쿠폰함,쿠폰 목록,할인 쿠폰,tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,103,98.0,FO-MYP-A090102,,,,,제휴사 쿠폰,tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,104,99.0,FO-MYP-A090200,,,,쿠폰 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,105,100.0,FO-MYP-A090201,,,,,QR code•Barcode scan,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,106,101.0,FO-MYP-A090300,,,,할인 쿠폰 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,107,102.0,FO-MYP-A090400,,,,제휴사 쿠폰 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,108,,FO-AIP-A010000,,,내 항공편 관리,항공편 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,109,,FO-AIP-A010100,,,,항공편 검색 결과,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,110,103.0,FO-MYP-A100100,,,,항공편 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,111,104.0,FO-MYP-A100200,,,,항공편 상세(항공편 등록 완료),,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,112,105.0,FO-PRD-C030304,,,더라운지 eSIM,eSIM 데이터 상세,데이터 그래프,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,113,106.0,FO-SCM-A010000,사용처,사용처 탐색,공항 라운지 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,114,107.0,FO-SCM-A010100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,115,108.0,FO-SCM-A010201,,,,라운지 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,116,109.0,FO-SCM-A010202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,117,110.0,FO-SCM-A020000,,,공항 F&B 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,118,111.0,FO-SCM-A020100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,119,112.0,FO-SCM-A020201,,,,다이닝 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,120,113.0,FO-SCM-A020202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,121,114.0,FO-SCM-A020301,,,,공항커피 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,122,115.0,FO-SCM-A020302,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,123,116.0,FO-SCM-A030000,,,공항 교통 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,124,117.0,FO-SCM-A030100,,,,사용처 탐색(교통),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,125,118.0,FO-SCM-A030200,,,,리무진 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,126,119.0,FO-SCM-A030300,,,,공항직통열차 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,127,120.0,FO-SCM-A040000,,,공항 편의 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,128,121.0,FO-SCM-A040100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,129,122.0,FO-SCM-A040201,,,,공항편의 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,130,123.0,FO-SCM-A040202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,131,124.0,FO-SCM-A040300,,,,공항발렛 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,132,125.0,FO-SCM-A050000,,,호텔 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,133,126.0,FO-SCM-A050100,,,,사용처 탐색(호텔),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,134,127.0,FO-SCM-A050201,,,,호텔 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,135,128.0,FO-SCM-A050202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,136,129.0,FO-SCM-A050300,,,,호텔발렛 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,137,130.0,FO-SCM-A060000,,,골프장 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,138,131.0,FO-SCM-A060100,,,,사용처 탐색(골프),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,139,132.0,FO-SCM-A060201,,,,골프장 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,140,133.0,FO-SCM-A060202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,141,134.0,FO-SCM-A060301,,,,골프연습장 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,142,135.0,FO-SCM-A060302,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,143,136.0,FO-PRD-B010000,,,패스트트랙,소개,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,144,137.0,FO-PRD-B010100,,,,상세,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,145,138.0,FO-PRD-C010000,,,더라운지 eSIM,더라운지 eSIM 상세,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,146,139.0,FO-PRD-A010000,상품,상품,상품 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,147,140.0,FO-PRD-A010100,,,,상품 상세_공통,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,148,141.0,FO-PRD-B010000,,상품 > 패스트 트랙,상품 상세_패스트트랙,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,149,142.0,FO-PRD-B010100,,,,상품소개,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,150,143.0,FO-PRD-B010200,,,,공항 검색,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,151,144.0,FO-PRD-B010300,,,,상품 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,152,145.0,FO-PRD-B010400,,,,예약 정보 입력_1. 날짜/시간,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,153,146.0,FO-PRD-B010500,,,,예약 정보 입력_2.예약자,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,154,147.0,FO-PRD-B010105,,,,주문정보 확인,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,155,148.0,FO-PRD-C010000,,상품 > eSIM,eSIM 상품 선택,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,156,149.0,FO-PRD-C020100,,,국가별 eSIM,국가 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,157,150.0,FO-PRD-C020200,,,,플랜 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,158,151.0,FO-PRD-C020201,,,,,선택한 플랜 확인,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,159,152.0,FO-PRD-C020301,,,,구매/선물,eSIM_선물하기,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,160,153.0,FO-PRD-C020302,,,,,eSIM_주문/결제,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,161,154.0,FO-PRD-C020303,,,,,알림톡_구매 완료,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,162,155.0,FO-PRD-C020304,,,,,알림톡_eSIM 발급 완료,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,163,156.0,FO-PRD-C020305,,,,,알림톡_출국일 입력 안내,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,164,157.0,FO-PRD-C020306,,,,,eSIM 상세 정보_국가별,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,165,158.0,FO-PRD-C030100,,,글로벌 eSIM,상품 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,166,159.0,FO-PRD-C030201,,,,구매/선물,용량 선택,Bottom Sheet,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,167,160.0,FO-PRD-C030202,,,,,선물하기_공통,중복,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,168,161.0,FO-PRD-C030203,,,,,주문/결제_공통,중복,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,169,162.0,FO-PRD-C030301,,,,eSIM 발급,eSIM 충전/발급 진행중,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,170,163.0,FO-PRD-C030302,,,,,eSIM 발급 완료,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,171,164.0,FO-PRD-C030303,,,,,eSIM 간편등록 안내,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,172,165.0,FO-PRD-C030304,,,,,데이터 그래프,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,173,166.0,FO-PRD-C030305,,,,,eSIM 상세 정보_전세계,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,174,167.0,FO-PRD-C030306,,,,,디바이스 변경 안내,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,175,168.0,FO-PRD-C030307,,,,,충전 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,176,169.0,FO-PRD-C030401,,,,가이드,eSIM 지원 단말기 보기,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,177,170.0,FO-PRD-C030402,,,,,이용 가능 국가 목록,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,178,171.0,FO-PRD-C030403,,,,,휴대폰 설정 가이드_AOS,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,179,172.0,FO-PRD-C030404,,,,,휴대폰 설정 가이드_IOS,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,180,173.0,FO-PRD-C030405,,,,,출국/귀국시 설정 가이드,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,181,174.0,FO-PRD-C030406,,,,,일별 사용 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,182,175.0,FO-PRD-C030407,,,,,국가별 사용 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,183,176.0,FO-PRD-C030408,,,,,홍콩/대만 실명인증 안내,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,184,177.0,FO-PLC-A010000,제휴카드,제휴카드,제휴카드 등록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,185,178.0,FO-PLC-A010100,,,,OCR 스캔,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,186,179.0,FO-PLC-A010101,,,,,추가정보 입력,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,187,180.0,FO-PLC-A010200,,,,카드번호 직접입력,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,188,181.0,FO-PLC-A010201,,,,,검색된 카드,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,189,182.0,FO-PLC-A010202,,,,,제휴카드 등록완료,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,190,183.0,FO-PLC-A020000,,,제휴카드 검색,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,191,184.0,FO-ORD-A000000,회원 주문/결제,장바구니,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,192,185.0,FO-ORD-A010000,,,"옵션 변경(인원, 매수)",,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,193,186.0,FO-ORD-A020000,,,옵션 변경(연령별),,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,194,187.0,FO-ORD-A030000,,,"옵션 변경(시간대별, 연령별)",,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,195,188.0,FO-ORD-A040000,,,옵션 변경(패키지 상품),,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,196,189.0,FO-ORD-B000000,,주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,197,190.0,FO-ORD-B010000,,,블루멤버스 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,198,,FO-ORD-B020000,,,기아멤버스 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,199,,FO-ORD-B030000,,,엘포인트 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,200,191.0,FO-ORD-B040000,,,쿠폰 적용,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,201,192.0,FO-ORD-B050000,,,주문실패,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,202,193.0,FO-ORD-B060000,,,예약실패,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,203,194.0,FO-ORD-B070000,,,주문완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,204,195.0,FO-ORD-B080000,,,예약완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,205,,FO-ORD-B090000,,,개인정보 제공 동의,,,Layer,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,206,196.0,FO-ORD-C000000,,주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,207,197.0,FO-ORD-C010000,,,선물발송완료,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,208,198.0,FO-ORD-D000000,비회원 주문/결제,비회원 주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,209,199.0,FO-ORD-D010000,,,쿠폰 등록,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,210,200.0,FO-ORD-D020000,,,주문완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,211,201.0,FO-ORD-D030000,,,예약완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,212,202.0,FO-ORD-E000000,,비회원 주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,213,203.0,FO-ORD-F000000,,비회원 주문조회,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,214,204.0,FO-ORD-F010000,,,비회원 주문 상세,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,215,205.0,FO-PMT-A010000,프로모션/이벤트,이벤트,이벤트 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,216,206.0,FO-PMT-A010200,,,이벤트 상세,기본형,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,217,207.0,FO-PMT-A010210,,,,룰렛,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,218,208.0,FO-PMT-A010220,,,,출석체크,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,219,209.0,FO-PMT-A010230,,,,친구초대,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,220,210.0,FO-PMT-A010300,,,당첨자 발표,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,221,211.0,FO-COU-A000000,쿠폰북,쿠폰북,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,222,212.0,FO-COU-A010000,,,쿠폰북 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,223,213.0,FO-COU-A020000,,,쿠폰북 상세,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,224,216.0,FO-AIP-A020100,공항 안내,공항 안내,국내 공항 라운지 안내,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,225,217.0,FO-CSO-A010000,고객센터,고객센터,공지사항,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,226,218.0,,,,,상세,,,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,227,219.0,FO-CSO-A020000,,,자주 묻는 질문,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,228,220.0,FO-CSO-A030000,,,1:1문의,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,229,221.0,FO-CSO-A040100,,,이용안내,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,230,222.0,FO-CSO-A040200,,,,상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,231,223.0,FO-CSO-A050000,,,제휴문의,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,232,224.0,,ETC,오퍼월,동의화면,,,Page,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,233,225.0,FO-ETC-B010000,,쿠폰팩,외부 화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,234,226.0,FO-ETC-C010100,,Error,Error 페이지,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,235,227.0,FO-ETC-C010200,,,시스템 점검,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,236,228.0,FO-ETC-D000001,,Loading,,,,,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_APPWEB,237,229.0,FO-ETC-D000000,,,,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,4,1.0,SC-MAI-A000000,메인,메인,메인(상품목록),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,5,2.0,SC-MAI-B010000,,,상품상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,6,3.0,SC-ORD-A010000,주문/결제,장바구니,장바구니(회원/비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,7,4.0,SC-ORD-B010000,,결제,주문/결제(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,8,5.0,SC-ORD-C010000,,,주문/결제(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,9,6.0,SC-ORD-D010000,,,선물하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,10,7.0,SC-ORD-E010000,,,선물하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,11,8.0,SC-ORD-F010000,,,쿠폰 등록,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,12,9.0,SC-ORD-G010000,,,결제완료,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,13,10.0,SC-ORD-H010000,,,이용권 상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,14,11.0,SC-ORD-I010000,,,주문/결제 내역(정보입력),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,15,12.0,SC-ORD-J010000,,,주문/결제 내역(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,16,13.0,SC-ORD-K010000,,,주문/결제 내역(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,17,14.0,SC-ORD-K020000,,,,구매영수증,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,18,15.0,SC-CMM-A000000,공통,공통,고객센터 1:1 문의하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,19,16.0,SC-CMM-B000000,,,고객센터 1:1 문의하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,20,17.0,SC-CMM-C000000,,,개인정보 처리 방침,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  FO_판매채널,21,18.0,SC-CMM-D000000,,,이용약관,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,4,1.0,PO-CMM-A010100,공통,공통,로그인,PO 로그인,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,5,2.0,PO-CMM-A020200,,,,비밀번호 재설정,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,6,3.0,PO-CMM-A030300,,,,로그아웃,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,7,4.0,PO-CMM-A020100,,,내 계정,내 정보,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,8,6.0,PO-ORD-C010100,주문조회,주문조회,주문,목록,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,9,7.0,PO-ORD-C010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,10,8.0,PO-NOT-D010100,공지,공지,공지사항,목록,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,11,9.0,PO-NOT-D010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,12,10.0,PO-QNA-E010100,문의,문의,1:1 문의,문의하기,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,13,11.0,PO-QNA-E010200,,,,1:1 문의 내역,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,14,12.0,PO-POK-A010000,"운수사
+TO-BE  FO_APPWEB,4,1.0,FO-CMM-A010000,공통,앱 실행,,,,Page,ㅇ,,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,5,2.0,FO-CMM-B020100,,헤더,알림 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,6,3.0,FO-CMM-B020200,,,키워드 검색,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,7,4.0,FO-CMM-B020201,,,,사용처,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,8,5.0,FO-CMM-B020202,,,,이용권,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,9,6.0,FO-CMM-C000000,,플로팅 메뉴,,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,10,7.0,FO-CMM-D000000,,전체 보기,,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,11,8.0,FO-CMM-D010000,,,유튜브,,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,12,9.0,FO-CMM-D020000,,,네이버 블로그,,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,13,10.0,FO-CMM-D030000,,,카카오톡 채널,,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,14,11.0,FO-CMM-D030000,,,인스타그램,,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,15,,,,GNB,,,,,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,16,,,,Footer,,,,,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,17,12.0,FO-CMM-J010000,,네비게이션,뒤로가기 공통 처리,,,Layer,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,18,13.0,FO-CMM-K010000,,노티피케이션,알림 공통 처리,,,Layer,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,19,14.0,FO-CMM-I000000,,보안 위협 탐지 안내,,,,Layer,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,20,15.0,FO-CMM-F000000,,장애 대응 안내,,,,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,21,16.0,FO-CMM-F000000,,이메일 Form,,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,22,,FO-CMM-E000000,,오프라인 모드,,,,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,23,17.0,FO-MYP-A010900,설정,목록,기본화면,,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,24,18.0,FO-MYP-A010600,,,다국어 설정,,,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,25,20.0,FO-CMM-G000000,,,앱 접근권한 안내,,,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,26,21.0,FO-CMM-H000000,,,앱 업데이트 안내,,,Layer,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,27,22.0,FO-MYP-A110000,,,사업자 정보,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,28,23.0,FO-MEM-A010000,회원/로그인,로그인-로그인 선택,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,29,24.0,FO-MEM-A010100,,,ID/비번 로그인,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,30,25.0,FO-MEM-A010200,,,생체인증 로그인,,,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,31,26.0,FO-MEM-A010300,,,SNS 토큰 인증,,,Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,32,27.0,FO-MEM-A010400,,,잠금 비밀번호 입력,,,Layer,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,33,28.0,FO-MEM-A020100,,아이디-비번 찾기,아이디 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,34,29.0,FO-MEM-A020200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,35,30.0,FO-MEM-A020201,,,,,ID 찾기 결과,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,36,31.0,FO-MEM-A030100,,,비밀번호 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,37,32.0,FO-MEM-A030200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,38,33.0,FO-MEM-A030201,,,,,새 비밀번호 입력,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,39,34.0,FO-MEM-A030202,,,,,비밀번호 변경완료,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,40,35.0,FO-MEM-B010000,,회원가입-회원 유형 선택,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,41,36.0,FO-MEM-B010100,,,"내국인, 외국인",본인인증 요청,,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,42,37.0,FO-MEM-B010200,,,,본인인증 결과,,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,43,38.0,FO-MEM-B010300,,,,로그인 방법 선택,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,44,39.0,FO-MEM-B010400,,,,ID/PW 설정하기,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,45,40.0,FO-MEM-B010500,,,,약관 동의,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,46,41.0,FO-MEM-B010501,,,,,약관보기 상세,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,47,42.0,FO-MEM-B010600,,,,회원정보 추가입력,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,48,43.0,FO-MEM-B010700,,,,회원가입 완료,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,49,44.0,FO-MEM-B010800,,,,핀번호 설정,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,50,45.0,FO-MEM-B020100,,,어린이 회원,보호자 결제 동의,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,51,46.0,FO-MEM-B020200,,,,보호자(법정 대리인) 동의,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,52,47.0,FO-MAI-A010000,메인,홈,기본화면,,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,53,48.0,,,,팝업,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,54,49.0,,,,스플래시,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,55,50.0,,,,전체 보기,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,56,51.0,FO-MAI-A010000,,,회원가입 혜택,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,57,52.0,FO-MAI-A010100,,,개인화 서비스 안내,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,58,53.0,FO-MAI-A010200,,,GPS 감지 안내 (공항 내),,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,59,54.0,FO-MAI-A010300,,,GPS 감지 안내 (공항 외),,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,60,55.0,FO-MYP-A000000,마이페이지,마이페이지,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,61,56.0,FO-MYP-A010100,,,내 번호,,,Layer,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,62,57.0,FO-MYP-A010101,,,내 정보관리,간편 로그인 연결,생체인증,Page,ㅇ,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,63,58.0,FO-MYP-A010102,,,,,간편비밀번호,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,64,59.0,FO-MYP-A010200,,,,회원정보 변경,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,65,60.0,FO-MYP-A010201,,,,,본인인증 정보 변경,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,66,61.0,FO-MYP-A010300,,,,비밀번호 변경,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,67,62.0,FO-MYP-A010400,,,,정보수신 설정,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,68,63.0,FO-MYP-A010500,,,,기업회원 설정,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,69,64.0,FO-MYP-A010700,,,,이용약관,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,70,65.0,FO-MYP-A010800,,,,개인정보처리방침,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,71,66.0,FO-MYP-A011000,,,,로그아웃,,function,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,72,67.0,FO-MYP-A011100,,,,회원탈퇴,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,73,68.0,FO-MYP-A020100,,,이용권,이용권 보관함,,Swipe View,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,74,69.0,FO-MYP-A020201,,,,사용내역,목록,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,75,70.0,FO-MYP-A020202,,,,,상세_카드 혜택용,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,76,71.0,FO-MYP-A020203,,,,,상세_구매/증정용,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,77,72.0,FO-MYP-A020300,,,,이용권 등록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,78,73.0,FO-MYP-A020301,,,,,QR/바코드 스캔,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,79,74.0,FO-MYP-A020400,,,,유효기간 연장,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,80,75.0,FO-MYP-A030100,,,내 카드,목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,81,76.0,FO-MYP-A030200,,,,상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,82,77.0,FO-MYP-A030201,,,,,이용권 발급 내역,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,83,78.0,FO-MYP-A040101,,,내 주문관리,주문 내역,주문 목록,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,84,79.0,FO-MYP-A040102,,,,,주문 상세,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,85,80.0,FO-MYP-A040103,,,,,취소신청 정보입력,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,86,81.0,FO-MYP-A040104,,,,,교환신청 정보입력,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,87,82.0,FO-MYP-A040105,,,,,선물하기 정보입력,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,88,83.0,FO-MYP-A040200,,,,취소/교환 내역,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,89,84.0,FO-MYP-A050100,,,내 활동관리,위시 리스트,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,90,85.0,FO-MYP-A050201,,,,내 리뷰,작성한 리뷰,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,91,86.0,FO-MYP-A050202,,,,,작성 가능한 리뷰,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,92,87.0,FO-MYP-A050301,,,,1:1문의,목록,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,93,88.0,FO-MYP-A050302,,,,,상세,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,94,89.0,FO-MYP-A050400,,,,참여 이벤트,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,95,90.0,FO-MYP-A060000,,,포인트 현황,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,96,91.0,FO-MYP-A070000,,,등급 혜택,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,97,92.0,FO-MYP-A080100,,,선물함,보낸 선물 목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,98,93.0,FO-MYP-A080201,,,,,이용권,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,99,94.0,FO-MYP-A080202,,,,,보낸 선물 이력보기,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,100,95.0,FO-MYP-A080203,,,,,선물 취소,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,101,96.0,FO-MYP-A080200,,,,받은 선물 목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,102,97.0,FO-MYP-A090101,,,내 쿠폰함,쿠폰 목록,할인 쿠폰,tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,103,98.0,FO-MYP-A090102,,,,,제휴사 쿠폰,tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,104,99.0,FO-MYP-A090200,,,,쿠폰 등록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,105,100.0,FO-MYP-A090201,,,,,QR code•Barcode scan,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,106,101.0,FO-MYP-A090300,,,,할인 쿠폰 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,107,102.0,FO-MYP-A090400,,,,제휴사 쿠폰 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,108,,FO-AIP-A010000,,,내 항공편 관리,항공편 등록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,109,,FO-AIP-A010100,,,,항공편 검색 결과,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,110,103.0,FO-MYP-A100100,,,,항공편 목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,111,104.0,FO-MYP-A100200,,,,항공편 상세(항공편 등록 완료),,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,112,105.0,FO-PRD-C030304,,,더라운지 eSIM,eSIM 데이터 상세,데이터 그래프,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,113,106.0,FO-SCM-A010000,사용처,사용처 탐색,공항 라운지 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,114,107.0,FO-SCM-A010100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,115,108.0,FO-SCM-A010201,,,,라운지 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,116,109.0,FO-SCM-A010202,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,117,110.0,FO-SCM-A020000,,,공항 F&B 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,118,111.0,FO-SCM-A020100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,119,112.0,FO-SCM-A020201,,,,다이닝 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,120,113.0,FO-SCM-A020202,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,121,114.0,FO-SCM-A020301,,,,공항커피 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,122,115.0,FO-SCM-A020302,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,123,116.0,FO-SCM-A030000,,,공항 교통 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,124,117.0,FO-SCM-A030100,,,,사용처 탐색(교통),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,125,118.0,FO-SCM-A030200,,,,리무진 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,126,119.0,FO-SCM-A030300,,,,공항직통열차 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,127,120.0,FO-SCM-A040000,,,공항 편의 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,128,121.0,FO-SCM-A040100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,129,122.0,FO-SCM-A040201,,,,공항편의 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,130,123.0,FO-SCM-A040202,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,131,124.0,FO-SCM-A040300,,,,공항발렛 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,132,125.0,FO-SCM-A050000,,,호텔 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,133,126.0,FO-SCM-A050100,,,,사용처 탐색(호텔),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,134,127.0,FO-SCM-A050201,,,,호텔 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,135,128.0,FO-SCM-A050202,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,136,129.0,FO-SCM-A050300,,,,호텔발렛 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,137,130.0,FO-SCM-A060000,,,골프장 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,138,131.0,FO-SCM-A060100,,,,사용처 탐색(골프),,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,139,132.0,FO-SCM-A060201,,,,골프장 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,140,133.0,FO-SCM-A060202,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,141,134.0,FO-SCM-A060301,,,,골프연습장 상세,상세설명,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,142,135.0,FO-SCM-A060302,,,,,리뷰,Tab,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,143,136.0,FO-PRD-B010000,,,패스트트랙,소개,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,144,137.0,FO-PRD-B010100,,,,상세,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,145,138.0,FO-PRD-C010000,,,더라운지 eSIM,더라운지 eSIM 상세,,Link,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,146,139.0,FO-PRD-A010000,상품,상품,상품 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,147,140.0,FO-PRD-A010100,,,,상품 상세_공통,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,148,141.0,FO-PRD-B010000,,상품 > 패스트 트랙,상품 상세_패스트트랙,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,149,142.0,FO-PRD-B010100,,,,상품소개,,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,150,143.0,FO-PRD-B010200,,,,공항 검색,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,151,144.0,FO-PRD-B010300,,,,상품 선택,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,152,145.0,FO-PRD-B010400,,,,예약 정보 입력_1. 날짜/시간,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,153,146.0,FO-PRD-B010500,,,,예약 정보 입력_2.예약자,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,154,147.0,FO-PRD-B010105,,,,주문정보 확인,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,155,148.0,FO-PRD-C010000,,상품 > eSIM,eSIM 상품 선택,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,156,149.0,FO-PRD-C020100,,,국가별 eSIM,국가 선택,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,157,150.0,FO-PRD-C020200,,,,플랜 선택,,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,158,151.0,FO-PRD-C020201,,,,,선택한 플랜 확인,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,159,152.0,FO-PRD-C020301,,,,구매/선물,eSIM_선물하기,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,160,153.0,FO-PRD-C020302,,,,,eSIM_주문/결제,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,161,154.0,FO-PRD-C020303,,,,,알림톡_구매 완료,알림톡,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,162,155.0,FO-PRD-C020304,,,,,알림톡_eSIM 발급 완료,알림톡,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,163,156.0,FO-PRD-C020305,,,,,알림톡_출국일 입력 안내,알림톡,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,164,157.0,FO-PRD-C020306,,,,,eSIM 상세 정보_국가별,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,165,158.0,FO-PRD-C030100,,,글로벌 eSIM,상품 상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,166,159.0,FO-PRD-C030201,,,,구매/선물,용량 선택,Bottom Sheet,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,167,160.0,FO-PRD-C030202,,,,,선물하기_공통,중복,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,168,161.0,FO-PRD-C030203,,,,,주문/결제_공통,중복,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,169,162.0,FO-PRD-C030301,,,,eSIM 발급,eSIM 충전/발급 진행중,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,170,163.0,FO-PRD-C030302,,,,,eSIM 발급 완료,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,171,164.0,FO-PRD-C030303,,,,,eSIM 간편등록 안내,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,172,165.0,FO-PRD-C030304,,,,,데이터 그래프,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,173,166.0,FO-PRD-C030305,,,,,eSIM 상세 정보_전세계,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,174,167.0,FO-PRD-C030306,,,,,디바이스 변경 안내,External Page,,ㅇ,ㅇ,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,175,168.0,FO-PRD-C030307,,,,,충전 내역,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,176,169.0,FO-PRD-C030401,,,,가이드,eSIM 지원 단말기 보기,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,177,170.0,FO-PRD-C030402,,,,,이용 가능 국가 목록,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,178,171.0,FO-PRD-C030403,,,,,휴대폰 설정 가이드_AOS,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,179,172.0,FO-PRD-C030404,,,,,휴대폰 설정 가이드_IOS,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,180,173.0,FO-PRD-C030405,,,,,출국/귀국시 설정 가이드,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,181,174.0,FO-PRD-C030406,,,,,일별 사용 내역,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,182,175.0,FO-PRD-C030407,,,,,국가별 사용 내역,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,183,176.0,FO-PRD-C030408,,,,,홍콩/대만 실명인증 안내,External Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,184,177.0,FO-PLC-A010000,제휴카드,제휴카드,제휴카드 등록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,185,178.0,FO-PLC-A010100,,,,OCR 스캔,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,186,179.0,FO-PLC-A010101,,,,,추가정보 입력,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,187,180.0,FO-PLC-A010200,,,,카드번호 직접입력,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,188,181.0,FO-PLC-A010201,,,,,검색된 카드,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,189,182.0,FO-PLC-A010202,,,,,제휴카드 등록완료,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,190,183.0,FO-PLC-A020000,,,제휴카드 검색,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,191,184.0,FO-ORD-A000000,회원 주문/결제,장바구니,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,192,185.0,FO-ORD-A010000,,,"옵션 변경(인원, 매수)",,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,193,186.0,FO-ORD-A020000,,,옵션 변경(연령별),,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,194,187.0,FO-ORD-A030000,,,"옵션 변경(시간대별, 연령별)",,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,195,188.0,FO-ORD-A040000,,,옵션 변경(패키지 상품),,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,196,189.0,FO-ORD-B000000,,주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,197,190.0,FO-ORD-B010000,,,블루멤버스 약관 동의,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,198,,FO-ORD-B020000,,,기아멤버스 약관 동의,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,199,,FO-ORD-B030000,,,엘포인트 약관 동의,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,200,191.0,FO-ORD-B040000,,,쿠폰 적용,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,201,192.0,FO-ORD-B050000,,,주문실패,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,202,193.0,FO-ORD-B060000,,,예약실패,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,203,194.0,FO-ORD-B070000,,,주문완료,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,204,195.0,FO-ORD-B080000,,,예약완료,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,205,,FO-ORD-B090000,,,개인정보 제공 동의,,,Layer,,o,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,206,196.0,FO-ORD-C000000,,주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,207,197.0,FO-ORD-C010000,,,선물발송완료,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,208,198.0,FO-ORD-D000000,비회원 주문/결제,비회원 주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,209,199.0,FO-ORD-D010000,,,쿠폰 등록,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,210,200.0,FO-ORD-D020000,,,주문완료,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,211,201.0,FO-ORD-D030000,,,예약완료,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,212,202.0,FO-ORD-E000000,,비회원 주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,213,203.0,FO-ORD-F000000,,비회원 주문조회,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,214,204.0,FO-ORD-F010000,,,비회원 주문 상세,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,215,205.0,FO-PMT-A010000,프로모션/이벤트,이벤트,이벤트 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,216,206.0,FO-PMT-A010200,,,이벤트 상세,기본형,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,217,207.0,FO-PMT-A010210,,,,룰렛,,Page,,o,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,218,208.0,FO-PMT-A010220,,,,출석체크,,Page,,o,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,219,209.0,FO-PMT-A010230,,,,친구초대,,Page,,o,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,220,210.0,FO-PMT-A010300,,,당첨자 발표,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,221,211.0,FO-COU-A000000,쿠폰북,쿠폰북,기본화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,222,212.0,FO-COU-A010000,,,쿠폰북 목록,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,223,213.0,FO-COU-A020000,,,쿠폰북 상세,,,Layer,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,224,216.0,FO-AIP-A020100,공항 안내,공항 안내,국내 공항 라운지 안내,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,225,217.0,FO-CSO-A010000,고객센터,고객센터,공지사항,목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,226,218.0,,,,,상세,,,,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,227,219.0,FO-CSO-A020000,,,자주 묻는 질문,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,228,220.0,FO-CSO-A030000,,,1:1문의,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,229,221.0,FO-CSO-A040100,,,이용안내,목록,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,230,222.0,FO-CSO-A040200,,,,상세,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,231,223.0,FO-CSO-A050000,,,제휴문의,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,232,224.0,,ETC,오퍼월,동의화면,,,Page,,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,233,225.0,FO-ETC-B010000,,쿠폰팩,외부 화면,,,Page,,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,234,226.0,FO-ETC-C010100,,Error,Error 페이지,,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,235,227.0,FO-ETC-C010200,,,시스템 점검,,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,236,228.0,FO-ETC-D000001,,Loading,,,,,,,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_APPWEB,237,229.0,FO-ETC-D000000,,,,,,Page,ㅇ,ㅇ,,,,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,4,1.0,SC-MAI-A000000,메인,메인,메인(상품목록),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,5,2.0,SC-MAI-B010000,,,상품상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,6,3.0,SC-ORD-A010000,주문/결제,장바구니,장바구니(회원/비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,7,4.0,SC-ORD-B010000,,결제,주문/결제(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,8,5.0,SC-ORD-C010000,,,주문/결제(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,9,6.0,SC-ORD-D010000,,,선물하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,10,7.0,SC-ORD-E010000,,,선물하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,11,8.0,SC-ORD-F010000,,,쿠폰 등록,,,Layer,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,12,9.0,SC-ORD-G010000,,,결제완료,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,13,10.0,SC-ORD-H010000,,,이용권 상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,14,11.0,SC-ORD-I010000,,,주문/결제 내역(정보입력),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,15,12.0,SC-ORD-J010000,,,주문/결제 내역(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,16,13.0,SC-ORD-K010000,,,주문/결제 내역(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,17,14.0,SC-ORD-K020000,,,,구매영수증,,Layer,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,18,15.0,SC-CMM-A000000,공통,공통,고객센터 1:1 문의하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,19,16.0,SC-CMM-B000000,,,고객센터 1:1 문의하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,20,17.0,SC-CMM-C000000,,,개인정보 처리 방침,,,Layer,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  FO_판매채널,21,18.0,SC-CMM-D000000,,,이용약관,,,Layer,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,4,1.0,PO-CMM-A010100,공통,공통,로그인,PO 로그인,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,5,2.0,PO-CMM-A020200,,,,비밀번호 재설정,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,6,3.0,PO-CMM-A030300,,,,로그아웃,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,7,4.0,PO-CMM-A020100,,,내 계정,내 정보,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,8,5.0,PO-ORD-C010100,주문조회,주문조회,주문,목록,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,9,6.0,PO-ORD-C010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,10,7.0,PO-NOT-D010100,공지,공지,공지사항,목록,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,11,8.0,PO-NOT-D010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,12,9.0,PO-QNA-E010100,문의,문의,1:1 문의,문의하기,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,13,10.0,PO-QNA-E010200,,,,1:1 문의 내역,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,14,11.0,PO-POK-A010000,"운수사
  (PO-K)","K공항리무진
-  제휴카드",목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,15,13.0,PO-POK-A020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,16,14.0,PO-POK-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,17,15.0,PO-POK-B010000,,리무진 정보,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,18,16.0,PO-POK-B020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,19,17.0,PO-POK-B030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,20,18.0,PO-POK-C010000,,노선정보,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,21,19.0,PO-POK-C020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,22,20.0,PO-POK-C030000,,,수정,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,23,21.0,PO-POK-D010000,,승무사원,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,24,22.0,PO-POK-D020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,25,23.0,PO-POK-D030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,26,24.0,PO-POK-E000000,,승무사원 로그인,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,27,25.0,PO-POK-F010000,,거래 기록,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,28,26.0,PO-POK-F020000,,,취소 사유 선택,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,29,27.0,PO-POK-G000000,,단말기 결제 통보 이력,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,30,28.0,PO-POK-H000000,,연동 이력 - DSP,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  PO-PO-K,31,29.0,PO-POK-I000000,,연동 이력(취소) - GAON,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,4,1.0,OO-MEM-A010000,회원,로그인,로그인,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,5,2.0,OO-MEM-A020000,,,비밀번호 재설정,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,6,3.0,OO-MEM-B010000,,내 계정,비밀번호 확인,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,7,4.0,OO-MEM-B020000,,,내 정보,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,8,5.0,OO-PRS-A010200,사용처리,사용(입장/취소) 처리,입장/취소 처리,,,Tab,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,9,6.0,,,,처리내역 조회,,,Tab,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,10,7.0,OO-PRS-A110000,,,인원수,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,11,8.0,OO-PRS-A120000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,12,9.0,OO-PRS-A130000,,,추가 결제,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,13,10.0,OO-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,14,11.0,OO-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,15,12.0,OO-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,16,13.0,OO-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO,17,14.0,OO-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,4,1.0,OK-MEM-A010100,회원,로그인,로그인,웹,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,5,2.0,OK-MEM-A010200,,,,모바일,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,6,3.0,OK-MEM-A030000,,,로그아웃,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,7,4.0,OK-PRS-A010000,사용처리,사용(입장/취소) 처리,입장/취소,,,Tab,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,8,5.0,OK-PRS-A020000,,,내역 조회,,,Tab,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,9,6.0,OK-PRS-A030000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,10,7.0,OK-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,11,8.0,OK-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,12,9.0,OK-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,13,10.0,OK-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
-TO-BE  OO_K,14,11.0,OK-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+  제휴카드",목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,15,12.0,PO-POK-A020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,16,13.0,PO-POK-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,17,14.0,PO-POK-B010000,,리무진 정보,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,18,15.0,PO-POK-B020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,19,16.0,PO-POK-B030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,20,17.0,PO-POK-C010000,,노선정보,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,21,18.0,PO-POK-C020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,22,19.0,PO-POK-C030000,,,수정,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,23,20.0,PO-POK-D010000,,승무사원,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,24,21.0,PO-POK-D020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,25,22.0,PO-POK-D030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,26,23.0,PO-POK-E000000,,승무사원 로그인,,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,27,24.0,PO-POK-F010000,,거래 기록,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,28,25.0,PO-POK-F020000,,,취소 사유 선택,,,Layer,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,29,26.0,PO-POK-G000000,,단말기 결제 통보 이력,,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,30,27.0,PO-POK-H000000,,연동 이력 - DSP,,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  PO-PO-K,31,28.0,PO-POK-I000000,,연동 이력(취소) - GAON,,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,4,1.0,OO-MEM-A010000,회원,로그인,로그인,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,5,2.0,OO-MEM-A020000,,,비밀번호 재설정,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,6,3.0,OO-MEM-B010000,,내 계정,비밀번호 확인,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,7,4.0,OO-MEM-B020000,,,내 정보,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,8,5.0,OO-PRS-A010200,사용처리,사용(입장/취소) 처리,입장/취소 처리,,,Tab,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,9,6.0,,,,처리내역 조회,,,Tab,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,10,7.0,OO-PRS-A110000,,,인원수,,,Layer,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,11,8.0,OO-PRS-A120000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,12,9.0,OO-PRS-A130000,,,추가 결제,,,Layer,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,13,10.0,OO-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,14,11.0,OO-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,15,12.0,OO-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,16,13.0,OO-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO,17,14.0,OO-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,4,1.0,OK-MEM-A010100,회원,로그인,로그인,웹,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,5,2.0,OK-MEM-A010200,,,,모바일,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,6,3.0,OK-MEM-A030000,,,로그아웃,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,7,4.0,OK-PRS-A010000,사용처리,사용(입장/취소) 처리,입장/취소,,,Tab,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,8,5.0,OK-PRS-A020000,,,내역 조회,,,Tab,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,9,6.0,OK-PRS-A030000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,10,7.0,OK-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,11,8.0,OK-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,12,9.0,OK-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,13,10.0,OK-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45
+TO-BE  OO_K,14,11.0,OK-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,65eed4fd0e928bfaa4a63239cbe70ce4f7bea8d187184eb3ae8f209902882b45

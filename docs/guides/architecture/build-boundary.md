@@ -54,7 +54,7 @@ Storybook과 preview는 실제 앱에서 사용하는 UI를 가져와 확인합�
 
 ## 4. 제품 빌드와 배포에서 제외할 내용
 
-- docs/·work/와 AGENTS.md·README.md·LINT.md·BUILD.md 등 개발 문서와 작업 지침.
+- docs/와 AGENTS.md·README.md·LINT.md·BUILD.md 등 개발 문서와 작업 지침.
 - .storybook/·Story 파일·Storybook 결과물, 개발용 preview 라우트·src/dev/·전용 스타일.
 - 테스트 소스·fixture·테스트 설정·coverage·테스트 보고서와 제품 실행에 필요하지 않은 개발 도구.
 - .git/·.github/ 등 저장소·자동화 설정과 로컬 환경 파일·캐시.

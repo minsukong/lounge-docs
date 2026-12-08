@@ -53,7 +53,7 @@
 - 상태: Confirmed. 2026-12-08 사용자 승인.
 - 운영: Figma Components 원본에서 실제 공통 규격을 선정합니다. 이름은 `components/button/height/default`처럼 사용처가 드러나게 짓고, Figma 표시는 px, 비례 치수의 Tokens Studio·코드 값은 rem으로 운영합니다.
 - 코드: 기존 테스트 세트를 lounge 토큰으로 교체합니다. 토큰 값과 작업 순서는 [lounge 디자인 토큰 기준](../ai/design-tokens.md)을, 화면 비교는 [lounge 디자인 가이드](../ai/lounge-design-guide.md)를 따릅니다.
-- 사용처별 전환 검수는 공통 UI와 실제 화면에서 진행합니다. Figma 파일의 기존 변수 바인딩과 Tokens Studio 연결 상태는 별도로 확인합니다.
+- 사용처별 전환 검수는 공통 UI와 실제 화면에서 진행합니다. Figma 변수 내보내기와 기존 컴포넌트의 바인딩은 각각 검증합니다. [공통 UI 재구성 카드](tasks/phase-0-lounge-ui.md)에서 최신 적용과 남은 확인을 봅니다.
 
 ## 개별 결정 기록 양식
 

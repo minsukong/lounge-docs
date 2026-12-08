@@ -60,10 +60,7 @@ lounge-docs/
 │   ├── web/                               ← 브라우저·앱 WebView 공용 단일 Next.js 앱
 │   ├── packages/ui/                       ← 공통 UI·스타일·Storybook
 │   └── scripts/                           ← 앱 빌드·패키징 공용 도구
-├── tokens/                                ← design tokens
-└── work/                                  ← IA 원본·검토 자료 전용
-    ├── AGENTS.md                          ← "작업 기준은 docs/workflow" 명시
-    └── IA-WBS-변경사항-2026-12-08.md         ← 팀 공유용 변경점
+└── tokens/                                ← design tokens
 ```
 
 ### 영역 구분 원칙
@@ -71,7 +68,7 @@ lounge-docs/
 | 위치 | 역할 | 비고 |
 |------|------|------|
 | `docs/workflow/` | 사람용 안내·HTML과 구축·운영 작업 기준·양식·결정·IA 대조·스킬·스크립트 | 문서 연결은 index.md, 기준은 README.md, 사용 순서는 usage-guide.md |
-| `work/` | 기준 변경점·검토 자료 | 원본 IA·WBS는 [기준 문서](ia-baseline.md)의 Drive 링크에서 확인 |
+| Google Drive | 현행 IA·WBS 원본 | [기준 문서](ia-baseline.md)에서 현재 링크와 교체 절차 확인 |
 | `front-end/` | Front-end 소스·설정·Story | `front-end/web/`가 브라우저·앱 WebView 공용 단일 앱. Flutter Native는 별도 위치 |
 
 ### 스크립트 실행
@@ -80,7 +77,7 @@ lounge-docs/
 # 워크플로 무결성 검사 (링크·메타·인코딩·IA 파생 파일)
 python docs/workflow/scripts/validate_workflow.py
 
-# IA 원본 변경 후 파생 목록 재생성
+# IA 원본 변경 후 Drive에서 임시로 내려받은 XLSX로 파생 목록 재생성
 python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"
 python docs/workflow/scripts/validate_workflow.py --ia "내려받은 FO IA.xlsx"
 

@@ -20,7 +20,6 @@ AGENTS.md                         저장소 공통 규칙
       │  └─ lounge-*/SKILL.md       실제 작업 지침
       └─ scripts/AGENTS.md         검사·대조·내보내기
 
-work/                             IA 원본·업무·검토 자료
 ```
 
 전체 문서의 연결은 [업무 지침 안내](index.md), 구축·운영 작업 기준은 [README](README.md)를 참고합니다.
@@ -31,7 +30,7 @@ work/                             IA 원본·업무·검토 자료
 
 lounge-docs는 문서·스킬 기준과 Front-end 소스를 함께 관리하는 저장소입니다. 브라우저와 앱 내부 WebView에서 함께 실행되는 단일 웹 애플리케이션은 `front-end/web/`, 공통 UI·스타일·Storybook은 `front-end/packages/ui/`에서 관리합니다(과거 `front-end/webview/`·`front-end/website/` 분리 구조는 [통합 카드](tasks/phase-0-web-integration.md) 기준으로 통합됐습니다). 앱과 공통 패키지의 실행 기반이 있으며 npm workspace·공용 잠금 파일은 `front-end/`에 있습니다. OO·OO-K의 구체적인 위치·스택은 해당 카드에서 확인합니다. PO는 현 WBS의 우리 FE 범위·실적 집계에서 제외되며 Flutter Native 소스는 별도 위치입니다.
 
-설치는 `front-end/`에서 `npm ci`, 개발은 `npm run dev`·`npm run storybook`을 사용합니다. 개발 검수 경로는 `/preview`이며 운영 홈은 준비 안내 화면입니다. [Phase 0 진행 현황](progress.md#phase-0-선행-구현-작업)과 [공통 UI 후속 카드](tasks/common-ui-workspaces.md), [통합 카드](tasks/phase-0-web-integration.md)에서 완료된 초안 범위와 남은 서비스·연동 작업을 확인합니다.
+설치는 `front-end/`에서 `npm ci`, 개발은 `npm run dev`·`npm run storybook`을 사용합니다. 개발 검수 경로는 `/preview`이며 운영 홈은 준비 안내 화면입니다. [Phase 0 진행 현황](progress.md#phase-0-선행-구현-작업)과 [공통 UI 재구성 카드](tasks/phase-0-lounge-ui.md)에서 최신 구현·검증과 후속 범위를 확인합니다.
 
 팀원별 절대 경로를 정책으로 고정하지 않습니다. 카드에는 `front-end/` 기준 작업 위치를 적습니다. 다른 폴더에서 AI를 여는 경우를 위해 스킬을 내보내면 lounge-workflow.json이 문서 위치를 연결합니다.
 
@@ -80,7 +79,7 @@ python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" -
 
 cline / claude-code / codex / manual 중 선택합니다. 기본은 미리보기이며 실제 저장할 때 --apply를 붙입니다. 파일·관리 기록이 변경되었으면 사용자 내용을 보호하며 중단합니다.
 
-구축·운영 작업 기준·스킬 원본은 docs/workflow/ 아래에 있습니다. IA 원본과 기획 검토 자료는 work/에 둡니다. 도구별 룰은 각 팀원이 직접 연결할 수 있으며 이 저장소에는 Cline 전용 룰·스킬 복사본을 두지 않습니다. 자동 스킬 내보내기도 선택 사항입니다.
+구축·운영 작업 기준·스킬 원본은 docs/workflow/ 아래에 있습니다. IA·WBS 원본은 [기준 문서](ia-baseline.md)의 Google Drive 링크로 확인하고 과거 로컬 자료는 저장소 밖에 보관합니다. 도구별 룰은 각 팀원이 직접 연결할 수 있으며 이 저장소에는 Cline 전용 룰·스킬 복사본을 두지 않습니다. 자동 스킬 내보내기도 선택 사항입니다.
 
 ## 7. 첫 기능을 시작하는 예
 
@@ -185,9 +184,9 @@ progress의 실제 작업 대시보드와 TASK-MEM-001을 읽어줘.
 
 타입 검사·lint가 통과해도 사용자 결과와 필요한 검증을 충족하지 못하면 Done으로 표시하지 않습니다. 기능 전체의 완료·출시 검증과 UI 카드의 Done을 구분합니다.
 
-## 12. IA가 변경될 때
+## 12. IA·WBS가 변경될 때
 
-[IA 기준](ia-baseline.md)의 XLSX 원본을 받은 뒤 아래 스크립트를 실행하면 원본 ID 목록·대조 결과를 다시 만듭니다.
+Drive 링크는 다른 링크로 바뀔 수 있습니다. 작업 전에 [IA·WBS 기준](ia-baseline.md)에서 현재 링크와 갱신 시점을 확인합니다. 새 IA는 XLSX를 임시로 내려받아 아래 명령을 실행하고, WBS는 Schedule의 변경을 대조해 기준 문서와 관련 진행 기록을 갱신합니다.
 
 ```powershell
 python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"

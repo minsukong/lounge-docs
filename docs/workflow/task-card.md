@@ -15,8 +15,8 @@
 | 카드 ID | 예: TASK-MEM-001. 하나의 검증 가능한 작업에 하나의 ID |
 | 종류 | UI / Integration / Contract / Infrastructure / Document |
 | 부모 명세 | 해당 문서 링크 / N/A |
-| IA 근거 | 원본 버전·시트·행·화면 ID. 공백 ID는 화면명과 원본 행 기록 |
-| WBS 근거 | Schedule의 작업 ID 및 연결된 선행 작업. 없으면 N/A |
+| IA 근거 | [현행 원본](ia-baseline.md)에서 확인한 버전·시트·행·화면 ID. 공백 ID는 화면명과 원본 행 기록 |
+| WBS 근거 | [현행 원본](ia-baseline.md)의 Schedule에서 확인한 버전·작업 ID·선행 작업. 없으면 N/A |
 | Phase | 0 / 1 / 2 / 3 / 4. 작업 순서와 별개 |
 | 플랫폼 | App-WebView / Responsive-Web / Flutter-Native / Sales-Channel / PO / OO / Shared |
 | 담당·협의자 | FE / BE / Native / 기획·운영. 미정은 TBD |

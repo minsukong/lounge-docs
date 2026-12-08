@@ -24,7 +24,7 @@ node dist/runtime/server.js
 
 - 의존성은 `front-end/`의 npm workspace와 `package-lock.json`으로 설치합니다. 빌드 입력에 `web/`, `packages/ui/`, workspace package·잠금 파일과 공용 패키징 스크립트를 함께 제공합니다.
 - 공통 UI는 `@lounge/ui/button` 등 공개 export를 사용하고 스타일은 `@lounge/ui/styles.css`를 가져옵니다. App Router는 `transpilePackages: ["@lounge/ui"]`로 공통 TypeScript·TSX를 처리합니다.
-- 파일 추적·Turbopack 루트는 `front-end/`입니다. 루트 밖의 `docs/`·`work/`는 빌드 입력에 포함하지 않습니다. 공통 패키지의 Story·테스트·검수 설정은 추적·CSS 입력·패키징에서 제외합니다.
+- 파일 추적·Turbopack 루트는 `front-end/`입니다. 루트 밖의 `docs/`는 빌드 입력에 포함하지 않습니다. 공통 패키지의 Story·테스트·검수 설정은 추적·CSS 입력·패키징에서 제외합니다.
 - standalone의 실행 파일은 `.next/standalone/web/server.js`입니다. `../scripts/package-runtime.mjs`가 공통 루트 의존성과 앱 파일을 `dist/runtime/`로 모으고 최상위 `server.js`를 진입점으로 생성합니다. 앱의 CSS·정적 자산은 `dist/runtime/web/.next/static/`에 포함합니다.
 - 공통 UI Storybook은 `../packages/ui/.storybook/`에서 별도로 빌드하며 `packages/ui/storybook-static/`는 제품 배포에 포함하지 않습니다.
 
@@ -39,7 +39,7 @@ node dist/runtime/server.js
 | 개발용 검수 화면 | `src/dev/`와 `src/app/preview/`. 개발 서버에서만 `*.dev.tsx` 라우트 인식 |
 | Storybook | `../packages/ui/.storybook/`와 공통 UI·앱의 `*.stories.tsx`. 별도의 개발·검수 결과물 |
 | 테스트 | `*.test.tsx`, `src/test/`, Vitest 설정. 운영 검사·배포에서 제외 |
-| 문서·지침 | `docs/`, `work/`, `AGENTS.md`, `README.md`, `LINT.md`, `BUILD.md`. 배포에서 제외 |
+| 문서·지침 | `docs/`, `AGENTS.md`, `README.md`, `LINT.md`, `BUILD.md`. 배포에서 제외 |
 
 개발 검수 화면은 `npm run dev` 실행 후 `/preview`에서 확인합니다. Storybook에서는 `Foundations/Preview`의 공통 UI와 `App/Routes`의 단독 경로 화면을 검수합니다. 운영 빌드에서 `/preview`는 제외됩니다.
 

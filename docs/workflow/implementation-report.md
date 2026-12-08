@@ -180,7 +180,7 @@ DEC-002~005는 인증·회원 정책·주문/결제·Bridge 계약입니다. DEC
 
 ## 작업 기준 원본 위치 통합
 
-현재 기준은 docs/workflow/입니다. 공용 스킬은 skills/, 보조 도구는 scripts/에서 관리합니다. 사람용 설명·HTML은 같은 폴더의 index.md·index.html에 통합하며 IA 원본은 work/에 보존합니다. 기존 코드 workspace의 내보내기본은 같은 명령으로 미리보기 후 갱신할 수 있습니다.
+현재 기준은 docs/workflow/입니다. 공용 스킬은 skills/, 보조 도구는 scripts/에서 관리합니다. 사람용 설명·HTML은 같은 폴더의 index.md·index.html에 통합하며 도입 당시 IA 원본은 로컬 검토 폴더에 보존했습니다. 현행 원본은 [IA·WBS 기준](ia-baseline.md)의 Drive 링크에서 확인합니다. 기존 코드 workspace의 내보내기본은 같은 명령으로 미리보기 후 갱신할 수 있습니다.
 
 ## Matt 원본 출처와 도입 의도 보강
 

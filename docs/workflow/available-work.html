@@ -25,7 +25,7 @@
 </section><hr>
 <section>
 <h2>2. 현재 기준으로 나눈 작업 범위</h2>
-<p>디자인 인계와 API 제공 시점을 <a href="progress.md#현행-fe-계획과-실제-진행-기준">WBS 계획 및 진행 현황</a>에서 확인하고 카드의 Ready를 판정합니다.</p>
+<p>작업 전에 <a href="ia-baseline.md">현행 IA·WBS Drive 원본</a>을 확인합니다. 디자인 인계와 API 제공 시점은 <a href="progress.md#현행-fe-계획과-실제-진행-기준">WBS 계획 및 진행 현황</a>에서 확인하고 카드의 Ready를 판정합니다.</p>
 <figure class="diagram" aria-label="선행 개발 범위를 세 단계로 분류한 다이어그램">
 <div class="grid">
 <article class="box"><span class="label">지금 준비 가능</span><h3>기존 실행·검수 기반 활용</h3><p>앱의 기존 시작 구조<br>타입·린트·빌드 설정 유지<br>공통 Storybook과 UI 재사용<br>변경 범위의 검수 상태 갱신</p><small>완료 근거: 실행 결과와 검수 기준</small></article>
@@ -59,7 +59,7 @@
 <figcaption>그림 2. Front-end와 문서는 같은 저장소에서 관리하고, Flutter Native만 별도 위치에 둡니다. docs/는 제품 Build 입력·정적 자산·배포 결과물에 포함하지 않으며 문서 검증은 앱 Build와 분리합니다.</figcaption>
 </figure>
 <div class="files">
-<article class="box"><h3>현재 구현 위치</h3><ul><li>실제 앱: web/src/app/</li><li>공통 UI·스타일: packages/ui/src/components/·src/styles.css</li><li>Storybook: packages/ui/.storybook/와 구현 가까이의 Story</li><li>공통 개발 예제: packages/ui/src/dev/</li><li>검수 진입: 앱의 src/dev/·src/app/preview/</li></ul></article>
+<article class="box"><h3>현재 구현 위치</h3><ul><li>실제 앱: web/src/app/</li><li>공통 UI·스타일: packages/ui/src/components/·src/styles.css</li><li>Storybook: packages/ui/.storybook/와 구현 가까이의 Story</li><li>공통 개발 예제: packages/ui/src/dev/</li><li>개발 검수: <code>web/src/app/preview/</code>의 <code>/preview</code>. 앱 화면 Story는 <code>web/src/dev/</code></li></ul></article>
 <article class="box"><h3>빌드·배포 기준</h3><ul><li>운영 빌드에서 개발용 *.dev.* 라우트 제외</li><li>개발 전용 import·스타일·Story·테스트 제외</li><li>front-end/에서 npm run build 실행</li><li>제품 배포 결과물은 web/dist/runtime/</li><li>문서와 지침은 제품 배포에서 제외</li></ul></article>
 </div>
 <p>위치는 front-end/ 기준이며 설치·공용 검증은 workspace 루트에서, 앱별 빌드·실행은 해당 package의 정의된 명령으로 수행합니다. 초기 구성 예시를 새로 생성하기보다 실제 파일을 확인하고, 변경할 때는 공용 배포 경계와 앱 안내를 함께 갱신합니다.</p>
@@ -94,14 +94,14 @@
 <p>아래 순서는 작업 사이의 의존성을 기준으로 제안한 것입니다. 기간과 담당자를 확정한 일정표는 아니며, 각 묶음은 필요한 작업 카드로 나누어 진행합니다.</p>
 <figure class="diagram" aria-label="Foundation부터 계약 기반 기능 통합까지의 실행 순서">
 <ol>
-<li class="step"><span class="number" aria-hidden="true">1</span><div><h3>기존 실행 기반과 기록 확인</h3><p>front-end/의 workspace·공용 잠금 파일·두 앱과 적용 지침을 확인합니다. 기반 구성과 검증 기록은 후속 카드에 있으며, 새 변경에 필요한 설정·검사만 보완하고 실제 실행 결과를 남깁니다.</p></div></li>
+<li class="step"><span class="number" aria-hidden="true">1</span><div><h3>기존 실행 기반과 기록 확인</h3><p>front-end/의 workspace·공용 잠금 파일·단일 앱과 적용 지침을 확인합니다. 기반 구성과 검증 기록은 후속 카드에 있으며, 새 변경에 필요한 설정·검사만 보완하고 실제 실행 결과를 남깁니다.</p></div></li>
 <li class="step"><span class="number" aria-hidden="true">2</span><div><h3>공통 UI와 Storybook 확장</h3><p>기존 packages/ui/와 공통 Storybook을 사용해 승인 디자인·사용처가 확인된 UI와 상태를 보완합니다. 완료 조건은 앱과 Story의 스타일이 일치하고, 주요 상태와 키보드 동작이 확인되며, Storybook 정적 build가 통과하는 것입니다.</p></div></li>
 <li class="step"><span class="number" aria-hidden="true">3</span><div><h3>필요한 복합 UI</h3><p>사용처와 동작 기준이 확인된 Dialog·Select 등을 구현합니다. 완료 조건은 상호작용과 포커스·스크롤·모바일 키보드를 확인하고, 지원 환경에서 핵심 흐름을 검수하는 것입니다.</p></div></li>
 <li class="step"><span class="number" aria-hidden="true">4</span><div><h3>IA와 디자인이 확인된 페이지 셸</h3><p>확정된 route와 화면 UI를 조합합니다. 완료 조건은 메뉴 이동과 화면 배치, 대표 Screen Story를 검수하는 것이며, 헤더와 하단 탐색을 Native와 웹 중 어디에서 책임질지는 먼저 확인해야 합니다.</p></div></li>
 <li class="step"><span class="number" aria-hidden="true">5</span><div><h3>확정된 계약을 기준으로 기능 통합</h3><p>API·인증·Bridge와 업무 규칙을 실제로 연결합니다. 완료 조건은 Backend·Native 환경에서 해당 사용자 흐름을 검증하고, 남은 환경 의존성과 차단 조건을 기록하는 것입니다.</p></div></li>
-</ol><figcaption>그림 4. 1~2단계의 실행 기반·UI 초안은 후속 카드에 완료·검증 기록이 있습니다. 승인 디자인·전체 상호작용·대상 기기 확인까지 끝난 것은 아닙니다. 3~5단계는 필요한 근거가 확인되는 범위부터 이어가며, UI가 끝난 것과 기능 통합이 끝난 것은 나누어 봅니다.</figcaption>
+</ol><figcaption>그림 4. 공통 UI와 기본 앱 화면은 Storybook·운영 빌드와 브라우저에서 검수했습니다. 서비스 화면과 통합·대상 기기 검증은 필요한 설계와 계약을 확인한 범위부터 이어갑니다.</figcaption>
 </figure>
-<p>기본 앱·공통 UI·Story·빌드·재실행 절차는 <a href="tasks/common-ui-workspaces.md">후속 완료 카드</a>에서 확인합니다. 남은 범위와 다음 행동은 <a href="tasks/phase-0-foundation.md">Phase 0 카드</a>와 <a href="progress.md">진행 현황</a>을 기준으로 정합니다. API client·인증 Store·Bridge adapter·업무 Mock은 첫 묶음의 결과에 포함하지 않습니다.</p>
+<p>최근 앱·공통 UI·Storybook의 구현과 검수는 <a href="tasks/phase-0-lounge-ui.md">공통 UI 재구성 카드</a>에서 확인합니다. 남은 범위와 다음 행동은 <a href="progress.md">진행 현황</a>에 연결합니다. API client·인증 Store·Bridge는 실제 계약을 확인한 뒤 작업합니다.</p>
 </section><hr>
 <section>
 <h2>6. 빌드와 검수로 확인할 수 있는 것</h2>

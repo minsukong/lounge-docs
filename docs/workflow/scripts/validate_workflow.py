@@ -13,9 +13,9 @@ WF = ROOT / "docs" / "workflow"
 def validate(source=None):
     errors = []
     files = list(WF.glob("*.md"))
-    files += list((ROOT / "work").glob("IA-WBS-변경사항-*.md"))
+    files += sorted((WF / "tasks").glob("*.md"))
     files += list((WF / "skills").glob("lounge-*/SKILL.md"))
-    files += [ROOT / "AGENTS.md", ROOT / "docs/AGENTS.md", ROOT / "work/AGENTS.md", WF / "skills/AGENTS.md", WF / "scripts/AGENTS.md"]
+    files += [ROOT / "AGENTS.md", ROOT / "docs/AGENTS.md", WF / "skills/AGENTS.md", WF / "scripts/AGENTS.md"]
     skills = list((WF / "skills").glob("lounge-*/SKILL.md"))
     if len(skills) != 9:
         errors.append("Expected nine canonical skills")
