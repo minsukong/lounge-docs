@@ -1,9 +1,0 @@
-@import "tailwindcss/utilities" source(none);
-@reference "tailwindcss";
-@reference "@lounge/ui/styles.css";
-@source "./";
-@source "../app/preview";
-
-.app-main { padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px)); }
-.bottom-nav { padding-bottom: env(safe-area-inset-bottom, 0px); }
-@source "../../../packages/ui/src/dev";

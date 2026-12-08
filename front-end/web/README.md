@@ -17,10 +17,7 @@ Node.js 22.12 이상에서 의존성 설치는 `front-end/`의 `npm ci`로 수�
 ## Phase 0에서 작성한 범위
 
 - `/`: 앱 기본 진입 화면
-- `/preview`: 개발 전용 공통 기반 검수 시작 화면
-- `/preview/components`: Button, Input, Textarea, Checkbox, Badge, Card, Dialog, 하단 Sheet, React Hook Form·Zod 입력 확인
-- `/preview/states`: 로딩, 빈 화면, 오류, 연결 끊김 표시와 재시도 버튼 미리보기
-- `/preview/settings`: 현재 화면의 밝은 모드·어두운 모드 전환
+- `/preview`: 개발 전용 공통 UI 검수 화면. 버튼, 배지, 입력, 체크박스, 팝업을 확인합니다.
 - 공통 헤더·하단 탐색, 본문 바로가기, 404, 라우트 오류 경계, 로딩 화면
 - viewport·Safe Area 기본 스타일, 실제 브라우저 online/offline 이벤트에 따른 안내
 - Components·Features·Screens Story와 폼 행동 테스트 소스

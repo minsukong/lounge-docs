@@ -42,6 +42,8 @@ test("lounge 모드별 색상과 컴포넌트 변수를 생성한다", async (t)
   assert.match(css, /\.dark \{[^}]*--primary-hover: #4E5968;/);
   assert.match(css, /--radius-sm: var\(--lounge-radius-sm\);/);
   assert.match(stories, /export const radiusTokens/);
+  assert.match(stories, /export const componentTokens/);
+  assert.match(stories, /components\.textarea\.min-height/);
   assert.doesNotMatch(css, /--chart-|--sidebar-/);
   assert.equal(f.run("--check").status, 0);
 });

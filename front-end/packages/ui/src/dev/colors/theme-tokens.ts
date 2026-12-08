@@ -158,3 +158,195 @@ export const radiusTokens = [
     "value": "1.625rem"
   }
 ] as const;
+export const componentTokens = [
+  {
+    "name": "components.button.height.xs",
+    "variable": "--button-height-xs",
+    "value": "2rem"
+  },
+  {
+    "name": "components.button.height.small",
+    "variable": "--button-height-small",
+    "value": "2.25rem"
+  },
+  {
+    "name": "components.button.height.default",
+    "variable": "--button-height-default",
+    "value": "2.5rem"
+  },
+  {
+    "name": "components.button.height.large",
+    "variable": "--button-height-large",
+    "value": "3rem"
+  },
+  {
+    "name": "components.button.padding-inline.xs",
+    "variable": "--button-padding-inline-xs",
+    "value": "0.5rem"
+  },
+  {
+    "name": "components.button.padding-inline.default",
+    "variable": "--button-padding-inline-default",
+    "value": "0.625rem"
+  },
+  {
+    "name": "components.button.gap",
+    "variable": "--button-gap",
+    "value": "0.25rem"
+  },
+  {
+    "name": "components.button.font-size.small",
+    "variable": "--button-font-size-small",
+    "value": "0.875rem"
+  },
+  {
+    "name": "components.button.font-size.default",
+    "variable": "--button-font-size-default",
+    "value": "1rem"
+  },
+  {
+    "name": "components.button.line-height",
+    "variable": "--button-line-height",
+    "value": 1.5
+  },
+  {
+    "name": "components.button.icon-size.xs",
+    "variable": "--button-icon-size-xs",
+    "value": "0.75rem"
+  },
+  {
+    "name": "components.button.icon-size.default",
+    "variable": "--button-icon-size-default",
+    "value": "1rem"
+  },
+  {
+    "name": "components.button.primary.hover-background",
+    "variable": "--button-primary-hover-background",
+    "value": "#364996"
+  },
+  {
+    "name": "components.button.third.hover-opacity",
+    "variable": "--button-third-hover-opacity",
+    "value": 0.8
+  },
+  {
+    "name": "components.button.destructive.hover-opacity",
+    "variable": "--button-destructive-hover-opacity",
+    "value": 0.8
+  },
+  {
+    "name": "components.button.disabled.opacity",
+    "variable": "--button-disabled-opacity",
+    "value": 0.5
+  },
+  {
+    "name": "components.input.height.default",
+    "variable": "--input-height-default",
+    "value": "2.5rem"
+  },
+  {
+    "name": "components.input.padding-inline",
+    "variable": "--input-padding-inline",
+    "value": "0.625rem"
+  },
+  {
+    "name": "components.input.padding-block",
+    "variable": "--input-padding-block",
+    "value": "0.25rem"
+  },
+  {
+    "name": "components.input.font-size",
+    "variable": "--input-font-size",
+    "value": "0.875rem"
+  },
+  {
+    "name": "components.input.line-height",
+    "variable": "--input-line-height",
+    "value": 1.5
+  },
+  {
+    "name": "components.input.disabled.background",
+    "variable": "--input-disabled-background",
+    "value": "#E5E5E580"
+  },
+  {
+    "name": "components.input.disabled.opacity",
+    "variable": "--input-disabled-opacity",
+    "value": 0.5
+  },
+  {
+    "name": "components.icon-button.size.xs",
+    "variable": "--icon-button-size-xs",
+    "value": "1.5rem"
+  },
+  {
+    "name": "components.icon-button.size.small",
+    "variable": "--icon-button-size-small",
+    "value": "2rem"
+  },
+  {
+    "name": "components.icon-button.size.default",
+    "variable": "--icon-button-size-default",
+    "value": "2.5rem"
+  },
+  {
+    "name": "components.icon-button.size.large",
+    "variable": "--icon-button-size-large",
+    "value": "3rem"
+  },
+  {
+    "name": "components.icon-button.icon-size.xs",
+    "variable": "--icon-button-icon-size-xs",
+    "value": "0.75rem"
+  },
+  {
+    "name": "components.icon-button.icon-size.default",
+    "variable": "--icon-button-icon-size-default",
+    "value": "1rem"
+  },
+  {
+    "name": "components.icon-button.primary.hover-opacity",
+    "variable": "--icon-button-primary-hover-opacity",
+    "value": 0.8
+  },
+  {
+    "name": "components.badge.height.default",
+    "variable": "--badge-height-default",
+    "value": "1.375rem"
+  },
+  {
+    "name": "components.checkbox.size",
+    "variable": "--checkbox-size",
+    "value": "1rem"
+  },
+  {
+    "name": "components.checkbox.icon-size",
+    "variable": "--checkbox-icon-size",
+    "value": "0.875rem"
+  },
+  {
+    "name": "components.textarea.min-height",
+    "variable": "--textarea-min-height",
+    "value": "4rem"
+  },
+  {
+    "name": "components.textarea.font-size",
+    "variable": "--textarea-font-size",
+    "value": "0.875rem"
+  },
+  {
+    "name": "components.textarea.line-height",
+    "variable": "--textarea-line-height",
+    "value": 1.5
+  },
+  {
+    "name": "components.textarea.disabled.background",
+    "variable": "--textarea-disabled-background",
+    "value": "#F5F5F580"
+  },
+  {
+    "name": "components.textarea.disabled.opacity",
+    "variable": "--textarea-disabled-opacity",
+    "value": 0.5
+  }
+] as const;

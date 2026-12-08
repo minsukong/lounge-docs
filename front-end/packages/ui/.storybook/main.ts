@@ -3,7 +3,6 @@ import { fileURLToPath } from "node:url";
 
 const config: StorybookConfig = {
   stories: ["../src/**/*.stories.@(ts|tsx)", "../../../web/src/**/*.stories.@(ts|tsx)"],
-  staticDirs: ["./public"],
   addons: ["@storybook/addon-docs"],
   framework: "@storybook/nextjs-vite",
   viteFinal: async (config) => {

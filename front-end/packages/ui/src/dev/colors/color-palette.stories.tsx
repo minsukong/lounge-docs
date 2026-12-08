@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { radiusTokens, themeTokens } from "./theme-tokens";
+import { componentTokens, radiusTokens, themeTokens } from "./theme-tokens";
 
 function ThemeColors({ mode = "light" }: { mode?: "light" | "dark" }) {
   return (
@@ -34,11 +34,41 @@ function ThemeColors({ mode = "light" }: { mode?: "light" | "dark" }) {
 }
 
 const meta = {
-  title: "Foundations/Colors",
+  title: "Foundations/Tokens",
   component: ThemeColors,
   render: (args, context) => <ThemeColors {...args} mode={context.globals.theme === "dark" ? "dark" : "light"} />,
   parameters: { layout: "fullscreen", controls: { disable: true } },
 } satisfies Meta<typeof ThemeColors>;
 export default meta;
 type Story = StoryObj<typeof meta>;
-export const Lounge: Story = { name: "의미 토큰과 라운드" };
+export const Lounge: Story = { name: "색상과 모서리" };
+
+export const Components: Story = {
+  name: "컴포넌트 변수",
+  render: () => (
+    <main className="mx-auto min-h-screen max-w-5xl space-y-4 bg-background px-5 py-8 text-foreground">
+      <h1 className="text-2xl font-semibold">lounge 컴포넌트 토큰</h1>
+      <p className="text-sm text-muted-foreground">치수는 Figma의 16px을 1rem으로 환산한 값이에요.</p>
+      <div className="overflow-x-auto">
+        <table className="w-full border-collapse text-left text-sm">
+          <thead>
+            <tr className="border-b">
+              <th scope="col" className="py-2 pr-4">Tokens Studio</th>
+              <th scope="col" className="py-2 pr-4">CSS 변수</th>
+              <th scope="col" className="py-2">값</th>
+            </tr>
+          </thead>
+          <tbody>
+            {componentTokens.map(({ name, variable, value }) => (
+              <tr key={name} className="border-b">
+                <th scope="row" className="py-2 pr-4 font-normal"><code>{name}</code></th>
+                <td className="py-2 pr-4"><code>{variable}</code></td>
+                <td className="py-2 whitespace-nowrap">{value}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </main>
+  ),
+};

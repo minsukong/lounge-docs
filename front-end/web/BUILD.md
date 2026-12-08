@@ -41,9 +41,9 @@ node dist/runtime/server.js
 | 테스트 | `*.test.tsx`, `src/test/`, Vitest 설정. 운영 검사·배포에서 제외 |
 | 문서·지침 | `docs/`, `work/`, `AGENTS.md`, `README.md`, `LINT.md`, `BUILD.md`. 배포에서 제외 |
 
-개발 검수 화면은 `npm run dev` 실행 후 `/preview`, `/preview/components`, `/preview/states`, `/preview/settings`에서 확인합니다. 기존 검수 링크와 Storybook의 가상 경로도 이 위치로 맞췄습니다. 운영에서는 해당 라우트가 생성되지 않습니다.
+개발 검수 화면은 `npm run dev` 실행 후 `/preview`에서 확인합니다. Storybook에서는 `Foundations/Preview`의 공통 UI와 `App/Routes`의 단독 경로 화면을 검수합니다. 운영 빌드에서 `/preview`는 제외됩니다.
 
-현재 실제 서비스 화면은 아직 구현하지 않았습니다. 운영의 `/`는 더라운지 이름과 준비 안내를 표시하는 기본 진입 화면입니다. 검수용 메뉴·입력 폼·상태 선택·테마 설정은 운영 화면에 포함하지 않습니다.
+운영의 `/`는 더라운지 기본 진입 화면입니다. 운영 앱은 공통 레이아웃에 로딩·오류·404를 표시하며, 공통 UI 검수는 개발 전용 `/preview`와 Storybook에서 확인합니다.
 
 ## 제외 방법
 

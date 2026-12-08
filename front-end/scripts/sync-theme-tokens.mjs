@@ -46,7 +46,7 @@ function collectSharedTokens(group, path = []) {
       if (sharedTokens.some((entry) => entry.property === property)) {
         throw new Error(`Duplicate CSS property: ${property}`);
       }
-      sharedTokens.push({ property, value, radius: parts[0] === "radius" });
+      sharedTokens.push({ name: parts.join("."), property, value, radius: parts[0] === "radius" });
     } else {
       collectSharedTokens(token, parts);
     }
@@ -85,9 +85,13 @@ const radiusTokens = sharedTokens.filter(({ radius }) => radius).map(({ property
   variable: `--lounge-${property}`,
   value,
 }));
+const componentTokens = sharedTokens
+  .filter(({ name }) => name.startsWith("components."))
+  .map(({ name, property, value }) => ({ name, variable: `--${property}`, value }));
 const data = `// Generated from ${sourcePath}; development reference only.
 export const themeTokens = ${JSON.stringify(rows, null, 2)} as const;
 export const radiusTokens = ${JSON.stringify(radiusTokens, null, 2)} as const;
+export const componentTokens = ${JSON.stringify(componentTokens, null, 2)} as const;
 `;
 
 const outputs = [

@@ -15,12 +15,7 @@
     "./sheet": "./src/components/sheet.tsx",
     "./skeleton": "./src/components/skeleton.tsx",
     "./textarea": "./src/components/textarea.tsx",
-    "./status-panel": "./src/components/status-panel.tsx",
-    "./preview": "./src/dev/foundation-preview.tsx",
-    "./preview/components": "./src/dev/components-screen.tsx",
-    "./preview/states": "./src/dev/states-screen.tsx",
-    "./preview/sample-form": "./src/dev/sample-form.tsx",
-    "./preview/theme": "./src/dev/theme.tsx"
+    "./preview": "./src/dev/component-preview.tsx"
   },
   "sideEffects": [
     "**/*.css"

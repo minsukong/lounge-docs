@@ -5,6 +5,3 @@
 @source not "../test";
 @source not "../**/*.stories.tsx";
 @source not "../**/*.test.tsx";
-
-.app-shell { min-height: 100vh; padding-top: env(safe-area-inset-top, 0px); }
-@supports (min-height: 100dvh) { .app-shell { min-height: 100dvh; } }

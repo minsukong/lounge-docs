@@ -26,7 +26,7 @@
   [data-slot="dialog-overlay"], [data-slot="sheet-overlay"] { background: rgba(0, 0, 0, 0.1); }
   [data-slot="card"], [data-slot="dialog-content"] { border: 1px solid var(--border); }
   [data-slot="card-footer"] { background: var(--muted); }
-  [data-slot="badge"][data-variant="destructive"] { border-color: var(--destructive); }
+  [data-slot="badge"][data-variant="outline"] { box-shadow: inset 0 0 0 1px var(--border); }
 }
 @supports not selector(:has(*)) {
   [data-slot="card"] { --card-spacing: 1rem; }

@@ -1,3 +1,9 @@
-import { HomeScreen } from "@/dev/foundation/home-screen";
+import type { Metadata } from "next";
+import { ComponentPreview } from "@lounge/ui/preview";
+import "./preview.dev.css";
 
-export default function HomePage() { return <HomeScreen />; }
+export const metadata: Metadata = { title: "공통 UI 검수" };
+
+export default function PreviewPage() {
+  return <ComponentPreview />;
+}

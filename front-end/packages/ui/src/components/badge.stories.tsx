@@ -6,4 +6,5 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const Secondary: Story = { args: { variant: "secondary" } };
+export const Destructive: Story = { args: { variant: "destructive", children: "사용 중지" } };
 export const Outline: Story = { args: { variant: "outline" } };
