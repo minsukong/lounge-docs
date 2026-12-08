@@ -34,7 +34,7 @@
 | [기능 명세 양식](spec-template.md) | 여러 카드에 걸친 기능의 합의된 흐름·정책·계약을 묶고, 남은 결정 ID와 연결한다. |
 | [작업 카드 양식](task-card.md) | 실제 카드에 명세·DEC·IA·계약 근거와 허용 범위·Ready·검증을 기록한다. |
 | [진행 현황](progress.md) | 실제 카드의 Ready·진행 상태·차단 조건만 요약한다. 상세 근거는 카드에 두며 IA 후보를 자동으로 작업으로 바꾸지 않는다. |
-| [IA 기준](ia-baseline.md) | IA 원본 → ia-inventory.csv → ia-audit.md로 출처를 추적한다. IA ID와 DEC·카드 ID를 구분한다. |
+| [IA 기준](ia-baseline.md) | 원본 시트·행과 IA ID를 확인하고 WBS ID·DEC·카드를 연결한다. |
 
 현재 Backend 협의가 충분히 이루어지지 않은 상태이므로 기획 확인과 연동 계약 확인을 구분합니다. 질문 해소와 실제 구현·통합 완료는 별도로 기록합니다.
 
@@ -147,7 +147,7 @@ AI 도구별 선택적 연결 안내. 직접 파일 읽기가 기본이며 스�
 
 ## 5. IA 자료의 역할과 신뢰도
 
-IA는 화면과 메뉴의 뼈대이며 확정 정책을 대신하지 않습니다. 더라운지_IA FO_v0.2.xlsx는 HTML 내보내기 폴더입니다. 원본은 보존합니다. 기존 550개 추출 레코드는 작업 수가 아니며 병합 셀 의미를 자동 추론하지 않습니다. 현재 IA 원본과 추출 해시가 불일치하므로 최신 대조 결과로 사용하지 않고, 필요한 원본 행을 확인합니다.
+현행 FO IA v0.8은 APP·WEB 통합 시트와 판매채널·PO·OO·OO-K 시트를 제공합니다. 원본 시트·행·화면 ID로 화면을 확인하고, WBS v4.0의 작업 ID·일정·의존성을 연결합니다. 실제 인계·API 제공·승인은 카드에서 확인합니다.
 
 ### [docs/workflow/ia-baseline.md](ia-baseline.md)
 
@@ -155,11 +155,11 @@ IA 활용 범위·원본·충돌 처리·추출 제한을 설명합니다. 기�
 
 ### [docs/workflow/ia-inventory.csv](ia-inventory.csv)
 
-원본 파일·행·화면 ID·문맥·해시를 기록한 생성 자료입니다. 검색과 추적에 사용하며 직접 고치지 않습니다.
+원본 시트·행·화면 ID·메뉴·구현 표시·해시를 기록한 생성 자료입니다. 검색과 추적에 사용하며 직접 고치지 않습니다.
 
 ### [docs/workflow/ia-audit.md](ia-audit.md)
 
-파일별 ID와 progress 후보의 대조 자료입니다. ID 존재가 이름·담당·정책의 정확성을 보장하지 않습니다.
+시트별 행·ID, Native·Web view 표시와 공백·중복 ID를 대조합니다.
 
 원본 역할: 00_FO 메뉴구조도는 메뉴 구조, MO_WEB은 모바일 웹 후보, APP은 Native·웹뷰 후보, WEB은 FO 웹(PC WEB·반응형 홈페이지), 판매채널은 추가 협의가 필요한 범위입니다. PO는 파트너오피스, OO는 현장운영시스템 후보로 담당과 과업 포함 여부를 확인합니다. 화면ID_규격·표지·승인내역은 배경 자료이며 개별 API 계약 승인을 대신하지 않습니다.
 
@@ -280,7 +280,7 @@ AGENTS.md → docs/AGENTS.md → docs/workflow/AGENTS.md를 읽어줘.
 
 ### [docs/workflow/scripts/refresh_ia.py](scripts/refresh_ia.py)
 
-원본 HTML에서 ID·근거를 추출해 inventory와 audit를 재생성합니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.
+IA XLSX의 TO-BE 원본 행으로 inventory와 audit를 재생성합니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.
 
 ### [docs/workflow/scripts/validate_workflow.py](scripts/validate_workflow.py)
 
@@ -293,7 +293,7 @@ AGENTS.md → docs/AGENTS.md → docs/workflow/AGENTS.md를 읽어줘.
 ```text
 문서 저장소 루트에서:
 python docs/workflow/scripts/validate_workflow.py
-python docs/workflow/scripts/refresh_ia.py
+python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"
 
 선택적 미리보기:
 python docs/workflow/scripts/export_skills.py --workspace "<기존 코드 폴더>" --agent codex
@@ -309,4 +309,4 @@ lounge-workflow.json: 문서 위치 연결
 
 기획·운영은 정책, BE는 서버 계약, Native는 Bridge·기기 동작, FE는 UI·웹 상태·웹뷰 사용 경계를 담당합니다. 작업자는 카드와 검증을 갱신하고 리뷰어는 범위·완료 조건을 확인합니다. AI는 질문·초안·허용된 구현을 지원합니다.
 
-카드에는 변경 결과·실제 파일·검증 Pass / Fail / Not Run / N/A·남은 차단 조건·다음 행동을 남깁니다. decisions에는 결정 담당과 근거, progress에는 카드 링크와 현재 상태를 남깁니다. Cline 전용 .cline/과 .clinerules/는 공용 저장소에서 제거했습니다. 도구별 연결은 각자 선택합니다. Phase 0의 실행 기반·공통 UI·홈페이지 preview는 후속 카드 범위에서 완료됐으며, 실제 서비스 기능·계약 연동과 Phase 0 전체는 미완료입니다. 현재 상태와 다음 행동은 progress 및 실제 카드에서 확인합니다. 인증·회원·결제 정책·계약·판매채널·PO·OO 범위는 관련 작업에서 확인해야 합니다. 문서 검사와 모델 실행·제품 Build·실기기 검증은 별개입니다. 첫 참여자는 usage-guide를 읽고 작은 기능 하나의 근거·질문·카드를 만든 뒤 Ready 판단부터 시작합니다.
+카드에는 변경 결과·실제 파일·검증 Pass / Fail / Not Run / N/A·남은 차단 조건·다음 행동을 남깁니다. decisions에는 결정 담당과 근거, progress에는 카드 링크와 현재 상태를 남깁니다. Cline 전용 .cline/과 .clinerules/는 공용 저장소에서 제거했습니다. 도구별 연결은 각자 선택합니다. Phase 0의 실행 기반·공통 UI·홈페이지 preview는 후속 카드 범위에서 완료됐으며, 실제 서비스 기능·계약 연동과 Phase 0 전체는 미완료입니다. 현재 상태와 다음 행동은 progress 및 실제 카드에서 확인합니다. 인증·회원·결제 정책과 판매채널·운영 화면의 상세 범위는 관련 계약·카드에서 확인합니다. PO는 현 WBS의 우리 FE 범위·실적 집계에서 제외합니다. 문서 검사와 모델 실행·제품 Build·실기기 검증은 별개입니다. 첫 참여자는 usage-guide를 읽고 작은 기능 하나의 근거·질문·카드를 만든 뒤 Ready 판단부터 시작합니다.

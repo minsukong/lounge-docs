@@ -72,6 +72,11 @@
 - Lint가 발견하지 못하는 항목(스크린 리더, 대비, 모션, 터치)은 수작업으로 검증합니다.
 - VoiceOver(iOS)와 TalkBack(Android)으로 핵심 업무 시나리오를 수행합니다.
 
+## UI 변경 리뷰
+
+- 폼·탐색·팝업을 바꾸면 변경한 화면과 공통 부품에서 접근 가능한 이름, 라벨과 오류 연결, 키보드 탐색, 터치 조작 영역을 확인합니다. 긴 문구와 좁은 화면에서도 핵심 정보와 조작 요소가 보이는지 확인합니다. [Web Interface Guidelines](https://vercel.com/design/guidelines) · [리뷰 스킬 원문](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md)
+- 실제 동작은 브라우저에서 확인합니다. Dialog의 경우 열었을 때 내부 포커스, `Tab`·`Shift+Tab` 이동, `Escape` 닫기와 닫힌 뒤 포커스 복귀를 확인합니다. 프로젝트 지원 환경인 Safari 15와 모바일 WebView는 실제로 확인한 항목과 미확인 항목을 구분해 기록합니다. [W3C Dialog 패턴](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
+
 ## 확장 검토
 
 - Accessibility Mark(KACA) 취득 시 시나리오 기반 수작업 검증 보고서를 작성합니다.

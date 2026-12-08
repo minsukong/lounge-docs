@@ -1,149 +1,160 @@
-"""Read exported IA HTML; generate traceable IDs without deciding product scope."""
+"""Build the documentation inventory from the TO-BE sheets of the FO IA workbook."""
+import argparse
 import csv
 import hashlib
 import io
+import posixpath
 import re
-from html.parser import HTMLParser
+from collections import Counter
 from pathlib import Path
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
 
-ROOT = Path(__file__).resolve().parents[3]
-WORKFLOW = ROOT / "docs" / "workflow"
-IA = ROOT / "work" / "더라운지_IA FO_v0.2.xlsx"
-SOURCES = [
-    "01.FO(MO_WEB)_IA.html", "01.FO_APP_IA.html", "01.FO_WEB_IA.html",
-    "01.FO_판매채널_IA.html", "03.PO_IA.html", "04.OO_IA.html",
-]
-ID_RE = re.compile(r"\b(?:MO|FO|PW|PO|OO|APP)-[A-Z]{3}-[A-Z][0-9]{6}\b")
+WORKFLOW = Path(__file__).resolve().parents[1]
+APP = "TO-BE  FO_APPWEB"
+SHEETS = (APP, "TO-BE  FO_판매채널", "TO-BE  PO-PO-K", "TO-BE  OO", "TO-BE  OO_K")
+FIELDS = (
+    "source_sheet", "source_row", "source_no", "screen_id", "category",
+    "depth_1", "depth_2", "depth_3", "depth_4", "page_type",
+    "native", "webview", "api", "app", "pc", "mo", "app_view", "source_sha256",
+)
+SCREEN_ID = re.compile(r"[A-Z]{2}-[A-Z]{3}-[A-Z][0-9]{6}")
+SHEET_NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+REL_ID = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
 
-class Rows(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.rows = []
-        self.row = None
-        self.cell = None
-    def handle_starttag(self, tag, attrs):
-        if tag == "tr":
-            self.row = []
-        elif tag in ("td", "th") and self.row is not None:
-            self.cell = []
-        elif tag == "br" and self.cell is not None:
-            self.cell.append(" ")
-    def handle_data(self, data):
-        if self.cell is not None:
-            self.cell.append(data)
-    def handle_endtag(self, tag):
-        if tag in ("td", "th") and self.cell is not None:
-            self.row.append(re.sub(r"\s+", " ", "".join(self.cell)).strip())
-            self.cell = None
-        elif tag == "tr" and self.row is not None:
-            self.rows.append(self.row)
-            self.row = None
 
-def platform_audit(lines, records):
-    lines += ["", "## APP·WEB View와 ID 추출 주의", "",
-              "파일 제목이나 FO 접두어 대신 각 행의 View 셀을 기준으로 구분합니다. View는 화면 구현 구분이며 API·권한·외부 앱 실행 등의 Bridge 계약 확정을 대신하지 않습니다.", "",
-              "| 원본 파일 | ID가 있는 행 | 고유 ID | Native 행 / 고유 ID | WebView 행 / 고유 ID |",
-              "| --- | --- | --- | --- | --- |"]
-    for name in ("01.FO_APP_IA.html", "01.FO_WEB_IA.html"):
-        subset = [r for r in records if r["source_file"] == name]
-        groups = {view: [r for r in subset if view in [v.strip().lower() for v in r["raw_after_id"].split("|")]] for view in ("native", "webview")}
-        measure = lambda rows: str(len(rows)) + " / " + str(len({r["screen_id"] for r in rows}))
-        lines.append("| " + name + " | " + str(len(subset)) + " | " + str(len({r["screen_id"] for r in subset})) + " | " + measure(groups["native"]) + " | " + measure(groups["webview"]) + " |")
-    lines += ["", "### APP에서 Native로 남은 행", "",
-              "아래는 현재 원본의 Native 표기입니다. 원본 메뉴·기능 설명 간 차이나 실제 구현·메시지 계약은 별도로 확인합니다.", "",
-              "| 원본 행 | ID | ID 앞 원본 셀 텍스트 |", "| --- | --- | --- |"]
-    for r in records:
-        if r["source_file"] == "01.FO_APP_IA.html" and "native" in [v.strip().lower() for v in r["raw_after_id"].split("|")]:
-            context = r["raw_context"].replace("|", " / ").strip(" / ")
-            lines.append("| " + r["source_row"] + " | " + r["screen_id"] + " | " + context + " |")
-    lines += ["", "### View는 있으나 유효 ID를 추출하지 못한 행", "",
-              "유효 ID 미추출은 기능 제외나 삭제 승인이 아닙니다. ID 공백·수식 오류와 원본 메뉴를 함께 확인하고, 과거 ID를 임의로 새 ID에 대응시키지 않습니다.", ""]
-    for name in ("01.FO_APP_IA.html", "01.FO_WEB_IA.html"):
-        parser = Rows()
-        parser.feed((IA / name).read_text(encoding="utf-8-sig"))
-        unresolved = [cells for cells in parser.rows if cells and cells[0].isdigit() and any(c.lower() in ("native", "webview") for c in cells) and not any(ID_RE.search(c) for c in cells)]
-        refs = [cells[0] for cells in parser.rows if cells and cells[0].isdigit() and any("#REF!" in c for c in cells)]
-        lines.append("- " + name + ": View가 있으나 유효 ID가 없는 행 " + str(len(unresolved)) + "개. 원본 행: " + (", ".join(c[0] for c in unresolved) or "없음") + ".")
-        lines.append("- " + name + ": #REF! 표시 원본 행: " + (", ".join(refs) or "없음") + ".")
-        by_id = {}
-        for r in records:
-            if r["source_file"] == name:
-                by_id.setdefault(r["screen_id"], []).append(r["source_row"])
-        for screen_id, rows in sorted(by_id.items()):
-            if len(rows) > 1:
-                lines.append("- " + name + ": 동일 ID " + screen_id + "가 원본 행 " + ", ".join(rows) + "에 존재합니다. 파일·행을 함께 보존하며 같은 화면인지 별도 확인합니다.")
+def text_cells(root):
+    return "".join(node.text or "" for node in root.iter(SHEET_NS + "t"))
 
-def build():
-    records, counts, hashes, file_ids = [], {}, {}, {}
-    for name in SOURCES:
-        path = IA / name
-        data = path.read_bytes()
-        hashes[name] = hashlib.sha256(data).hexdigest()
-        parser = Rows()
-        parser.feed(data.decode("utf-8-sig"))
-        seen = set()
-        for sequence, cells in enumerate(parser.rows, 1):
-            source_row = cells[0] if cells and cells[0].isdigit() else "html-tr-" + str(sequence)
-            for index, cell in enumerate(cells):
-                for screen_id in sorted(set(ID_RE.findall(cell))):
-                    seen.add(screen_id)
-                    records.append({
-                        "source_file": name, "source_row": source_row,
-                        "screen_id": screen_id,
-                        "raw_context": " | ".join(cells[1:index]),
-                        "raw_after_id": " | ".join(cells[index + 1:]),
-                        "source_sha256": hashes[name],
-                    })
-        counts[name] = len(seen)
-        file_ids[name] = seen
+
+def read_cells(row, shared):
+    values = {}
+    for cell in row.iterfind(SHEET_NS + "c"):
+        column = cell.attrib["r"].rstrip("0123456789")
+        if len(column) != 1 or column not in "ABCDEFGHIJKLM":
+            continue
+        value = cell.findtext(SHEET_NS + "v", "")
+        data_type = cell.get("t")
+        if data_type == "s":
+            value = shared[int(value)]
+        elif data_type == "inlineStr":
+            value = text_cells(cell)
+        values[column] = "\n".join(line.rstrip() for line in value.strip().splitlines())
+    return values
+
+
+def extract(source):
+    original = source.read_bytes()
+    digest = hashlib.sha256(original).hexdigest()
+    records = []
+    with ZipFile(io.BytesIO(original)) as archive:
+        workbook = ET.fromstring(archive.read("xl/workbook.xml"))
+        relationships = ET.fromstring(archive.read("xl/_rels/workbook.xml.rels"))
+        targets = {item.attrib["Id"]: item.attrib["Target"] for item in relationships}
+        sheets = {sheet.attrib["name"]: targets[sheet.attrib[REL_ID]]
+                  for sheet in workbook.iter(SHEET_NS + "sheet")}
+        shared = []
+        if "xl/sharedStrings.xml" in archive.namelist():
+            shared = [text_cells(item) for item in ET.fromstring(archive.read("xl/sharedStrings.xml"))]
+        for name in SHEETS:
+            target = sheets[name]
+            path = target.lstrip("/") if target.startswith("/") else posixpath.normpath("xl/" + target)
+            sheet = ET.fromstring(archive.read(path))
+            rows = sheet.findall(f"{SHEET_NS}sheetData/{SHEET_NS}row")
+            headers = {row.attrib["r"]: read_cells(row, shared) for row in rows[:3]}
+            header_number = "3" if name == APP else "2"
+            header = headers.get(header_number, {})
+            if header.get("G") != "화면 ID" or header.get("H") != "Page Type":
+                raise ValueError(f"{name}: 화면 ID 및 Page Type 열을 확인하세요.")
+            view_columns = "IJ" if name == APP else "LM"
+            expected = ("Native", "Web view") if name == APP else ("APP view", "Web view")
+            if tuple(header.get(column) for column in view_columns) != expected:
+                raise ValueError(f"{name}: 구현 표시 열을 확인하세요.")
+            for row in rows:
+                number = row.attrib["r"]
+                if int(number) < 4:
+                    continue
+                cells = read_cells(row, shared)
+                if not any(cells.get(column) for column in "ABCDEFG"):
+                    continue
+                values = [cells.get(column, "") for column in "AGBCDEFH"]
+                if name == APP:
+                    flags = [cells.get(column, "") for column in "IJK"] + ["", "", "", ""]
+                else:
+                    flags = ["", cells.get("M", ""), ""]
+                    flags += [cells.get(column, "") for column in "IJKL"]
+                records.append(dict(zip(FIELDS, (name, number, *values, *flags, digest), strict=True)))
+    return records
+
+
+def render_inventory(records):
     output = io.StringIO(newline="")
-    fields = ["source_file", "source_row", "screen_id", "raw_context", "raw_after_id", "source_sha256"]
-    writer = csv.DictWriter(output, fieldnames=fields, lineterminator="\n")
+    writer = csv.DictWriter(output, fieldnames=FIELDS, lineterminator="\n")
     writer.writeheader()
     writer.writerows(records)
-    progress = (WORKFLOW / "progress.md").read_text(encoding="utf-8-sig")
-    progress_ids = set(ID_RE.findall(progress))
-    all_ids = set().union(*file_ids.values()) if file_ids else set()
-    progress_only = sorted(progress_ids - all_ids)
-    per_file = {}
-    for name in SOURCES:
-        ids = file_ids[name]
-        unlisted = sorted(ids - progress_ids)
-        families = {}
-        for screen_id in unlisted:
-            families[screen_id[:10]] = families.get(screen_id[:10], 0) + 1
-        per_file[name] = (len(ids & progress_ids), unlisted, families)
-    lines = [
-        "# IA ID 자동 대조 결과", "",
-        "로컬 HTML export의 셀 텍스트를 기계적으로 추출한 결과입니다. 고유 ID 수는 개발 화면 수·확정 범위·작업량이 아닙니다.",
-        "병합 셀의 의미를 보정하거나 취소·승인 여부를 자동 판정하지 않습니다. 같은 ID라도 원본 파일·행을 함께 확인합니다.", "",
-        "| 원본 파일 | 파일 내부 고유 ID 수 |", "| --- | --- |",
+    return output.getvalue()
+
+
+def item_name(row):
+    name = " / ".join(row[f"depth_{level}"] for level in range(1, 5) if row[f"depth_{level}"])
+    if not name:
+        name = row["category"] or "이름 셀 공백"
+    return name.replace("\n", " ").replace("|", r"\|")
+
+
+def render_audit(records):
+    out = [
+        "# IA 시트·원본 행 대조", "",
+        "기준 파일과 적용 방법은 [IA·WBS 기준](ia-baseline.md)을 확인합니다.",
+        "TO-BE 5개 시트에서 A:G에 값이 있는 데이터 행을 추출합니다. AS-IS·매핑 시트와 하단 합계 행은 집계에서 제외합니다.",
+        "행 수는 공백 ID·중복 ID·레이어 등 원본 항목을 포함합니다. 화면 구현 건수와 WBS 작업량은 카드별로 산정합니다.", "",
+        "| TO-BE 시트 | 원본 행 수 | 규격 ID가 있는 행 | 고유 ID | 공백·비규격 ID 행 |",
+        "| --- | ---: | ---: | ---: | ---: |",
     ]
-    lines.extend("| " + name + " | " + str(counts[name]) + " |" for name in SOURCES)
-    lines += ["", "## progress 열거 ↔ 원본 파일 대조", "",
-              "progress의 정확한 ID: " + str(len(progress_ids)) + "개. 와일드카드와 화면군 요약은 세지 않습니다.",
-              "\"progress에 없는 ID\"는 원본에 있으나 progress에 행으로 없는 것입니다. APP·WEB 자료는 progress에서 화면군으로만 다루므로 전수가 열거되지 않습니다.", "",
-              "| 원본 파일 | progress에 열거 | progress에 없는 ID | 없는 ID 화면군 |", "| --- | --- | --- | --- |"]
-    for name in SOURCES:
-        listed, unlisted, families = per_file[name]
-        family_text = ", ".join(key + " " + str(families[key]) for key in sorted(families)) or "-"
-        lines.append("| " + name + " | " + str(listed) + " | " + str(len(unlisted)) + " | " + family_text + " |")
-    lines += ["", "## progress에만 있는 ID", "",
-              "어느 원본 파일에서도 찾지 못한 ID입니다. 화면명·기능 확인 전까지 후보로 유지하고 삭제하지 않습니다.", "",
-              "- " + (", ".join(progress_only) if progress_only else "없음"), "",
-              "ID의 존재만 비교했으며 같은 ID의 화면명·기능·플랫폼 책임이 일치하는지는 별도 검토해야 합니다.", "",
-              "## 교차 파일 ID", "",
-              "APP·WEB·판매채널의 FO 접두어는 담당·공유 구현·동일 기능을 보증하지 않습니다.",
-              "교차 파일의 동일 ID는 삭제하거나 합치지 않고 inventory에서 원본 파일·행을 확인합니다.", "",
-              "## 원본 해시", "",
-              "원본 갱신을 식별하기 위한 SHA-256입니다. 스크립트는 원본을 읽기만 합니다.", ""]
-    lines.extend("- " + name + ": " + hashes[name] for name in SOURCES)
-    platform_audit(lines, records)
-    return output.getvalue(), "\n".join(lines) + "\n", counts, progress_only
+    valid = [row for row in records if SCREEN_ID.fullmatch(row["screen_id"])]
+    for sheet in SHEETS:
+        sheet_rows = [row for row in records if row["source_sheet"] == sheet]
+        ids = {row["screen_id"] for row in valid if row["source_sheet"] == sheet}
+        id_rows = sum(row["source_sheet"] == sheet for row in valid)
+        out.append(f"| `{sheet}` | {len(sheet_rows)} | {id_rows} | {len(ids)} | {len(sheet_rows) - id_rows} |")
+    out += ["", "## FO APP/WEB의 구현 표시", "",
+            "I열 Native와 J열 Web view에서 `ㅇ`와 영문 `o`를 표시로 셉니다. 두 열이 모두 표시된 행도 보존합니다.",
+            "표시는 원본 행의 속성입니다. 실행 채널·구현 분담·Bridge 책임과 취소선 여부는 기획 및 계약과 대조합니다.", "",
+            "| Native만 | Web view만 | 둘 다 | 표시 공백 |", "| ---: | ---: | ---: | ---: |"]
+    app = [row for row in records if row["source_sheet"] == APP]
+    marks = {"ㅇ", "o", "O"}
+    view = Counter((row["native"] in marks, row["webview"] in marks) for row in app)
+    out.append("| " + " | ".join(str(view[key]) for key in [(True, False), (False, True),
+                                                            (True, True), (False, False)]) + " |")
+    out += ["", "### Native 표시 행", "", "| 원본 행 | 화면 ID | 해당 행의 메뉴 | Web view 표시 |",
+            "| ---: | --- | --- | --- |"]
+    for row in app:
+        if row["native"] in marks:
+            out.append(f"| {row['source_row']} | {row['screen_id'] or '공백'} | {item_name(row)} | {row['webview'] or '공백'} |")
+    out += ["", "## 공백·비규격 ID", "", "| 시트 | 원본 행 | 화면 ID 셀 | 해당 행의 메뉴 |",
+            "| --- | ---: | --- | --- |"]
+    for row in records:
+        if not SCREEN_ID.fullmatch(row["screen_id"]):
+            out.append(f"| `{row['source_sheet']}` | {row['source_row']} | {row['screen_id'] or '공백'} | {item_name(row)} |")
+    out += ["", "## 중복 ID", "", "| ID | 원본 위치 |", "| --- | --- |"]
+    counts = Counter(row["screen_id"] for row in valid)
+    for identifier in sorted(key for key, count in counts.items() if count > 1):
+        locations = [f"`{row['source_sheet']}` {row['source_row']}행"
+                     for row in valid if row["screen_id"] == identifier]
+        out.append(f"| `{identifier}` | {', '.join(locations)} |")
+    out += ["", "## 원본 해시", "", f"- IA XLSX SHA-256 `{records[0]['source_sha256']}`", ""]
+    return "\n".join(out)
+
 
 if __name__ == "__main__":
-    inventory, audit, counts, progress_only = build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path, help="Drive에서 내려받은 FO IA .xlsx")
+    args = parser.parse_args()
+    rows = extract(args.source)
+    if not rows or {row["source_sheet"] for row in rows} != set(SHEETS):
+        parser.error("TO-BE 5개 시트와 데이터 행을 확인하세요.")
+    inventory = render_inventory(rows)
+    audit = render_audit(rows)
     (WORKFLOW / "ia-inventory.csv").write_text(inventory, encoding="utf-8-sig", newline="")
     (WORKFLOW / "ia-audit.md").write_text(audit, encoding="utf-8", newline="")
-    print("IA inventory refreshed:", counts)
-    print("IDs in progress but not in any IA source:", progress_only)
+    print(f"IA inventory refreshed: {len(rows)} source rows")

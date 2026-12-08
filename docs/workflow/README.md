@@ -45,7 +45,7 @@ lounge-docs/
 │       ├── progress.md                    ← IA 후보 + 작업 대시보드
 │       ├── ia-baseline.md                 ← IA 신뢰도·충돌 처리
 │       ├── ia-audit.md                    ← 자동 대조 결과
-│       ├── ia-inventory.csv               ← 원본 ID 추출 (550개 레코드)
+│       ├── ia-inventory.csv               ← TO-BE 시트·행과 화면 ID 추출
 │       ├── agent-adapters.md              ← 도구 연결 안내
 │       ├── implementation-report.md       ← 적용 보고서
 │       ├── skills/                        ← 공용 스킬 원본 (9개)
@@ -63,7 +63,7 @@ lounge-docs/
 ├── tokens/                                ← design tokens
 └── work/                                  ← IA 원본·검토 자료 전용
     ├── AGENTS.md                          ← "작업 기준은 docs/workflow" 명시
-    └── 더라운지_IA FO_v0.2.xlsx/          ← IA HTML 원본 (수정하지 않음)
+    └── IA-WBS-변경사항-2026-12-08.md         ← 팀 공유용 변경점
 ```
 
 ### 영역 구분 원칙
@@ -71,17 +71,18 @@ lounge-docs/
 | 위치 | 역할 | 비고 |
 |------|------|------|
 | `docs/workflow/` | 사람용 안내·HTML과 구축·운영 작업 기준·양식·결정·IA 대조·스킬·스크립트 | 문서 연결은 index.md, 기준은 README.md, 사용 순서는 usage-guide.md |
-| `work/더라운지_IA FO_v0.2.xlsx/` | IA 원본 HTML | 읽기 전용으로 참조 |
+| `work/` | 기준 변경점·검토 자료 | 원본 IA·WBS는 [기준 문서](ia-baseline.md)의 Drive 링크에서 확인 |
 | `front-end/` | Front-end 소스·설정·Story | `front-end/web/`가 브라우저·앱 WebView 공용 단일 앱. Flutter Native는 별도 위치 |
 
 ### 스크립트 실행
 
 ```powershell
-# 워크플로 무결성 검사 (링크·메타·인코딩·IA 해시)
+# 워크플로 무결성 검사 (링크·메타·인코딩·IA 파생 파일)
 python docs/workflow/scripts/validate_workflow.py
 
 # IA 원본 변경 후 파생 목록 재생성
-python docs/workflow/scripts/refresh_ia.py
+python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"
+python docs/workflow/scripts/validate_workflow.py --ia "내려받은 FO IA.xlsx"
 
 # 선택 AI 도구로 스킬 내보내기 (미리보기 기본)
 python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" --agent cline
@@ -91,7 +92,8 @@ python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" -
 
 | 자료 | 사용하는 목적 | 그 자료만으로 확정하지 않는 것 |
 | --- | --- | --- |
-| IA HTML | 화면 ID, 메뉴와 기능 후보의 근거 | 최종 범위, 정책, API, 일정, 플랫폼 담당 |
+| IA XLSX | 시트·행·화면 ID, 메뉴와 구현 표시 | 최종 범위, 정책, API, 플랫폼 담당 |
+| WBS | 작업 ID, 담당, 계획일, 비고와 산출물 | 실제 인계·제공·착수 여부 |
 | 승인된 기획·협의 기록 | 명세와 계약의 결정 근거 | 자료에 없는 세부 동작 |
 | 실제 소스·package·잠금 파일 | 설치 버전, 재사용 지점과 실행 명령 | 미정 업무 정책 |
 | AGENTS.md·docs/ai | 저장소 구현·품질 기준 | 실제 소스와 다른 예시 구조 |
@@ -131,7 +133,7 @@ IA·기획·요청 확인
 | 3 | 마이페이지·월렛·프로모션·고객센터 |
 | 4 | FO 웹의 반응형 차이·PO·OO 검토 |
 
-Phase는 progress의 분류에 맞췄습니다. 출시 순서나 계약 독립성을 뜻하지 않습니다. 반응형 차이는 공통 UI 설계 시 함께 고려합니다. PO·OO는 담당과 범위가 정해질 때까지 별도 범위 후보로 둡니다. 리무진·다이닝 등은 실제 기능에 따라 사용처·상품·서비스 흐름에 연결하며 별도 개발량을 추정하지 않습니다.
+Phase는 progress에 보존된 분류입니다. 현행 구현 순서는 WBS 계획과 카드 의존성으로 확인합니다. 반응형 차이는 공통 UI 설계에 함께 반영하고, OO·OO-K의 범위는 WBS와 대조합니다. PO는 현 WBS의 우리 FE 범위·실적 집계에서 제외합니다. 리무진·다이닝 등은 실제 기능에 따라 사용처·상품·서비스 흐름에 연결하며 별도 개발량을 추정하지 않습니다.
 
 ## Ready와 진행 상태는 별도
 

@@ -11,7 +11,7 @@
 <tr><th scope="row"><a href="spec-template.md">기능 명세 양식</a></th><td>여러 카드에 걸친 기능의 합의된 흐름·정책·계약을 묶고, 남은 결정 ID와 연결한다.</td></tr>
 <tr><th scope="row"><a href="task-card.md">작업 카드 양식</a></th><td>실제 카드에 명세·DEC·IA·계약 근거와 허용 범위·Ready·검증을 기록한다.</td></tr>
 <tr><th scope="row"><a href="progress.md">진행 현황</a></th><td>실제 카드의 Ready·진행 상태·차단 조건만 요약한다. 상세 근거는 카드에 두며 IA 후보를 자동으로 작업으로 바꾸지 않는다.</td></tr>
-<tr><th scope="row"><a href="ia-baseline.md">IA 기준</a></th><td>IA 원본 → ia-inventory.csv → ia-audit.md로 출처를 추적한다. IA ID와 DEC·카드 ID를 구분한다.</td></tr>
+<tr><th scope="row"><a href="ia-baseline.md">IA 기준</a></th><td>원본 시트·행과 IA ID를 확인하고 WBS ID·DEC·카드를 연결한다.</td></tr>
 </tbody></table><p>현재 Backend 협의가 충분히 이루어지지 않은 상태이므로 기획 확인과 연동 계약 확인을 구분합니다. 질문 해소와 실제 구현·통합 완료는 별도로 기록합니다.</p>
 </section><hr><section><h2>2. 계층 구조와 생성 이유</h2><p>루트에 상세 내용을 모두 복사하면 규칙이 중복되고 달라지기 쉽습니다. 공통 규칙은 루트, 문서 기준은 docs, 구축·운영 작업 절차는 docs/workflow, 실행 지침은 skills에 둡니다. 자동 계층 읽기를 지원하지 않는 AI에는 필요한 경로를 직접 알려줍니다.</p>
 <article class="wf-file"><h3><a href="../../AGENTS.md">AGENTS.md</a></h3><p>저장소 공통 규칙과 상세 영역의 진입 경로. 모든 작업에서 먼저 확인합니다.</p></article>
@@ -54,10 +54,10 @@
 <blockquote><strong>코멘트 초안·게시·정책 확정·개발 완료는 서로 다른 상태입니다.</strong> 게시 도구가 없으면 초안을 사람이 등록합니다. 두 가이드는 각자 양식을 포함해 독립적으로 사용하며, 양식을 변경할 때 양쪽 기준을 함께 확인합니다.</blockquote></article>
 <article class="wf-file"><h3><a href="contract-review.md">docs/workflow/contract-review.md</a></h3><p>생성 이유: FE·BE·Native 협의 누락을 드러내기 위해서입니다. 내용: API 필드·인증·오류·재시도·중복 요청·캐시와 Bridge 메시지·준비·취소·권한·뒤로가기·기기 검증. 사용: 계약 협의와 변경 시 활용합니다. 체크 완료가 계약 승인은 아닙니다.</p></article>
 <article class="wf-file"><h3><a href="progress.md">docs/workflow/progress.md</a></h3><p>생성 이유: 팀의 현재 작업과 다음 행동을 보여주기 위해서입니다. 실제 카드 요약과 기존 IA 후보를 구분합니다. 시작·차단·리뷰·완료 시 갱신합니다. 기존 135개 후보는 승인된 개발량이나 완료 목록이 아닙니다.</p></article>
-</section><hr><section><h2>5. IA 자료의 역할과 신뢰도</h2><p>IA는 화면과 메뉴의 뼈대이며 확정 정책을 대신하지 않습니다. 더라운지_IA FO_v0.2.xlsx는 HTML 내보내기 폴더입니다. 원본은 보존합니다. 기존 550개 추출 레코드는 작업 수가 아니며 병합 셀 의미를 자동 추론하지 않습니다. 현재 IA 원본과 추출 해시가 불일치하므로 최신 대조 결과로 사용하지 않고, 필요한 원본 행을 확인합니다.</p>
+</section><hr><section><h2>5. IA 자료의 역할과 신뢰도</h2><p>현행 FO IA v0.8은 APP·WEB 통합 시트와 판매채널·PO·OO·OO-K 시트를 제공합니다. 원본 시트·행·화면 ID로 화면을 확인하고, WBS v4.0의 작업 ID·일정·의존성을 연결합니다. 실제 인계·API 제공·승인은 카드에서 확인합니다.</p>
 <article class="wf-file"><h3><a href="ia-baseline.md">docs/workflow/ia-baseline.md</a></h3><p>IA 활용 범위·원본·충돌 처리·추출 제한을 설명합니다. 기능 선정 전에 읽습니다.</p></article>
-<article class="wf-file"><h3><a href="ia-inventory.csv">docs/workflow/ia-inventory.csv</a></h3><p>원본 파일·행·화면 ID·문맥·해시를 기록한 생성 자료입니다. 검색과 추적에 사용하며 직접 고치지 않습니다.</p></article>
-<article class="wf-file"><h3><a href="ia-audit.md">docs/workflow/ia-audit.md</a></h3><p>파일별 ID와 progress 후보의 대조 자료입니다. ID 존재가 이름·담당·정책의 정확성을 보장하지 않습니다.</p></article>
+<article class="wf-file"><h3><a href="ia-inventory.csv">docs/workflow/ia-inventory.csv</a></h3><p>원본 시트·행·화면 ID·메뉴·구현 표시·해시를 기록한 생성 자료입니다. 검색과 추적에 사용하며 직접 고치지 않습니다.</p></article>
+<article class="wf-file"><h3><a href="ia-audit.md">docs/workflow/ia-audit.md</a></h3><p>시트별 행·ID, Native·Web view 표시와 공백·중복 ID를 대조합니다.</p></article>
 <p>원본 역할: 00_FO 메뉴구조도는 메뉴 구조, MO_WEB은 모바일 웹 후보, APP은 Native·웹뷰 후보, WEB은 FO 웹(PC WEB·반응형 홈페이지), 판매채널은 추가 협의가 필요한 범위입니다. PO는 파트너오피스, OO는 현장운영시스템 후보로 담당과 과업 포함 여부를 확인합니다. 화면ID_규격·표지·승인내역은 배경 자료이며 개별 API 계약 승인을 대신하지 않습니다.</p>
 </section><hr><section><h2>6. 공용 스킬 9개: 선택 기준</h2><div id="workflow-skill-origin"><p>출처는 <a href="https://github.com/mattpocock/skills">Matt Pocock의 skills 저장소</a>입니다. 원본 README는 작은 지침을 필요에 따라 조합하고 프로젝트에 맞게 수정하는 방향을 설명합니다. 더라운지는 이 방향과 일부 스킬의 역할을 참고해 <code>lounge-*</code> 아홉 개를 재작성했습니다. Matt 원본 번들 설치본이나 이름만 바꾼 동일 파일이 아니며, 공식 호환·검증을 받은 구성이라는 뜻도 아닙니다.</p>
 <p>도입 의도는 AI가 기획의 빈칸을 추측한 채 구현하거나, 문서 작성·UI 완료를 계약 합의·기능 통합 완료로 오인하는 일을 줄이는 것입니다. 필요한 시점에 질문 → 명세 → 작업 분해 → 착수 판단 → 구현 → 리뷰를 연결하고, 남은 계약과 다음 행동을 사람이 추적하도록 합니다. 작은 수정에 모든 단계와 스킬을 강제하는 목적은 아닙니다.</p>
@@ -112,12 +112,12 @@ AGENTS.md → docs/AGENTS.md → docs/workflow/AGENTS.md를 읽어줘.
 
 구현 요청 시: 실제 카드 경로를 제공하고 lounge-ready로 착수 범위를 확인한 뒤 lounge-implement로 구현·검증·재개 지점을 기록해줘.</code></pre>
 </section><hr><section><h2>10. 보조 스크립트와 선택적 연결</h2><p>스크립트는 기계적 검사를 돕습니다. 정책의 정확성이나 AI가 실제로 지침을 따랐는지를 증명하지는 않습니다.</p>
-<article class="wf-file"><h3><a href="scripts/refresh_ia.py">docs/workflow/scripts/refresh_ia.py</a></h3><p>원본 HTML에서 ID·근거를 추출해 inventory와 audit를 재생성합니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.</p></article>
+<article class="wf-file"><h3><a href="scripts/refresh_ia.py">docs/workflow/scripts/refresh_ia.py</a></h3><p>IA XLSX의 TO-BE 원본 행으로 inventory와 audit를 재생성합니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.</p></article>
 <article class="wf-file"><h3><a href="scripts/validate_workflow.py">docs/workflow/scripts/validate_workflow.py</a></h3><p>대상 Markdown 링크·스킬 메타데이터·인코딩·IA 근거·해시를 검사합니다. 공용 문서 변경 후 실행합니다.</p></article>
 <article class="wf-file"><h3><a href="scripts/export_skills.py">docs/workflow/scripts/export_skills.py</a></h3><p>선택한 기존 workspace에 스킬을 연결합니다. 기본 미리보기, --apply가 실제 내보내기입니다. 사용자 파일 충돌을 보호합니다.</p></article>
 <pre class="hljs"><code data-language="text">문서 저장소 루트에서:
 python docs/workflow/scripts/validate_workflow.py
-python docs/workflow/scripts/refresh_ia.py
+python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"
 
 선택적 미리보기:
 python docs/workflow/scripts/export_skills.py --workspace &quot;&lt;기존 코드 폴더&gt;&quot; --agent codex
@@ -128,5 +128,5 @@ python docs/workflow/scripts/export_skills.py --workspace &quot;&lt;기존 코�
 lounge-workflow.json: 문서 위치 연결
 .lounge-skills-export.json: 관리한 복사본의 해시 기록</code></pre>
 </section><hr><section><h2>11. 팀 인수인계와 현재 적용 범위</h2><p>기획·운영은 정책, BE는 서버 계약, Native는 Bridge·기기 동작, FE는 UI·웹 상태·웹뷰 사용 경계를 담당합니다. 작업자는 카드와 검증을 갱신하고 리뷰어는 범위·완료 조건을 확인합니다. AI는 질문·초안·허용된 구현을 지원합니다.</p>
-<p>카드에는 변경 결과·실제 파일·검증 Pass / Fail / Not Run / N/A·남은 차단 조건·다음 행동을 남깁니다. decisions에는 결정 담당과 근거, progress에는 카드 링크와 현재 상태를 남깁니다. Cline 전용 .cline/과 .clinerules/는 공용 저장소에서 제거했습니다. 도구별 연결은 각자 선택합니다. Phase 0의 실행 기반·공통 UI·홈페이지 preview는 후속 카드 범위에서 완료됐으며, 실제 서비스 기능·계약 연동과 Phase 0 전체는 미완료입니다. 현재 상태와 다음 행동은 progress 및 실제 카드에서 확인합니다. 인증·회원·결제 정책·계약·판매채널·PO·OO 범위는 관련 작업에서 확인해야 합니다. 문서 검사와 모델 실행·제품 Build·실기기 검증은 별개입니다. 첫 참여자는 usage-guide를 읽고 작은 기능 하나의 근거·질문·카드를 만든 뒤 Ready 판단부터 시작합니다.</p>
+<p>카드에는 변경 결과·실제 파일·검증 Pass / Fail / Not Run / N/A·남은 차단 조건·다음 행동을 남깁니다. decisions에는 결정 담당과 근거, progress에는 카드 링크와 현재 상태를 남깁니다. Cline 전용 .cline/과 .clinerules/는 공용 저장소에서 제거했습니다. 도구별 연결은 각자 선택합니다. Phase 0의 실행 기반·공통 UI·홈페이지 preview는 후속 카드 범위에서 완료됐으며, 실제 서비스 기능·계약 연동과 Phase 0 전체는 미완료입니다. 현재 상태와 다음 행동은 progress 및 실제 카드에서 확인합니다. 인증·회원·결제 정책과 판매채널·운영 화면의 상세 범위는 관련 계약·카드에서 확인합니다. PO는 현 WBS의 우리 FE 범위·실적 집계에서 제외합니다. 문서 검사와 모델 실행·제품 Build·실기기 검증은 별개입니다. 첫 참여자는 usage-guide를 읽고 작은 기능 하나의 근거·질문·카드를 만든 뒤 Ready 판단부터 시작합니다.</p>
 </section></main><footer><p>더라운지 3.0 업무 지침 안내</p></footer><script src="../assets/js/common.js"></script></body></html>

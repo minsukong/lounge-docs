@@ -27,7 +27,7 @@
 | Ready 카드 구현 | 지정 실제 카드의 범위·Ready·코드 위치·검증 계획 + 해당 소스 지침 | [lounge-implement](skills/lounge-implement/SKILL.md). Ready가 미확인이면 착수 판단 경로부터 확인 |
 | diff 검토 | 지정 diff + 실제 카드·명세·비교 기준 | [lounge-review](skills/lounge-review/SKILL.md). 검토 요청만으로 수정하지 않음 |
 | 중단 작업 재개 | 지정 카드의 재개 기록부터. 카드 미지정이면 [진행 현황](progress.md)의 관련 행만 확인 | 해당 작업 종류의 스킬. IA 후보를 실제 진행 카드로 가정하지 않음 |
-| IA 원본 대조 | [IA 기준](ia-baseline.md) + [대조 결과](ia-audit.md)의 해당 시트 + 필요한 inventory 행 | 원본 보존. 시트+코드 식별과 이름·담당·정책의 확인을 구분 |
+| IA 원본 대조 | [IA·WBS 기준](ia-baseline.md) + [대조 결과](ia-audit.md)의 해당 시트 + 필요한 inventory 행 | 시트·행·화면 ID와 관련 WBS ID를 확인. 계획일과 실제 인계·승인 구분 |
 | 도구 연결·자료 내보내기 | [도구 연결 안내](agent-adapters.md)의 해당 도구·목적 | 실행할 때 [스크립트 지침](scripts/AGENTS.md) 추가 확인 |
 | 단순 문구·링크·스타일 수정 | 지정 파일·관련 주변 범위 + 적용 지침 | 별도 스킬·명세·카드가 필요하지 않으면 추가하지 않음 |
 
@@ -54,4 +54,4 @@
 
 ## 영역과 계층
 
-루트 AGENTS.md → docs/AGENTS.md → 이 안내 → 필요한 문서·skills 또는 scripts의 하위 안내 순서로 확인합니다. docs의 편집 규칙은 문서 파일에 적용합니다. 이 영역은 구축·운영 작업 기준·명세·카드·결정·검증 기록을 관리하며 제품 구현은 카드에 명시한 `front-end/` 위치에서 수행합니다. IA 원본과 검토 자료는 work/에 보존합니다.
+루트 AGENTS.md → docs/AGENTS.md → 이 안내 → 필요한 문서·skills 또는 scripts의 하위 안내 순서로 확인합니다. docs의 편집 규칙은 문서 파일에 적용합니다. 이 영역은 구축·운영 작업 기준·명세·카드·결정·검증 기록을 관리하며 제품 구현은 카드에 명시한 `front-end/` 위치에서 수행합니다. 원본 통합문서는 Drive에서 참조하고, 검토 자료와 변경점은 work/에 보존합니다.

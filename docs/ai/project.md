@@ -14,18 +14,18 @@
 ## 라운지 3.0 과업
 
 - 하이브리드 앱: 기존 Android·iOS 앱을 Flutter 기반 하이브리드 앱으로 전면 리뉴얼합니다.
-- FO 웹(PC WEB·반응형 홈페이지): AS-IS 홈페이지를 참고하되 실제 기능 범위는 `01.FO_WEB_IA.html`과 승인된 기획으로 확인합니다. 회원·주문·결제 등을 포함한 사용자 웹 영역이며 브랜드 소개만을 뜻하지 않습니다.
-- PO(파트너오피스)·OO(현장운영시스템): 각각 `03.PO_IA.html`, `04.OO_IA.html`에 정의된 별도 영역입니다. 세부 과업·담당·검수 책임은 관련 결정과 카드에서 확인합니다.
+- FO 웹(PC WEB·반응형 홈페이지): AS-IS 홈페이지를 참고하되 실제 기능 범위는 [현행 IA·WBS 기준](../workflow/ia-baseline.md)과 승인된 기획으로 확인합니다. 회원·주문·결제 등을 포함한 사용자 웹 영역이며 브랜드 소개만을 뜻하지 않습니다.
+- 판매채널, PO·PO-K, OO·OO-K는 별도 IA 시트로 관리합니다. 현 WBS는 판매채널과 OO·OO-K를 FE 개발에 두고 PO를 우리 FE 범위·실적에서 제외합니다. 경영진 대시보드와 연동·검증·안정화는 [현행 FE 계획](../workflow/progress.md#현행-fe-계획과-실제-진행-기준)에서 확인합니다.
 
 ### 플랫폼별 범위
 
 | 구분 | 범위 | 기술 기준 |
 | --- | --- | --- |
-| Flutter Native | 하이브리드 앱의 Native 영역과 WebView 연동 | Flutter 기반. Native 화면 후보는 현재 APP IA의 Native View 항목을 따름. 지원 기능의 상세 범위와 Bridge 계약은 `TBD` |
-| 앱 내부 WebView | Flutter 앱에서 WebView로 실행되는 웹 화면. 현재 APP IA의 대부분 업무 화면은 WebView | 아래 웹 애플리케이션 기술 스택 적용. `front-end/web/`의 단일 앱이 브라우저와 앱 WebView에서 함께 실행되며, 앱 환경 판별과 Native 기능 사용은 아래 기준을 따름 |
-| FO 웹(PC WEB·반응형 홈페이지) | `01.FO_WEB_IA.html`의 사용자 웹 영역. AS-IS 홈페이지를 참고 | 앱 내부 WebView와 동일한 단일 웹 애플리케이션(`front-end/web/`)에서 실행. 공통 스타일·토큰·기본 UI는 `front-end/packages/ui/`에서 공유 |
-| PO(파트너오피스) | `03.PO_IA.html`의 파트너 업무 영역 | 스택·지원 환경·공유 범위·담당은 `TBD` |
-| OO(현장운영시스템) | `04.OO_IA.html`의 현장 운영 영역 | 스택·지원 환경·공유 범위·담당은 `TBD` |
+| Flutter Native | 하이브리드 앱의 Native 영역과 WebView 연동 | Flutter 기반. Native 화면 후보는 `TO-BE  FO_APPWEB`의 Native 표시 행을 따름. 지원 기능의 상세 범위와 Bridge 계약은 `TBD` |
+| 앱 내부 WebView | Flutter 앱에서 WebView로 실행되는 웹 화면. `TO-BE  FO_APPWEB`의 Web view 표시와 화면별 앱 제공 여부를 확인 | 아래 웹 애플리케이션 기술 스택 적용. `front-end/web/`의 단일 앱이 브라우저와 앱 WebView에서 함께 실행되며, 앱 환경 판별과 Native 기능 사용은 아래 기준을 따름 |
+| FO 웹(PC WEB·반응형 홈페이지) | `TO-BE  FO_APPWEB`의 PC·모바일 사용자 웹. 화면별 채널은 매핑 정의서와 기능 설명에서 확인 | 앱 내부 WebView와 동일한 단일 웹 애플리케이션(`front-end/web/`)에서 실행. 공통 스타일·토큰·기본 UI는 `front-end/packages/ui/`에서 공유 |
+| PO(파트너오피스) | `TO-BE  PO-PO-K`의 파트너·운수사 업무 | WBS상 우리 FE 개발·실적 집계 제외 |
+| OO(현장운영시스템) | `TO-BE  OO`와 `TO-BE  OO_K` | WBS `2.4.1.2.2.18`. 세부 기술 구성·검수 책임은 `TBD` |
 
 ### 미정 사항
 
@@ -39,7 +39,7 @@
 
 ## 현재 범위
 
-- Front-end 소스는 `front-end/`에서 관리합니다. `front-end/web/`는 PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되는 단일 Next.js 웹 애플리케이션이며, 과거 `front-end/webview/`와 `front-end/website/`로 분리돼 있던 앱은 하나의 앱으로 통합됐습니다. PO(파트너오피스)·OO(현장운영시스템)도 필요 시 `front-end/`에 둡니다. Flutter Native 앱 소스는 별도 위치에서 관리합니다.
+- Front-end 소스는 `front-end/`에서 관리합니다. `front-end/web/`는 PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되는 단일 Next.js 웹 애플리케이션이며, 과거 `front-end/webview/`와 `front-end/website/`로 분리돼 있던 앱은 하나의 앱으로 통합됐습니다. OO·OO-K의 구현 위치와 공통 UI 사용 범위는 작업 카드에서 확인합니다. Flutter Native 앱 소스는 별도 위치에서 관리합니다.
 - Native 기능은 화면에서 직접 구현하지 않고, 필요한 경우 타입이 정의된 Bridge adapter를 통해 요청합니다.
 - Android와 iOS의 전역 객체 차이를 화면 컴포넌트에 노출하지 않습니다.
 - 인증 토큰, 카드정보와 불필요한 개인정보를 브라우저 저장소에 보관하지 않습니다.
@@ -105,7 +105,7 @@
 ```text
 <repository-root>/
 ├── AGENTS.md
-├── front-end/              # Front-end 소스 (웹 애플리케이션 · PO · OO)
+├── front-end/              # Front-end 소스 (웹 애플리케이션)
 │   ├── AGENTS.md
 │   ├── web/               # 브라우저·앱 WebView 공용 단일 Next.js 앱
 │   │   ├── AGENTS.md
@@ -132,6 +132,13 @@ front-end/web/src/
 ```
 
 Storybook 설정은 `front-end/packages/ui/.storybook/`, 공통 컴포넌트와 Story는 `front-end/packages/ui/src/components/`에서 관리합니다. 앱의 Feature·Screen Story는 구현 가까이에 유지하며 공통 Storybook에서 함께 수집합니다. 실행·빌드 명령은 [Front-end README](../../front-end/README.md)를 확인합니다.
+
+## App Router 화면 구성
+
+- `page.tsx`는 화면 진입과 조합, `layout.tsx`는 하위 라우트가 공유하는 레이아웃을 담당합니다. 화면이 커지면 라우트에서 해당 Feature를 가져옵니다. 경로·메타데이터는 승인된 IA와 [웹 앱 지침](../../front-end/web/AGENTS.md)의 노출 기준을 적용합니다.
+- `loading.tsx`는 라우트 세그먼트의 로딩에, `error.tsx`는 세그먼트에서 처리되지 않은 오류에 사용합니다. 폼 오류나 목록의 빈 상태처럼 화면이 직접 표시하는 상태는 해당 Feature에서 처리합니다.
+- 라우트와 레이아웃은 Server Component를 기본으로 두고 상태·이벤트·브라우저 API가 필요한 부분에 클라이언트 경계를 둡니다. 경계를 넘기는 값은 React가 직렬화할 수 있는 형태로 제한합니다. App Router 파일과 API 사용법은 설치된 Next.js 버전에 맞춰 확인합니다.
+- UI 선행 작업은 화면 구성·상태 표현에 필요한 범위에서 진행합니다. 조회·캐시·인증·서버 동작은 실제 연동이 승인된 작업에서 프로젝트 스택과 계약에 맞춰 검토합니다. 라우트나 preview 설정을 바꿀 때는 [앱·개발 화면·배포 경계](../guides/architecture/build-boundary.md)를 함께 적용합니다. [Next.js Best Practices](https://github.com/vercel-labs/openreview/blob/main/.agents/skills/next-best-practices/SKILL.md) · [Next.js Server·Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)
 
 ## 구현 원칙
 

@@ -29,7 +29,7 @@ work/                             IA 원본·업무·검토 자료
 
 ## 3. 작업 위치와 공용 기준
 
-lounge-docs는 문서·스킬 기준과 Front-end 소스를 함께 관리하는 저장소입니다. 브라우저와 앱 내부 WebView에서 함께 실행되는 단일 웹 애플리케이션은 `front-end/web/`, 공통 UI·스타일·Storybook은 `front-end/packages/ui/`에서 관리합니다(과거 `front-end/webview/`·`front-end/website/` 분리 구조는 [통합 카드](tasks/phase-0-web-integration.md) 기준으로 통합됐습니다). 앱과 공통 패키지의 실행 기반이 있으며 npm workspace·공용 잠금 파일은 `front-end/`에 있습니다. PO·OO의 구체적인 위치·스택·담당은 해당 카드에서 확인하며 Flutter Native 소스는 별도 위치입니다.
+lounge-docs는 문서·스킬 기준과 Front-end 소스를 함께 관리하는 저장소입니다. 브라우저와 앱 내부 WebView에서 함께 실행되는 단일 웹 애플리케이션은 `front-end/web/`, 공통 UI·스타일·Storybook은 `front-end/packages/ui/`에서 관리합니다(과거 `front-end/webview/`·`front-end/website/` 분리 구조는 [통합 카드](tasks/phase-0-web-integration.md) 기준으로 통합됐습니다). 앱과 공통 패키지의 실행 기반이 있으며 npm workspace·공용 잠금 파일은 `front-end/`에 있습니다. OO·OO-K의 구체적인 위치·스택은 해당 카드에서 확인합니다. PO는 현 WBS의 우리 FE 범위·실적 집계에서 제외되며 Flutter Native 소스는 별도 위치입니다.
 
 설치는 `front-end/`에서 `npm ci`, 개발은 `npm run dev`·`npm run storybook`을 사용합니다. 개발 검수 경로는 `/preview`이며 운영 홈은 준비 안내 화면입니다. [Phase 0 진행 현황](progress.md#phase-0-선행-구현-작업)과 [공통 UI 후속 카드](tasks/common-ui-workspaces.md), [통합 카드](tasks/phase-0-web-integration.md)에서 완료된 초안 범위와 남은 서비스·연동 작업을 확인합니다.
 
@@ -187,18 +187,18 @@ progress의 실제 작업 대시보드와 TASK-MEM-001을 읽어줘.
 
 ## 12. IA가 변경될 때
 
-HTML 원본을 새로 받은 뒤 아래 스크립트를 실행하면 원본 ID 목록·대조 결과를 다시 만듭니다.
+[IA 기준](ia-baseline.md)의 XLSX 원본을 받은 뒤 아래 스크립트를 실행하면 원본 ID 목록·대조 결과를 다시 만듭니다.
 
 ```powershell
-python docs/workflow/scripts/refresh_ia.py
-python docs/workflow/scripts/validate_workflow.py
+python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"
+python docs/workflow/scripts/validate_workflow.py --ia "내려받은 FO IA.xlsx"
 ```
 
-스크립트는 IA HTML을 읽기만 하며 inventory와 audit 파생 파일을 갱신합니다. Ready와 작업 상태를 자동 변경하지 않습니다. 화면명이 변경됐거나 ID가 재사용됐는지는 사람이 근거를 확인하고 영향받는 카드만 재판정합니다.
+스크립트는 TO-BE 시트의 원본 행을 읽어 inventory와 audit를 갱신합니다. `--ia`를 전달하면 원본과 파생본을 대조합니다. Ready와 작업 상태를 자동 변경하지 않습니다. 화면명이 변경됐거나 ID가 재사용됐는지는 사람이 근거를 확인하고 영향받는 카드만 재판정합니다.
 
 ## 13. 작업 크기와 모델 전환
 
-한 번에 카드 하나, 필요한 스킬 하나부터 시작합니다. 전체 IA HTML·상세 가이드·모든 스킬을 통째로 context에 넣지 않습니다. 모델 이름만으로 큰 기능을 한 번에 처리할 수 있다고 가정하지 않습니다.
+한 번에 카드 하나, 필요한 스킬 하나부터 시작합니다. 전체 IA 통합문서·상세 가이드·모든 스킬을 통째로 context에 넣지 않습니다. 모델 이름만으로 큰 기능을 한 번에 처리할 수 있다고 가정하지 않습니다.
 
 두 번 같은 편집·도구 오류가 반복되면 범위를 줄이고 상태를 확인합니다. 장기 반복·잘못된 계약 추측·검증 누락이 지속되면 관련 카드·오류·diff만 묶어 다른 모델이나 사람의 검토로 넘깁니다. 모델을 바꿔도 프로젝트 기준과 결정 근거는 유지합니다.
 

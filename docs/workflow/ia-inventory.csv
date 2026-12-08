@@ -1,551 +1,308 @@
-﻿source_file,source_row,screen_id,raw_context,raw_after_id,source_sha256
-01.FO(MO_WEB)_IA.html,7,MO-CMM-B000000, |  | 공통 | 헤더 |  |  | , |  |  |  |  |  | (공통) 로고 - [로고] 클릭 시 메인화면으로 이동 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,8,MO-CMM-C000000, |  | GNB |  |  | , |  |  |  |  |  | 사용처 카테고리 : BO에서 설정한 상품 카테고리 1depth 노출 월렛 : 이용권 보관함 글로벌 eSIM 노출 이벤트 : BO에서 등록한 이벤트/다운로드 쿠폰 정보 노출 혜택 : BO에서 등록한 혜택 노출 주문 : 장바구니 및 주문 내역 정보 노출 마이페이지 노출 고객센터 노출 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,9,MO-CMM-D000000, |  | 플로팅버튼 |  |  | ," |  |  |  |  |  | 장바구니 : 회원/비회원 공통, 장바구니에 담은 상품 개수 표시, 클릭 시 장바구니 화면으로 이동 위시리스트 : 회원만 가능 : 위시리스트로 설정한 사용처+상품 개수 표시, 클릭 시 위시리스트 화면으로 이동 최근 본 상품 : 회원/비회원 공통, 최근 본 상품 개수 표시, 클릭 시 레이어 팝업 생성하여 최신순으로 노출, 사용처+상품 클릭 시 상세화면으로 이동 TOP : 회원/비회원 공통, 클릭 시 해당 화면 최상단으로 이동 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,10,MO-CMM-E000000, |  | 푸터 |  |  | ," |  |  |  |  |  | 고객센터 정보 : 더라운지 고객센터 전화번호 및 운영 시간 정보 노출 - [FAQ] 클릭 시 고객센터>자주 묻는 질문 화면으로 이동 - [1:1 문의하기] 클릭 시 고객센터>1:1 문의 화면으로 이동 공지사항 : 더라운지 공지사항 리스트 - [+] 클릭 시 고객센터>공지사항 화면으로 이동 - [공지사항명] 클릭 시 해당 공지사항 상세화면으로 이동 모바일 앱 QR코드 안내 더라운지 소개, 이용약관, 개인정보 처리 방침, 영상정보처리기기 운영·관리방침 : 클릭 시 약관 정보 팝업 생성 사용처안내 : 클릭 시 사용처안내 화면으로 이동 소셜네트워크 : 클릭 시 더라운지 SNS로 이동 카피라이트 로고 : 클릭 시 메인 화면으로 이동 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,11,MO-CMM-F010000, |  | 하단 아이콘 | 햄버거 메뉴 |  | , |  |  |  |  |  | (비로그인) : 로그인 유도 / (로그인) : 등급 및 회원명 노출 Category : BO에서 설정한 카테고리 1depth 노출 사용처 : BO에 등록된 사용처 노출 프로모션 : BO에서 등록한 이벤트 노출 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,12,MO-CMM-F020000, |  | 검색 |  | ," |  |  |  |  |  | 클릭 시 검색화면으로 이동 - 검색어 입력 가능, 최근 검색어 노출, BO에서 설정한 인기 검색어 노출 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,13,MO-CMM-F030000, |  | 홈 |  | , |  |  |  |  |  | 클릭 시 메인화면으로 이동 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,14,MO-CMM-F040000, |  | 마이페이지 |  | , |  |  |  |  |  | 클릭 시 마이페이지 화면으로 이동 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,15,MO-CMM-F050000, |  | 장바구니 |  | ," |  |  |  |  |  | 장바구니 : 회원/비회원 공통, 장바구니에 담은 상품 개수 표시, 클릭 시 장바구니 화면으로 이동 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,16,MO-MAI-A000000, |  | 메인 | 홈 |  |  | ,"page |  |  |  |  |  | BO에서 설정한 PC 메인 전시 관리(홈상단 visual-이벤트/혜택, 인기 사용처, 제휴카드 혜택, 오퍼월 광고 영역, [배너] 중간 띠배너) 정보 노출 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,17,MO-MAI-B000000, |  | BEST |  |  | ,"page |  |  |  |  |  | - 사용처 카테고리 : 전체, 공항라운지, 공항 다이닝, 공항 커피, 패스트트랙, 글로벌 eSIM, 일본 다이닝, K공항 리무진, 공항 직통열차, 공항 발렛, 호텔 브런치, 골프장 커피, 골프 연습장, 다락휴 호텔 - 목록 : 카테고리별 최근 3주 기준 많이 판매된 사용처 목록 노출 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,18,MO-MAI-C000000, |  | 광고 영역 |  |  | ,page |  |  |  |  |  | 클릭시 오퍼월 해당 상세로 이동 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,19,MO-MEM-A010000, |  | 회원 | 회원가입 | 회원가입 서브메인 |  | ,page |  |  |  |  |  | 회원 / 카카오 / 네이버 가입(추가 확정 필요) (기업회원/임직원은 일반회원으로 가입시만 체크하여 확인) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,20,MO-MEM-A020100, |  | 일반 / 제휴회원 | 더라운지 회원 가입 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,21,MO-MEM-A020200, |  | 더라운지 이용약관 동의 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,22,MO-MEM-A030000, |  | 미성년자 회원 |  | ,page |  |  |  |  |  | 부모동의 프로세스 (정책 필요) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,23,MO-MEM-A040100, |  | 카카오 아이디 회원가입 | 카카오 ID 로그인 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,24,MO-MEM-A040200, |  | 약관동의(카카오+더라운지) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,25,MO-MEM-A050100, |  | 네이버 아이디 회원가입 | 네이버 ID 로그인 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,26,MO-MEM-A050200, |  | 약관동의(네이버) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,27,MO-MEM-A050300, |  | 약관동의(더라운지) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,28,MO-MEM-A060000, |  | 회원가입완료 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,29,MO-MEM-B010000, |  | 로그인 | 로그인 서브메인 |  | ,page |  |  |  |  |  | 회원 / 카카오 / 네이버 가입(추가 확정 필요) (기업회원/임직원은 일반회원으로 가입시만 체크하여 확인) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,30,MO-MEM-B020100, |  | 더라운지 회원 | 로그인 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,31,MO-MEM-B020200, |  | 로그인 완료 (더라운지 회원 아님 - 안내페이지) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,32,MO-MEM-B020201, |  | 더라운지 이용약관 동의,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,33,MO-MEM-B030100, |  | 카카오 계정 | 로그인 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,34,MO-MEM-B030200, |  | 로그인 완료 (더라운지 회원 아님 - 안내페이지) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,35,MO-MEM-B030201, |  | 더라운지 이용약관 동의,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,36,MO-MEM-B040100, |  | 네이버 계정 | 로그인 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,37,MO-MEM-B040200, |  | 로그인 완료 (더라운지 회원 아님 - 안내페이지) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,38,MO-MEM-B040201, |  | 더라운지 이용약관 동의,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,39,MO-MEM-B050100, |  | 비회원 주문확인 | 로그인 (주문번호/비밀번호 등) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,40,MO-MEM-B050200, |  | 주문조회 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,41,MO-MEM-B050301, |  | 주문번호/비밀번호 찾기 | 주문번호 찾기,page |  |  |  |  |  | 주문번호/비밀번호 분실시 휴대폰 인증 후 안내 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,42,MO-MEM-B050302, |  | 비밀번호 찾기,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,43,MO-MEM-B060100, |  | 로그인 특수상황 | 비밀번호 변경 안내 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,44,MO-MEM-B060201, |  | 탈퇴 회원 안내 | 탈퇴회원,page |  |  |  |  |  | 회원 정책 따름 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,45,MO-MEM-B060301, |  | 아이디/비밀번호 찾기 | 아이디 찾기,page |  |  |  |  |  | 회원 정책 따름 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,46,MO-MEM-B060302, |  | 비밀번호 찾기,page |  |  |  |  |  | 회원 정책 따름 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,47,MO-MEM-C010000, |  | 마이페이지 | 마이페이지 서브메인 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,48,MO-MEM-C020101, |  | 내 정보관리 | 개인정보 관리 | 본인인증,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,49,MO-MEM-C020102, |  | 개인정보 수정,"page |  |  |  |  |  | 주소, 휴대폰, 이메일, 선택정보, 광고정보 수신여부 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,50,MO-MEM-C020103, |  | 개인정보 수정완료,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,51,MO-MEM-C020200, |  | 회원탈퇴 | ,page |  |  |  |  |  | 회원 정책 따름 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,52,MO-MEM-C020301, |  | 간편 로그인 설정 | 카카오 연결,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,53,MO-MEM-C020302, |  | 네이버 연결,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,54,MO-MEM-C030101, |  | 월렛 | 이용권 보관 목록 | 상세,page |  |  |  |  |  | 이미지 캡쳐 불가 기능(확인 필요) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,55,MO-MEM-C040101, |  | 제휴카드 등록 | 상세 | 등록/수정/삭제,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,56,MO-MEM-C050101, |  | 내 주문관리 | 주문/내역 | 주문목록,page |  |  |  |  |  | 현장운영처리 이후 주문 내역에 대한 리뷰 작성 가능 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,57,MO-MEM-C050102, |  | 주문상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,58,MO-MEM-C050103, |  | 취소신청 정보입력,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,59,MO-MEM-C050104, |  | 교환신청 정보입력,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,60,MO-MEM-C050105, |  | 선물하기 정보입력,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,61,MO-MEM-C050200, |  | 취소/교환 내역 | ,page |  |  |  |  |  | 정책 따름 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,62,MO-MEM-C060100, |  | 내 활동관리 | 위시리스트 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,63,MO-MEM-C060201, |  | 내 리뷰 | 목록,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,64,MO-MEM-C060202, |  | 상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,65,MO-MEM-C060301, |  | 상품 Q&A | 목록,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,66,MO-MEM-C060302, |  | 상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,67,MO-MEM-C060401, |  | 1:1문의 | 목록,"page |  |  |  |  |  | - 문의제목 : 사용자가 작성한 제목 - 일시 : 문의 작성일시 - 처리현황 : 문의접수, 답변완료 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,68,MO-MEM-C060402, |  | 상세,page |  |  |  |  |  | - 문의작성내용 표시 - 답변완료 시 문의내용 하단에 답변정보 표시 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,69,MO-MEM-C060501, |  | 참여 이벤트 | 목록,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,70,MO-MEM-C060502, |  | 상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,71,MO-MEM-C070100, |  | 포인트 현황 | 포인트 현황 요약 | ,"page |  |  |  |  |  | 더라운지 사용가능 포인트, 이번달 더라운지 소멸 예정 포인트 노출 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,72,MO-MEM-C080101, |  | 선물함 | 선물 보관 목록 | 보내기 받기 상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,73,MO-MEM-C090000, |  | 내 쿠폰함 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,74,MO-SCM-A010100, |  | 사용처 | 사용처 목록 유형 | 전시카테고리 목록 (유형별) | LIST - 리스트형 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,75,MO-SCM-A010200, |  | LIST - 갤러리형(3xN) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,76,MO-SCM-A010300, |  | LIST - 갤러리형(4xN) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,77,MO-SCM-A020100, |  | 사용처별 카테고리 | 사용처 목록(A-Z) | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,78,MO-SCM-A020200, |  | 사용처 안내페이지 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,79,MO-SCM-A020301, |  | 사용처별 상품목록 | LIST - 리스트형,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,80,MO-SCM-A020302, |  | LIST - 갤러리형(3xN),page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,81,MO-SCM-A020303, |  | LIST - 갤러리형(4xN),page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,82,MO-SCM-A030100, |  | 패키지상품 (가격할인X) | 패키지상품 서브메인 | ,"page |  |  |  |  |  | 사용처 배너 : BO에서 등록한 사용처 등록일 최신순 5개 노출 패키지상품 목록 : BO 등록일 최신순으로 노출 - 최초 n개 노출, [더보기] 클릭 시 n개씩 추가 노출 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,83,MO-SCM-A030201, |  |  | 패키지상품별 상품 목록 | 배너이미지 + 상품목록,"page |  |  |  |  |  | BO에서 설정한 패키지 상세 타입(A/B)에 따라 UI 변경됨 - 기본 상단 배너, 서브타이틀 탭(서브타이틀이 여러 개인 경우), 서브 타이틀별 상품 리스트 노출 - TOP3 상품 제외, n개 이상 패키지 상품이 있는 경우 페이징 적용 - 패키지 상품 클릭 시 상품 상세화면으로 이동 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,84,MO-SCM-A040000, |  | 상품상세 |  | ,"page |  |  |  |  |  | 기본정보 / 상품상세 / 리뷰 / 리뷰 작성 / 상품Q&A / 연관상품 - 청구 또는 할인 금액 표기, 가격메리트 화면표시 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,85,MO-SCM-A050100, |  | 사용처 리뷰모음 | 리뷰 목록 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,86,MO-SCM-A050200, |  | 리뷰 상세 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,87,MO-SCM-A060000, |  | 랭킹 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,88,MO-CHN-A000000, |  | 판매채널 | 판매채널 |  |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,89,MO-PLC-A010100, |  | 제휴카드 혜택 | 제휴카드 | 목록 | 상세 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,90,MO-PLC-A020101, |  | 추천 | 목록 | 상세,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,91,MO-PLC-A030100, |  | 혜택 검색 | 검색결과 | ,page |  |  |  |  |  | 이브릿지와 혜택 검색 확인 필요 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,92,MO-ORD-A010100, |  | 주문/결제 | 주문내역 | 장바구니 | 회원 장바구니 | ,"page |  |  |  |  |  | 상품 옵션/수량 변경, 상품별 삭제, 할인내역 정보(즉시할인쿠폰) 주문 시 장바구니에서 주문하기 시점 장바구니 보관일 30일 이후 삭제, 유형별로 상품 그룹핑 금액표기 : 그룹핑된 상품별, 총합계 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,93,MO-ORD-A010200, |  | 비회원 장바구니 | ,"page |  |  |  |  |  | 상품 옵션/수량 변경, 유형별로 상품 그룹핑 금액표기:그룹핑된 상품별, 총합계 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,94,MO-ORD-A020100, |  | 주문 정보 입력 | 주문자 정보 | ,page |  |  |  |  |  | 주문자 정보 변경 기능 -주문자명 -휴대폰 -이메일 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,95,MO-ORD-A020200, |  | 상품정보 | ,page |  |  |  |  |  | 그룹유형별로 그룹핑 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,96,MO-ORD-A020300, |  | 포인트 조회/적용 | ,page |  |  |  |  |  | 포인트 조회 및 적용 기능 포인트 범위 및 정책 확인 필요 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,97,MO-ORD-A020400, |  | 쿠폰 조회/적용 | ,page |  |  |  |  |  | 포인트 조회 및 적용 기능 포인트 범위 및 정책 확인 필요 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,98,MO-ORD-A020500, |  | 제휴 할인 조회 적용 | ,page |  |  |  |  |  | 제휴 할인 조회 및 적용 기능 제휴 할인가 해제 기능 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,99,MO-ORD-A020601, |  | 결제 금액 및 방법 | 결제진행 (PG팝업),page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,100,MO-ORD-A020602, |  | 결제실패 (팝업),page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,101,MO-ORD-A020700, |  | 구매/주문 약관 동의 | ,page |  |  |  |  |  | 구매/주문약관 동의 구매 및 주문약관 확인 필요 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,102,MO-ORD-A020800, |  | 결제 진행 | ,page |  |  |  |  |  | PG사 팝업에서 처리 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,103,MO-ORD-A020900, |  | 주문완료 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,104,MO-ORD-A021000, |  | 주문실패 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,105,MO-ORD-B010000, |  | 비회원 주문/결제 | 비회원 주문서 작성 | 비회원주문하기 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,106,MO-ORD-B020100, |  | 주문정보 입력 | 주문자 정보 입력 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,107,MO-ORD-B020200, |  | 상품정보 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,108,MO-ORD-B020300, |  | 개인정보이용약관동의 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,109,MO-ORD-B020400, |  | 구매/주문 약관 동의 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,110,MO-ORD-B030000, |  | 결제진행 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,111,MO-ORD-B040000, |  | 주문완료 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,112,MO-ORD-B050000, |  | 주문 조회 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,113,MO-SRC-A010000, |  | 검색 영역 | 검색 | 검색 서브메인 |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,114,MO-SRC-A020100, |  | 통합검색 결과 | 통합검색결과화면 | ,page |  |  |  |  |  | 검색엔진 미적용(검색 범위 확인 필요) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,115,MO-SRC-A020200, |  | 상세검색필터1 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,116,MO-SRC-A020301, |  | 상세검색필터2 | 컨텐츠,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,117,MO-SRC-A020400, |  | 통합검색결과화면_결과없을때 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,118,MO-PMT-A010100, |  | 프로모션 | Event | 전체 | 목록 | ,page |  |  |  |  |  | 진행중인 이벤트/제휴 이벤트/종료된 이벤트/다운로드 가능한 쿠폰 목록(다운로드 가능) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,119,MO-PMT-A010200, |  | 이벤트 상세 | ,"page |  |  |  |  |  | 이벤트 : 이벤트 유형(출석체크형, 그 외벤트형)에 따라 각각의 UI로 노출 - 댓글형 : 로그인해야 참여 가능, 댓글 입력 가능 - 출석체크형 : 로그인해야 참여 가능, 해당 날짜 출석체크 완료 처리 - 초대형 : 로그인해야 참여 가능, 친구초대코드 발급(전화번호 등 정책 확인 필요) - 룰렛이벤트형 : 로그인해야 참여 가능(통합회원), 룰렛 이벤트 참여하여 등수별 당첨 ※ 제휴 이벤트만 상세화면 이동 가능 체험단 신청 댓글 등록 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,120,MO-PMT-A020100, |  | 이벤트 | 이벤트 목록 | ,page |  |  |  |  |  | 진행중인 이벤트 목록 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,121,MO-PMT-A020200, |  | 이벤트 상세 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,122,MO-PMT-A030100, |  | 제휴이벤트 | 제휴 이벤트 목록 | ,page |  |  |  |  |  | 진행중인 제휴 이벤트 목록 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,123,MO-PMT-A030200, |  | 이벤트 상세 | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,124,MO-PMT-A040000, |  | 쿠폰 |  | ,page |  |  |  |  |  | 다운로드 가능한 쿠폰 목록(다운로드 가능) |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,125,MO-PMT-A050000, |  | 이벤트 당첨자 |  | ,page |  |  |  |  |  | BO에서 등록한 이벤트 당첨자 발표 공지 - 정렬 : 등록일 최신순 - 제목 클릭 시 상세내용 펼침/닫힘 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,126,MO-CSO-A010000, |  | 고객센터 | 고객센터 | 공지사항 |  | ,page |  |  |  |  |  | BO에서 등록한 더라운지 공지사항 - 정렬 : 등록일 최신순 - 제목 클릭 시 상세내용 펼침/닫힘 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,127,MO-CSO-A020000, |  |  |  | 자주 묻는 질문 |  | ,"page |  |  |  |  |  | BO에서 등록한 FAQ 검색조건 : 검색어 입력하여 검색 시 제목에 해당 검색어가 있는 FAQ 조회 목록 - 카테고리 분류 : 전체, 사용처, 글로벌eSIM, 포인트, 이벤트, 회원, 주문/결제/취소, 예약(?) - 제목 클릭 시 상세내용 펼침/닫힘 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,128,MO-CSO-A030000, |  |  |  | 1:1문의 |  | ,"page |  |  |  |  |  | ※ 로그인 후에만 작성 가능 1:1 문의 작성 - 작성항목 : 문의유형(*), 사용처 문의, 주문선택, QR문의, 문의제목(*), 문의내용(*), 첨부파일 |  |  |  |  |  |  |  | ",b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,129,MO-CSO-A040000, |  |  |  | 1:1 답변확인 |  | ,page |  |  |  |  |  | 고객이 작성한 1:1 문의 내역 조회 - 정렬 : 1:1 문의 작성일 최신순 - 답변 상태 표시 - 제목 클릭 시 상세내용 펼침/닫힘 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,130,MO-STU-A000000, |  | 설정 | 설정 |  |  | ,page |  |  |  |  |  | 설정 TO-BE 필요 |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,131,MO-ETC-A010000, |  | ETC | Error | 500 Error |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,132,MO-ETC-A020000, |  | 404 Error |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO(MO_WEB)_IA.html,133,MO-ETC-B000000, |  | Loding |  |  | ,page |  |  |  |  |  |  |  |  |  |  |  |  |  | ,b580a369e7de4cf60e50728ea54b255acea1bc265cf4ffeacd5fb57b75cea3a2
-01.FO_APP_IA.html,6,FO-CMM-A010100, | 1 | 공통 | 헤더 | 알림 | 알림 팝업 | , | ㅇ |  |  | Native |  | BO>프론트 관리>앱인트로>인트로'에서 설정한 스플래시 이미지 노출 |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,7,FO-CMM-A010200, | 2 | 알림 목록 | ,Layer |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,8,FO-CMM-A010300, | 3 | 알림 상세 | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,9,FO-CMM-A020000, | 4 | 검색 |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,10,FO-CMM-B010000, | 5 | 플로팅 메뉴 | 검색 |  | ,Link |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,11,FO-CMM-B020000, | 6 | 쿠폰북 |  | ,Link |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,12,FO-CMM-B030000, | 7 | 내 이용권함 |  | ,Link |  |  |  | Native |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,13,FO-CMM-B040000, | 8 | 이벤트 |  | ,Link |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,15,FO-CMM-C000000, | 9 | 다국어 설정 |  |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,16,FO-CMM-D010000, | 10 | GNB(전체메뉴) | 로그인 전 |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,17,FO-CMM-D020000, | 11 | 로그인 후 |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,18,FO-CMM-E010000, | 12 | 풋터 | 제휴문의 |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,19,FO-CMM-E020000, | 13 | 개인정보처리방침 |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,20,FO-CMM-E030000, | 14 | 이용약관 |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,21,FO-CMM-E040000, | 15 | 위치정보이용동의 |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,23,FO-MAI-A010000, | 17 | 메인 | 홈 | 로그인 전 |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,24,FO-MAI-A010100, | 18 | 회원가입 혜택 | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,25,FO-MAI-A010200, | 19 | 개인화 서비스 안내 | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,26,FO-MAI-A020000, | 20 | 로그인 후 |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,27,FO-MAI-A020101, | 21 | 내 제휴카드 | 제휴카드 미등록,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,28,FO-MAI-A020102, | 22 | 제휴카드 등록,Layer | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,31,FO-MAI-A020201, | 23 | 내 여정 | 여정 서비스 안내,Layer | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,32,FO-MAI-A020202, | 24 | 여정 미등록,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,33,FO-MAI-A020203, | 25 | 여정 등록 완료,content | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,34,FO-MAI-A020300, | 26 | 내 이용권함 | ,content | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,35,FO-MAI-A020401, | 27 | 추천 상품 | 개인화 추천,"Layer |  |  |  | WebView |  | 여정 등록시 혜택 및 공항 정보, 추천 서비스 소개 |  | 오지원 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,36,FO-MAI-A020402, | 28 | 테마 추천,content |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,38,FO-MEM-A010000, | 29 | 회원 | 로그인 | 로그인화면 |  | ,content | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,39,FO-MEM-A020100, | 30 | 아이디 찾기 | 휴대전화번호로 찾기 | ,"Layer | ㅇ |  |  | WebView |  | 네트워크 오프 상태, 본인이 보유한 이용권을 다운로드 한 월렛 |  | 박선미 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,40,FO-MEM-A020200, | 31 | 인증번호 발송 안내 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,41,FO-MEM-A020300, | 32 | ID 찾기 결과 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,42,FO-MEM-A030100, | 33 | 비밀번호 찾기 | 휴대전화번호로 찾기 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,43,FO-MEM-A030200, | 34 | 이메일로 찾기 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,44,FO-MEM-A030201, | 35 |  | 새비밀번호 입력,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,45,FO-MEM-A030202, | 36 |  | 비밀번호 변경완료,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,46,FO-MEM-A040100, | 37 | 비회원 주문확인 | 로그인(주문번호/비밀번호 등) | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,47,FO-MEM-A040101, | 38 |  | 주문조회 목록,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,49,FO-MEM-A040201, | 39 | 주문번호/비밀번호 찾기 | 주문번호 찾기,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,50,FO-MEM-A040202, | 40 | 비밀번호 찾기,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,51,FO-MEM-B010100, | 41 | 회원가입 | 이메일로 가입 | 14세 이상 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,52,FO-MEM-B010200, | 42 | 14세 이하 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,53,FO-MEM-B020100," | 43 | SNS회원가입 | 카카오, 네이버, 애플, 구글 선택 | ",page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,54,FO-MEM-B020101, | 44 | 결제 금액 선택,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,55,FO-MEM-B020102, | 45 | 본인확인 선택,Layer | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,56,FO-MEM-B020103, | 46 | 약관동의,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,57,FO-MEM-B020104, | 47 | 회원정보/입력,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,58,FO-MEM-B020200, | 48 | 회원가입완료 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,59,FO-MEM-C010000, | 49 | 마이페이지 | 마이페이지 서브메인 |  | ,page |  |  |  | WebView |  |  |  |  |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,60,FO-MEM-C020101, | 50 | 내 정보관리 | 개인정보 관리 | 본인인증,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,61,FO-MEM-C020102, | 51 | 개인정보 수정,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,62,FO-MEM-C020103, | 52 | 개인정보 수정완료,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,63,FO-MEM-C020200, | 53 | 회원탈퇴 | ,page |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,64,FO-MEM-C020301, | 54 | 간편 로그인 설정 | 카카오 연결,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,65,FO-MEM-C020302, | 55 | 네이버 연결,"page | ㅇ |  |  | WebView |  | 주소, 휴대폰, 이메일, 선택정보, 광고정보 수신여부 |  | 박선미 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,66,FO-MEM-C030101, | 56 | 이용권함 | 이용권 목록 | 구매 목록,page | ㅇ |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,67,FO-MEM-C030102, | 57 | 무료 제휴 이용권 목록,page | ㅇ |  |  | WebView |  | 회원 정책 따름 |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,68,FO-MEM-C030200, | 58 | 이용권 등록 | ,page | ㅇ |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,69,FO-MEM-C030201, | 59 | QR code•Barcode scan,page | ㅇ |  |  | Native |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,70,FO-MEM-C030301, | 60 | 이용권 상세(QR) | 사용전,tab | ㅇ |  |  | WebView |  | 구매 및 받은 선물 이용권 목록 |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,71,FO-MEM-C030302, | 61 | 사용완료,tab | ㅇ |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,73,FO-MEM-C030303, | 63 | 이용권 사용안내,page |  |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,74,FO-MEM-C040101, | 64 | 내 제휴카드 관리 | 목록 | 목록 있음,page |  |  |  | WebView |  | 이미지 캡쳐 불가 기능(확인 필요) |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,75,FO-MEM-C040102, | 65 | 목록 없음,page |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,76,FO-MEM-C040200, | 66 | 선호 카드 설정 | ,page | ㅇ |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,77,FO-MEM-C040300, | 67 | 상세 | ,Layer |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,78,FO-MEM-C040301, | 68 | 이용권 발급 내역,page |  |  |  | WebView |  | 본인이 등록한 제휴 카드 목록 |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,79,FO-MEM-C050101, | 69 | 내 주문관리 | 주문/내역 | 주문목록,page |  |  |  | WebView |  | 등록한 제휴 카드 없는 경우 등록 안내 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,80,FO-MEM-C050102, | 70 | 주문상세,page |  |  |  | WebView |  | 카드 노출 순서 변경 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,81,FO-MEM-C050103, | 71 | 취소신청 정보입력,page | ㅇ |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,82,FO-MEM-C050104, | 72 | 교환신청 정보입력,Layer | ㅇ |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,83,FO-MEM-C050105, | 73 | 선물하기 정보입력,page | ㅇ |  |  | WebView |  | 현장운영처리 이후 주문 내역에 대한 리뷰 작성 가능 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,84,FO-MEM-C050200, | 74 | 취소/교환 내역 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,85,FO-MEM-C060100, | 75 | 내 활동관리 | 위시리스트 | ,page |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,86,FO-MEM-C060201, | 76 | 내 리뷰 | 작성한 리뷰,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,87,FO-MEM-C060202, | 77 | 작성 가능한 리뷰,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,88,FO-MEM-C060301, | 78 | 상품 Q&A | 목록,page |  |  |  | WebView |  | 정책 따름 |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,89,FO-MEM-C060302, | 79 | 상세,page |  |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,90,FO-MEM-C060401, | 80 | 1:1문의 | 목록,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,91,FO-MEM-C060402, | 81 | 상세,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,92,FO-MEM-C060501, | 82 | 참여 이벤트 | 목록,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,93,FO-MEM-C060502, | 83 | 상세,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,94,FO-MEM-C070100, | 84 | 포인트 현황 | 포인트 현황 요약 | ,"page |  |  |  | WebView |  | - 문의제목 : 사용자가 작성한 제목 - 일시 : 문의 작성일시 - 처리현황 : 문의접수, 답변완료 |  | 박선미 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,95,FO-MEM-C080100, | 85 | 선물함 | 보낸 선물 목록 | ,page |  |  |  | WebView |  | - 문의작성내용 표시 - 답변완료 시 문의내용 하단에 답변정보 표시 |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,96,FO-MEM-C080200, | 86 | 받은 선물 목록 | ,page |  |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,97,FO-MEM-C080300, | 87 | 보낸 선물 상세 | ,page |  |  |  | WebView |  |  |  | 김동오 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,98,FO-MEM-C080400, | 88 | 받은 선물 목록 | ,"page |  |  |  | WebView |  | 더라운지 사용가능 포인트, 이번달 더라운지 소멸 예정 포인트 노출 |  | 김동오 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,101,FO-MEM-C090000, | 89 | 내 쿠폰함 |  | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,102,FO-MEM-C100101, | 90 | 내 여정 관리 | 여정 목록 | 다가오는 여정,Layer |  |  |  | WebView |  | 보낸 목록 內 보낸 선물 이력보기 기능 |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,104,FO-MEM-C100102, | 91 | 목록 없음,"Layer |  |  |  | WebView |  | 최초 구매자만 노출되는 팝업, 사용완료 시 미노출 |  | 오지원 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,105,FO-MEM-C100201, | 92 | 여정 등록 | 여정 정보 입력,tab |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,106,FO-MEM-C100202, | 93 | 선택 정보 입력,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,107,FO-MEM-C100203, | 94 | 여정 등록 완료,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,108,FO-MEM-C100301, | 95 | 여정 상세 | 대기중 여정,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,109,FO-MEM-C100302, | 96 | D-day 여정,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,110,FO-MEM-C100303, | 97 | 종료된 여정,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,111,FO-MEM-C100304, | 98 | 리뷰 등록 안내,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,112,FO-SCM-A000000, | 99 | 사용처 | 사용처 카테고리 |  |  | ,"page |  |  |  | WebView |  | 등록된 여정 기반 추천 상품, 공항 서비스 안내 |  | 한재연 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,113,FO-SCM-B010100, | 100 | 사용처 | 공항 라운지 | 국가 | ,"page |  |  |  | WebView |  | 등록된 여정 정보, 항공권 정보, 보유 이용권 QR, 공항정보(라운지 혼잡도, 체크인 카운터, 주차현황, 출국 승객 예고 등), 공항 할인 혜택 |  | 한재연 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,114,FO-SCM-B010101, | 101 |  |  | 국가 검색,"page |  |  |  | WebView |  | 사용한 이용권 내역, 리뷰 작성 안내(사용처 리뷰) |  | 한재연 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,115,FO-SCM-B010102, | 102 |  |  | 국가/도시/공항 검색결과,Layer |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,116,FO-SCM-B010200, | 103 |  | 도시 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,117,FO-SCM-B010300, | 104 |  | 공항/터미널 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,118,FO-SCM-B010400, | 105 |  | 사용처 목록(라운지) | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,119,FO-SCM-B010501, | 106 |  | 상세 | 상세설명,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,120,FO-SCM-B010502, | 107 |  |  | 리뷰,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,121,FO-SCM-B010600, | 108 |  | 럭셔리 라운지 목록 | ,page |  |  |  | WebView |  | 추천 사용처 안내 |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,122,FO-SCM-B020100, | 109 | 공항 다이닝 | 공항/터미널 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,123,FO-SCM-B020200, | 110 |  | 사용처 목록(다이닝) | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,124,FO-SCM-B020300, | 111 |  | 상세 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,125,FO-SCM-B020400, | 112 |  | 럭셔리 다이닝 목록 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,126,FO-SCM-B030100, | 113 | 공항 커피 | 공항/터미널 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,127,FO-SCM-B030200, | 114 |  | 사용처 목록(커피) | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,128,FO-SCM-B030300, | 115 |  | 상세 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,129,FO-SCM-B040100, | 116 | 패스트 트랙 | 상세 | ,"Layer |  |  |  | WebView |  | 국가, 도시, 공항 검색하여 사용처 조회 |  | 한재연 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,130,FO-SCM-B040200, | 117 |  | 사용처 확인 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,131,FO-SCM-B050100, | 118 | 더라운지 eSIM | 상세 | ,Layer |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,137,FO-SCM-B050100, | 119 |  | 상세 | ,Layer |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,146,FO-SCM-B050100, | 120 |  | 상세 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,147,FO-SCM-B060100, | 121 | 골프장 커피 | 지역 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,148,FO-SCM-B060200, | 122 |  | 사용처 목록(골프장) | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,149,FO-SCM-B060300, | 123 |  | 상세 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,150,FO-SCM-B070100, | 124 | 골프 연습장 | 사용처 목록(골프 연습장) | ,Layer |  |  |  | WebView |  | 정류장 조회 및 위치 지도 |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,151,FO-SCM-B080100, | 125 | 다락휴 호텔 | 사용처 목록(다락휴 호텔) | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,152,FO-SCM-B080200, | 126 |  | 상세 | ,page |  |  |  | WebView |  |  |  | 한재연 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,179,FO-PLC-A010100, | 157 | 제휴카드 | 제휴카드 | 제휴카드 등록 | 카드번호 입력 | ,Layer |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,180,FO-PLC-A010201, | 158 |  | 검색 결과 | 결과 있음,Layer |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,181,FO-PLC-A010202, | 159 |  |  | 결과 없음,Layer |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,183,FO-PLC-A010300, | 160 |  | 상세검색 | ,Layer |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,184,FO-PLC-A010400, | 161 |  | 나에게 맞는 카드 검색 | ,page |  |  |  | WebView |  | 카드 번호 입력하여 검색 |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,185,FO-PLC-A010501, | 162 |  | 검색 결과 | 결과 있음,page |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,186,FO-PLC-A010502, | 163 |  |  | 결과 없음,page |  |  |  | WebView |  |  |  | 박선미 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,187,FO-ORD-A010100, | 164 | 주문/결제 | 주문서_바로구매 | 장바구니 | 회원 장바구니 | ,"page |  |  |  | WebView |  | 제휴카드 검색 및 전체 목록, 카드 혜택 정보 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,188,FO-ORD-A010200, | 165 | 비회원 장바구니 | ,Layer |  |  |  | WebView |  | 검색 옵션 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,189,FO-ORD-A020100, | 166 | 주문 정보 입력 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,190,FO-ORD-A020200, | 167 | 쿠폰 조회/적용 | ,"page |  |  |  | WebView |  | 검색 결과 없는 경우, 추천 무료 제휴 카드 안내 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,191,FO-ORD-A020201, | 168 | 쿠폰 선택(팝업),page |  |  |  | WebView |  | 바로구매/선물하기 공통 사용 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,192,FO-ORD-A020300, | 169 | 포인트 조회/적용 | ,"page |  |  |  | WebView |  | 포인트 조회 및 적용 기능 -포인트 범위 및 정책 확인 필요 -제휴포인트(현대 블루 멤버스, L POINT외 향후 추가되는 제휴포인트 포함) 조회 시, 제휴사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,193,FO-ORD-A020400, | 170 | 결제수단 선택 | ,"page |  |  |  | WebView |  | 결제금액 확인 및 결제수단 선택 -결제수단 : 등록된 제휴카드, 간편결제, 국내신용카드, 해외신용카드 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,194,FO-ORD-A020501, | 171 | 결제진행 | 결제진행 (PG팝업),Layer |  |  |  | WebView |  | PG사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,195,FO-ORD-A020502, | 172 | 결제실패 (팝업),Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,196,FO-ORD-A020600, | 173 |  | 주문완료 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,197,FO-ORD-B010100, | 174 | 주문서_선물하기 | 주문 정보 입력 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,198,FO-ORD-B010200, | 175 |  |  | 쿠폰 조회/적용 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,199,FO-ORD-B010300, | 176 |  |  | 포인트 조회/적용 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,200,FO-ORD-B010400, | 177 |  |  | 결제수단 선택 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,201,FO-ORD-B010501, | 178 |  |  | 결제진행 | 결제진행 (PG팝업),page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,202,FO-ORD-B010502, | 179 |  |  | 결제실패 (팝업),page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,203,FO-ORD-B020100, | 180 |  | 상세 정보 입력 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,204,FO-ORD-B020200, | 181 |  | 발신자 정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,205,FO-ORD-B020300, | 182 |  | 발송채널 선택/수신자 정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,206,FO-ORD-B020400, | 183 |  | 메시지 입력 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,207,FO-ORD-B020500, | 184 |  | 선물 발송 완료 | ,Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,208,FO-ORD-C010100, | 185 | 비회원 주문/결제 | 비회원 주문서_바로구매 | 주문 정보 입력 | 구매자 정보 입력 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,209,FO-ORD-C010200, | 186 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,210,FO-ORD-C010300, | 187 | 쿠폰 등록/적용 | ,Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,211,FO-ORD-C010400, | 188 | 결제수단 선택 | ,"page |  |  |  | WebView |  | 결제금액 확인 및 결제수단 선택 -결제수단 : 간편결제, 국내신용카드, 해외신용카드 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,212,FO-ORD-C010501, | 189 | 결제진행 | 결제진행 (PG팝업),page |  |  |  | WebView |  | PG사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,213,FO-ORD-C010502, | 190 | 결제실패 (팝업),page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,214,FO-ORD-C010600, | 191 |  | 주문완료 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,215,FO-ORD-D010100, | 192 | 비회원 주문서_선물하기 | 주문 정보 입력 | 구매자 정보 입력 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,216,FO-ORD-D010200, | 193 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,217,FO-ORD-D010300, | 194 | 쿠폰 등록/적용 | ,Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,218,FO-ORD-D010400, | 195 | 결제수단 선택 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,219,FO-ORD-D010501, | 196 | 결제진행 | 결제진행 (PG팝업),Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,220,FO-ORD-D010502, | 197 | 결제실패 (팝업),Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,221,FO-ORD-D020100, | 198 | 상세 정보 입력 | 상품정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,222,FO-ORD-D020200, | 199 | 발신자 정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,223,FO-ORD-D020300, | 200 | 발송채널 선택/수신자 정보 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,224,FO-ORD-D020400, | 201 | 메시지 입력 | ,page |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,225,FO-ORD-D020500, | 202 | 선물 발송 완료 | ,Layer |  |  |  | WebView |  |  |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,226,FO-ORD-D030000, | 203 |  | 주문 조회 |  | ,page |  |  |  | WebView |  | 본인 확인 방식 : 이용권번호(또는 주문번호)+이름+휴대전화번호 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,227,FO-PMT-A010100, | 204 | 프로모션/이벤트 | 이벤트 | 이벤트 목록 | 대기중 | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,228,FO-PMT-A010200, | 205 | 진행중 | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,229,FO-PMT-A010300, | 206 | 종료 | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,230,FO-PMT-A020000, | 207 | 이벤트 상세 |  | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,231,FO-PMT-A030100, | 208 | 이벤트 당첨자 | 목록 | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,232,FO-PMT-A030200, | 209 | 상세 | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,233,FO-COU-A010000, | 210 | 쿠폰북 | 쿠폰북 | 공항 목록 |  | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,234,FO-COU-A020000, | 211 | 쿠폰북 목록 |  | ,page |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,235,FO-COU-A030000, | 212 | 쿠폰북 상세 |  | ,Layer |  |  |  | WebView |  |  |  | 이채원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,236,FO-AIR-A010000, | 213 | 공항안내 | 항공편 검색 | 출발편 |  | ,tab | ㅇ |  |  | WebView |  | 해당 메뉴는 미확정 |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,237,FO-AIR-A010100, | 214 |  | 출발지 검색 | ,tab | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,242,FO-AIR-A020000, | 215 | 항공편 등록 완료 |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,243,FO-AIR-B000000, | 216 | 공항 이용안내 |  |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,244,FO-AIR-C000000, | 217 | 라운지 혼잡도 (미정) |  |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,245,FO-AIR-D000000, | 218 | 체크인 카운터 (미정) |  |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,246,FO-AIR-E000000, | 219 | 출국 승객 예고 (미정) |  |  | ,page | ㅇ |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,247,FO-CSO-A010000, | 220 | 고객센터 | 고객센터 | 공지사항 |  | ,page |  |  |  | WebView |  | BO에서 등록한 더라운지 공지사항 - 정렬 : 등록일 최신순 - 제목 클릭 시 상세내용 펼침/닫힘 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,248,FO-CSO-A020000, | 221 | 자주 묻는 질문 |  | ,"page |  |  |  | WebView |  | BO에서 등록한 FAQ 검색조건 : 검색어 입력하여 검색 시 제목에 해당 검색어가 있는 FAQ 조회 목록 - 카테고리 분류 : 전체, 사용처, 글로벌eSIM, 포인트, 이벤트, 회원, 주문/결제/취소, 예약(?) - 제목 클릭 시 상세내용 펼침/닫힘 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,249,FO-CSO-A030000, | 222 | 1:1문의 |  | ,"page |  |  |  | WebView |  | ※ 로그인 후에만 작성 가능 1:1 문의 작성 - 작성항목 : 문의유형(*), 사용처 문의, 주문선택, QR문의, 문의제목(*), 문의내용(*), 첨부파일 |  | 유재희 |  |  |  |  |  | ",0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,250,FO-CSO-A040000, | 223 | 1:1 답변확인 |  | ,page |  |  |  | WebView |  | 고객이 작성한 1:1 문의 내역 조회 - 정렬 : 1:1 문의 작성일 최신순 - 답변 상태 표시 - 제목 클릭 시 상세내용 펼침/닫힘 |  | 유재희 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,251,FO-STU-A000000, | 224 | 설정 | 설정 |  |  | ,page | o |  |  | Native |  | 설정 TO-BE 필요 |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,252,FO-ETC-A010000, | 225 | ETC | Error | 500 Error |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,253,FO-ETC-A020000, | 226 | 404 Error |  | ,page |  |  |  | WebView |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_APP_IA.html,254,FO-ETC-B000000, | 227 | Loding |  |  | ,page | o |  |  | Native |  |  |  | 오지원 |  |  |  |  |  | ,0231bebda0e2b28ed7784f6f20d6b415179a985647fc1040a76a529f02f3a489
-01.FO_WEB_IA.html,7,FO-CMM-B010100, | 1 | 공통 | 헤더 | 알림 | 알림 팝업 | ,Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,8,FO-CMM-B010200, | 2 |  |  |  | 알림 목록 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,9,FO-CMM-B010300, | 3 |  |  |  | 알림 상세 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,10,FO-CMM-B020000, | 4 |  |  | 검색 |  | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,11,FO-CMM-C010000, | 5 |  | 플로팅 메뉴 | 쿠폰북 |  | ,Link |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,12,FO-CMM-C020000, | 6 |  |  | 내 이용권함 |  | ,Link |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,13,FO-CMM-C030000, | 7 |  |  | 이벤트 |  | ,Link |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,14,FO-CMM-C040000, | 8 |  |  | 공항안내 |  | ,Link |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,15,FO-CMM-D000000, | 9 |  | 다국어 설정 |  |  | ,Layer |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,16,FO-CMM-E000000, | 10 |  | GNB(전체메뉴) |  |  | ,Layer |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,17,FO-CMM-F010000, | 11 |  | 풋터 | 제휴문의 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,18,FO-CMM-F020000, | 12 |  |  | 개인정보처리방침 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,19,FO-CMM-F030000, | 13 |  |  | 이용약관 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,20,FO-CMM-F040000, | 14 |  |  | 위치정보이용동의 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 8/31~9/9 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,21,FO-MAI-A010000, | 15 | 메인 | 홈 | 로그인 전 |  | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,22,FO-MAI-A010100, | 16 |  |  |  | 회원가입 혜택 | ,Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,23,FO-MAI-A010200, | 17 |  |  |  | 개인화 서비스 안내 | ,Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,24,FO-MAI-A020000, | 18 |  |  | 로그인 후 |  | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,25,FO-MAI-A020101, | 19 |  |  |  | 내 제휴카드 | 제휴카드 미등록,content |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,26,FO-MAI-A020102, | 20 |  |  |  |  | 제휴카드 등록,content |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,29,FO-MAI-A020201, | 23 |  |  |  | 내 여정 | 여정 서비스 안내,"Layer |  | ㅇ | ㅇ | webview | 회원 | 여정 등록시 혜택 및 공항 정보, 추천 서비스 소개 |  | 오지원 |  |  |  |  | 9/10~9/19 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,30,FO-MAI-A020202, | 24 |  |  |  |  | 여정 미등록,content |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,31,FO-MAI-A020203, | 25 |  |  |  |  | 여정 등록 완료,content |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,32,FO-MAI-A020300, | 26 |  |  |  | 내 이용권함 | ,"Layer |  | ㅇ | ㅇ | webview | 회원 | 네트워크 오프 상태, 본인이 보유한 이용권을 다운로드 한 월렛 |  | 오지원 |  |  |  |  | 9/10~9/19 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,33,FO-MAI-A020401, | 27 |  |  |  | 추천 상품 | 개인화 추천,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,34,FO-MAI-A020402, | 28 |  |  |  |  | 테마 추천,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 9/10~9/19 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,36,FO-MEM-A010000, | 30 | 회원 | 로그인 | 로그인화면 |  | ,page |  | O | O | webview |  | 회원 / 카카오 / 네이버 가입(추가 확정 필요) (기업회원/임직원은 일반회원으로 가입시만 체크하여 확인) |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,37,FO-MEM-A020100, | 31 |  | 아이디 찾기 | 휴대전화번호로 찾기 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,38,FO-MEM-A020200, | 32 |  |  | 인증번호 발송 안내 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,39,FO-MEM-A020300, | 33 |  |  | ID 찾기 결과 | ,page |  | O | O | webview |  | 부모동의 프로세스 (정책 필요) |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,40,FO-MEM-A030100, | 34 |  | 비밀번호 찾기 | 휴대전화번호로 찾기 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,41,FO-MEM-A030200, | 35 |  |  | 이메일로 찾기 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,42,FO-MEM-A030201, | 36 |  |  |  | 새비밀번호 입력,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,43,FO-MEM-A030202, | 37 |  |  |  | 비밀번호 변경완료,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,44,FO-MEM-A040100, | 38 |  | 비회원 주문확인 | 로그인(주문번호/비밀번호 등) | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,45,FO-MEM-A040101, | 39 |  |  |  | 주문조회 목록,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,47,FO-MEM-A040201, | 40 |  |  | 주문번호/비밀번호 찾기 | 주문번호 찾기,page |  | O | O | webview |  | 회원 / 카카오 / 네이버 가입(추가 확정 필요) (기업회원/임직원은 일반회원으로 가입시만 체크하여 확인) |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,48,FO-MEM-A040202, | 41 |  |  |  | 비밀번호 찾기,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,49,FO-MEM-B010100, | 42 |  | 회원가입 | 이메일로 가입 | 14세 이상 | ,Layer |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,50,FO-MEM-B010200, | 43 |  |  | 14세 이하 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,51,FO-MEM-B020100," | 44 |  | SNS회원가입 | 카카오, 네이버, 애플, 구글 선택 | ",page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,52,FO-MEM-B020101, | 45 |  |  |  | 결제 금액 선택,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,53,FO-MEM-B020102, | 46 |  |  |  | 본인확인 선택,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,54,FO-MEM-B020103, | 47 |  |  |  | 약관동의,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,55,FO-MEM-B020104, | 48 |  |  |  | 회원정보/입력,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,56,FO-MEM-B020200, | 49 |  |  | 회원가입완료 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/1~10/13 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,57,FO-MEM-C010000, | 50 |  | 마이페이지 | 마이페이지 서브메인 |  | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,58,FO-MEM-C020101, | 51 |  | 내 정보관리 | 개인정보 관리 | 본인인증,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,59,FO-MEM-C020102, | 52 |  |  |  | 개인정보 수정,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,60,FO-MEM-C020103, | 53 |  |  |  | 개인정보 수정완료,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,61,FO-MEM-C020200, | 54 |  |  | 회원탈퇴 | ,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,62,FO-MEM-C020301, | 55 |  |  | 간편 로그인 설정 | 카카오 연결,page |  | O | O | webview |  | 주문번호/비밀번호 분실시 휴대폰 인증 후 안내 |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,63,FO-MEM-C020302, | 56 |  |  |  | 네이버 연결,page |  | O | O | webview |  |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,64,FO-MEM-C030101, | 57 |  | 이용권함 | 이용권 목록 | 구매 목록,tab |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,65,FO-MEM-C030102, | 58 |  |  |  | 무료 제휴 이용권 목록,tab |  | ㅇ | ㅇ | webview | 회원 | 회원 정책 따름 |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,66,FO-MEM-C030200, | 59 |  |  | 이용권 등록 | ,page |  | ㅇ | ㅇ | webview | 회원 | 회원 정책 따름 |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,67,FO-MEM-C030201, | 60 |  |  |  | QR code•Barcode scan,page |  | ㅇ | ㅇ | webview | 회원 | 회원 정책 따름 |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,68,FO-MEM-C030301, | 61 |  |  | 이용권 상세(QR) | 사용전,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,69,FO-MEM-C030302, | 62 |  |  |  | 사용완료,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,71,FO-MEM-C030303, | 64 |  |  |  | 이용권 사용안내,Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동호 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,72,FO-MEM-C040101, | 65 |  | 내 제휴카드 관리 | 목록 | 목록 있음,page |  | ㅇ | ㅇ | webview | 회원 | 회원 정책 따름 |  | 이진혁 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,73,FO-MEM-C040102, | 66 |  |  |  | 목록 없음,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 이진혁 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,74,FO-MEM-C040200, | 67 |  |  | 선호 카드 설정 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 이진혁 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,75,FO-MEM-C040300, | 68 |  |  | 상세 | ,page |  | ㅇ | ㅇ | webview | 회원 | 구매 및 받은 선물 이용권 목록 |  | 이진혁 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,76,FO-MEM-C040301, | 69 |  |  |  | 이용권 발급 내역,Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 이진혁 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,77,FO-MEM-C050101, | 70 |  | 내 주문관리 | 주문/내역 | 주문목록,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,78,FO-MEM-C050102, | 71 |  |  |  | 주문상세,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,79,FO-MEM-C050103, | 72 |  |  |  | 취소신청 정보입력,page |  | ㅇ | ㅇ | webview | 회원 | 이미지 캡쳐 불가 기능(확인 필요) |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,80,FO-MEM-C050104, | 73 |  |  |  | 교환신청 정보입력,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,81,FO-MEM-C050105, | 74 |  |  |  | 선물하기 정보입력,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,82,FO-MEM-C050200, | 75 |  |  | 취소/교환 내역 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,83,FO-MEM-C060100, | 76 |  | 내 활동관리 | 위시리스트 | ,page |  | ㅇ | ㅇ | webview | 회원 | 본인이 등록한 제휴 카드 목록 |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,84,FO-MEM-C060201, | 77 |  |  | 내 리뷰 | 작성한 리뷰,page |  | ㅇ | ㅇ | webview | 회원 | 등록한 제휴 카드 없는 경우 등록 안내 |  | 한재연 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,85,FO-MEM-C060202, | 78 |  |  |  | 작성 가능한 리뷰,page |  | ㅇ | ㅇ | webview | 회원 | 카드 노출 순서 변경 |  | 한재연 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,86,FO-MEM-C060301, | 79 |  |  | 상품 Q&A | 목록,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,87,FO-MEM-C060302, | 80 |  |  |  | 상세,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,88,FO-MEM-C060401, | 81 |  |  | 1:1문의 | 목록,page |  | ㅇ | ㅇ | webview | 회원 | 현장운영처리 이후 주문 내역에 대한 리뷰 작성 가능 |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,89,FO-MEM-C060402, | 82 |  |  |  | 상세,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,90,FO-MEM-C060501, | 83 |  |  | 참여 이벤트 | 목록,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 이채원 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,91,FO-MEM-C060502, | 84 |  |  |  | 상세,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 이채원 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,92,FO-MEM-C070100, | 85 |  | 포인트 현황 | 포인트 현황 요약 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 박선미 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,93,FO-MEM-C080100, | 86 |  | 선물함 | 보낸 선물 목록 | ,page |  | ㅇ | ㅇ | webview | 회원 | 정책 따름 |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,94,FO-MEM-C080200, | 87 |  |  | 받은 선물 목록 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,95,FO-MEM-C080300, | 88 |  |  | 보낸 선물 상세 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,97,FO-MEM-C080301, | 89 |  |  |  | 보낸 선물 이력보기,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 김동오 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,99,FO-MEM-C090000, | 90 |  | 내 쿠폰함 |  | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 이채원 |  |  |  |  | 10/14~10/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,100,FO-MEM-C100101, | 91 |  | 내 여정 관리 | 여정 목록 | 다가오는 여정,tab |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,101,FO-MEM-C100102, | 92 |  |  | 지난 여정,"tab |  | ㅇ | ㅇ | webview | 회원 | - 문의제목 : 사용자가 작성한 제목 - 일시 : 문의 작성일시 - 처리현황 : 문의접수, 답변완료 |  | 오지원 |  |  |  |  | 9/21~9/30 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,103,FO-MEM-C100201, | 93 |  |  | 여정 등록 | 여정 정보 입력,page |  | ㅇ | ㅇ | webview | 회원 | - 문의작성내용 표시 - 답변완료 시 문의내용 하단에 답변정보 표시 |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,104,FO-MEM-C100202, | 94 |  |  |  | 선택 정보 입력,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,105,FO-MEM-C100203, | 95 |  |  |  | 여정 등록 완료,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,106,FO-MEM-C100301, | 96 |  |  | 여정 상세 | 대기중 여정,"page |  | ㅇ | ㅇ | webview | 회원 | 더라운지 사용가능 포인트, 이번달 더라운지 소멸 예정 포인트 노출 |  | 오지원 |  |  |  |  | 9/21~9/30 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,107,FO-MEM-C100302, | 97 |  |  |  | D-day 여정,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,108,FO-MEM-C100303, | 98 |  |  |  | 종료된 여정,page |  | ㅇ | ㅇ | webview | 회원 | 보낸 목록 內 보낸 선물 이력보기 기능 |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,109,FO-MEM-C100304, | 99 |  |  |  | 리뷰 등록 안내,"Layer |  | ㅇ | ㅇ | webview | 회원 | 최초 구매자만 노출되는 팝업, 사용완료 시 미노출 |  | 오지원 |  |  |  |  | 9/21~9/30 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,110,FO-SCM-A010000, | 100 | 사용처 | 사용처 | 사용처 카테고리 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 한재연 |  |  |  |  |  | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,177,FO-PLC-A010100, | 169 | 제휴카드 | 제휴카드 | 제휴카드 등록 | 카드번호 입력 | ,page |  | ㅇ | ㅇ | webview | 회원 | 카드 번호 입력하여 검색 |  | 박선미 |  |  |  |  | 09/21~09/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,178,FO-PLC-A010201, | 170 |  |  |  | 검색 결과 | 결과 있음,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 박선미 |  |  |  |  | 09/21~09/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,179,FO-PLC-A010202, | 171 |  |  |  |  | 결과 없음,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 박선미 |  |  |  |  | 09/21~09/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,180,FO-PLC-A020000, | 172 |  |  | 제휴카드 검색 |  | ,"page |  | ㅇ | ㅇ | webview | 공통 | 제휴카드 검색 및 전체 목록, 카드 혜택 정보 |  | 박선미 |  |  |  |  | 09/21~09/30 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,181,FO-PLC-A020100, | 173 |  |  |  | 상세검색 | ,Layer |  | ㅇ | ㅇ | webview | 공통 | 검색 옵션 |  | 박선미 |  |  |  |  | 09/21~09/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,182,FO-PLC-A020200, | 174 |  |  |  | 나에게 맞는 카드 검색 | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 박선미 |  |  |  |  | 09/21~09/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,183,FO-PLC-A020301, | 175 |  |  |  | 검색 결과 | 결과 있음,"page |  | ㅇ | ㅇ | webview | 공통 | 검색 결과 없는 경우, 추천 무료 제휴 카드 안내 |  | 박선미 |  |  |  |  | 09/21~09/30 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,185,FO-ORD-A010100, | 176 | 주문/결제 | 주문서_바로구매 | 장바구니 | 회원 장바구니 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 상품 옵션/수량 변경, 상품별 삭제, 할인내역 정보(즉시할인쿠폰) 주문 시 장바구니에서 주문하기 시점 장바구니 보관일 30일 이후 삭제, 유형별로 상품 그룹핑 금액표기 : 그룹핑된 상품별, 총합계 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,186,FO-ORD-A010200, | 177 |  |  |  | 비회원 장바구니 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 상품 옵션/수량 변경, 유형별로 상품 그룹핑 금액표기:그룹핑된 상품별, 총합계 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,187,FO-ORD-A020100, | 178 |  |  | 주문 정보 입력 | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,188,FO-ORD-A020200, | 179 |  |  |  | 쿠폰 조회/적용 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,189,FO-ORD-A020201, | 180 |  |  |  |  | 쿠폰 선택(팝업),page |  | ㅇ | ㅇ | webview | 회원 | 바로구매/선물하기 공통 사용 |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,190,FO-ORD-A020300, | 181 |  |  |  | 포인트 조회/적용 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 포인트 조회 및 적용 기능 -포인트 범위 및 정책 확인 필요 -제휴포인트(현대 블루 멤버스, L POINT외 향후 추가되는 제휴포인트 포함) 조회 시, 제휴사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,191,FO-ORD-A020400, | 182 |  |  |  | 결제수단 선택 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 결제금액 확인 및 결제수단 선택 -결제수단 : 등록된 제휴카드, 간편결제, 국내신용카드, 해외신용카드 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,192,FO-ORD-A020501, | 183 |  |  |  | 결제진행 | 결제진행 (PG팝업),Layer |  | ㅇ | ㅇ | webview | 회원 | PG사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,193,FO-ORD-A020502, | 184 |  |  |  |  | 결제실패 (팝업),Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,194,FO-ORD-A020600, | 185 |  |  |  | 주문완료 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,195,FO-ORD-B010100, | 186 |  | 주문서_선물하기 | 주문 정보 입력 | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,196,FO-ORD-B010200, | 187 |  |  |  | 쿠폰 조회/적용 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,197,FO-ORD-B010300, | 188 |  |  |  | 포인트 조회/적용 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 포인트 조회 및 적용 기능 -포인트 범위 및 정책 확인 필요 -제휴포인트(현대 블루 멤버스, L POINT외 향후 추가되는 제휴포인트 포함) 조회 시, 제휴사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,198,FO-ORD-B010400, | 189 |  |  |  | 결제수단 선택 | ,"page |  | ㅇ | ㅇ | webview | 회원 | 결제금액 확인 및 결제수단 선택 -결제수단 : 등록된 제휴카드, 간편결제, 국내신용카드, 해외신용카드 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,199,FO-ORD-B010501, | 190 |  |  |  | 결제진행 | 결제진행 (PG팝업),Layer |  | ㅇ | ㅇ | webview | 회원 | PG사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,200,FO-ORD-B010502, | 191 |  |  |  |  | 결제실패 (팝업),Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,201,FO-ORD-B020100, | 192 |  |  | 상세 정보 입력 | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,202,FO-ORD-B020200, | 193 |  |  | 발신자 정보 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,203,FO-ORD-B020300, | 194 |  |  | 발송채널 선택/수신자 정보 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,204,FO-ORD-B020400, | 195 |  |  | 메시지 입력 | ,page |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,205,FO-ORD-B020500, | 196 |  |  | 선물 발송 완료 | ,Layer |  | ㅇ | ㅇ | webview | 회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,206,FO-ORD-C010100, | 197 | 비회원 주문/결제 | 비회원 주문서_바로구매 | 주문 정보 입력 | 구매자 정보 입력 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,207,FO-ORD-C010200, | 198 |  |  | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,208,FO-ORD-C010300, | 199 |  |  | 쿠폰 등록/적용 | ,Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,209,FO-ORD-C010400, | 200 |  |  | 결제수단 선택 | ,"page |  | ㅇ | ㅇ | webview | 비회원 | 결제금액 확인 및 결제수단 선택 -결제수단 : 간편결제, 국내신용카드, 해외신용카드 |  | 유재희 |  |  |  |  | 08/12~09/04 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,210,FO-ORD-C010501, | 201 |  |  | 결제진행 | 결제진행 (PG팝업),page |  | ㅇ | ㅇ | webview | 비회원 | PG사 페이지(Mobile)/팝업(PC)에서 처리 |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,211,FO-ORD-C010502, | 202 |  |  |  | 결제실패 (팝업),page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,212,FO-ORD-C010600, | 203 |  |  | 주문완료 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,213,FO-ORD-D010100, | 204 |  | 비회원 주문서_선물하기 | 주문 정보 입력 | 구매자 정보 입력 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,214,FO-ORD-D010200, | 205 |  |  | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,215,FO-ORD-D010300, | 206 |  |  | 쿠폰 등록/적용 | ,Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,216,FO-ORD-D010400, | 207 |  |  | 결제수단 선택 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,217,FO-ORD-D010501, | 208 |  |  | 결제진행 | 결제진행 (PG팝업),Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,218,FO-ORD-D010502, | 209 |  |  |  | 결제실패 (팝업),Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,219,FO-ORD-D020100, | 210 |  | 상세 정보 입력 | 상품정보 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,220,FO-ORD-D020200, | 211 |  |  | 발신자 정보 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,221,FO-ORD-D020300, | 212 |  |  | 발송채널 선택/수신자 정보 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,222,FO-ORD-D020400, | 213 |  |  | 메시지 입력 | ,page |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,223,FO-ORD-D020500, | 214 |  |  | 선물 발송 완료 | ,Layer |  | ㅇ | ㅇ | webview | 비회원 |  |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,224,FO-ORD-D030000, | 215 |  |  | 주문 조회 |  | ,page |  | ㅇ | ㅇ | webview | 비회원 | 본인 확인 방식 : 이용권번호(또는 주문번호)+이름+휴대전화번호 |  | 유재희 |  |  |  |  | 08/12~09/04 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,230,FO-COU-A010000, | 222 | 쿠폰북 | 쿠폰북 | 공항 목록 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 이채원 |  |  |  |  |  | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,231,FO-COU-A020000, | 223 |  |  | 쿠폰북 목록 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 이채원 |  |  |  |  |  | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,232,FO-COU-A030000, | 224 |  |  | 쿠폰북 상세 |  | ,Layer |  | ㅇ | ㅇ | webview | 공통 |  |  | 이채원 |  |  |  |  |  | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,233,FO-AIR-A010100, | 225 | 공항안내 | 공항안내 | 항공편 검색 | 출발편 | ,tab |  | ㅇ | ㅇ | webview | 공통 | 해당 메뉴는 미확정 |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,238,FO-AIR-A010200, | 226 |  |  |  | 항공편 검색 결과 | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,239,FO-AIR-A010300, | 227 |  |  |  | 항공편 등록 완료 | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,240,FO-AIR-A020000, | 228 |  |  | 공항 이용안내 |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,241,FO-AIR-A030000, | 229 |  |  | 라운지 혼잡도 (미정) |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,242,FO-AIR-A040000, | 230 |  |  | 체크인 카운터 (미정) |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,243,FO-AIR-A050000, | 231 |  |  | 출국 승객 예고 (미정) |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 요구사항 미확정 - 9/23까지 확정시 9/28~10/2 진행 예상 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,244,FO-CSO-A010000, | 232 | 고객센터 | 고객센터 | 공지사항 |  | ,page |  | ㅇ | ㅇ | webview | 공통 | BO에서 등록한 더라운지 공지사항 - 정렬 : 등록일 최신순 - 제목 클릭 시 상세내용 펼침/닫힘 |  | 유재희 |  |  |  |  | 09/7~09/11 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,245,FO-CSO-A020000, | 233 |  |  | 자주 묻는 질문 |  | ,"page |  | ㅇ | ㅇ | webview | 공통 | BO에서 등록한 FAQ 검색조건 : 검색어 입력하여 검색 시 제목에 해당 검색어가 있는 FAQ 조회 목록 - 카테고리 분류 : 전체, 사용처, 글로벌eSIM, 포인트, 이벤트, 회원, 주문/결제/취소, 예약(?) - 제목 클릭 시 상세내용 펼침/닫힘 |  | 유재희 |  |  |  |  | 09/7~09/11 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,246,FO-CSO-A030000, | 234 |  |  | 1:1문의 |  | ,"page |  | ㅇ | ㅇ | webview | 회원 | ※ 로그인 후에만 작성 가능 1:1 문의 작성 - 작성항목 : 문의유형(*), 사용처 문의, 주문선택, QR문의, 문의제목(*), 문의내용(*), 첨부파일 |  | 유재희 |  |  |  |  | 09/7~09/11 | ",a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,247,FO-CSO-A040000, | 235 |  |  | 1:1 답변확인 |  | ,page |  | ㅇ | ㅇ | webview | 회원 | 고객이 작성한 1:1 문의 내역 조회 - 정렬 : 1:1 문의 작성일 최신순 - 답변 상태 표시 - 제목 클릭 시 상세내용 펼침/닫힘 |  | 이진혁 |  |  |  |  | 09/7~09/11 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,248,FO-STU-A000000, | 236 | 설정 | 설정 |  |  | ,page |  | ㅇ | ㅇ | webview | 공통 | 설정 TO-BE 필요 |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,249,FO-ETC-A010000, | 237 | ETC | Error | 500 Error |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,250,FO-ETC-A020000, | 238 |  |  | 404 Error |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_WEB_IA.html,251,FO-ETC-B000000, | 239 |  | Loding |  |  | ,page |  | ㅇ | ㅇ | webview | 공통 |  |  | 오지원 |  |  |  |  | 9/21~9/30 | ,a09b4aacee5d7e4dbb65097ac03642eab6f1b03a8d8f28d5f92a280c2ee8247e
-01.FO_판매채널_IA.html,7,FO-MAI-A000000, | 1 | 메인 | 메인(상품목록) |  |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  | 10/5~10/30 | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,8,FO-MAI-B000000, | 2 | 상품상세 |  |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,9,FO-MAI-B010000, | 3 | 구매하기 |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,10,FO-MAI-B010100, | 4 | 주문/결제 | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,11,FO-MAI-B010200, | 5 | 결제완료 | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,12,FO-MAI-B020000, | 6 | 선물하기 |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,13,FO-MAI-B020100, | 7 | 선물하기 | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,14,FO-MAI-B020200, | 8 | 선물완료 | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,15,FO-MAI-C000000, | 9 | 사용처 검색 |  |  | ,Layer |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,16,FO-ORD-A000000, | 10 | 결제 | 결제 목록 |  |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,17,FO-ORD-A010000, | 11 |  | 결제 정보 확인 |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,18,FO-CMM-A010000, | 12 | 공통 | 고객센터 | 1:1문의 |  | ,page |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,19,FO-CMM-B000000, | 13 | 개인정보 처리 방침 |  |  | ,Layer |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-01.FO_판매채널_IA.html,20,FO-CMM-C000000, | 14 | 약관 |  |  | ,Layer |  | ㅇ | ㅇ |  |  |  |  |  |  |  |  |  |  | ,7abb7afd57c2c763b0ddd2af3e7a8e3474426211a69133faf3f68e9dd75e843c
-03.PO_IA.html,6,PO-CMM-A010000, |  | 공통 | 로그인 | PO 로그인 |  | ,page |  | O |  | webview | 파트너사 | (공통) 로고 - [로고] 클릭 시 메인화면으로 이동 |  |  |  |  |  |  | 10/19~10/30 | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,7,PO-CMM-A020000, |  | 비밀번호 재설정 |  | ,page |  | O |  | webview | 파트너사 | 임시 비밀번호 발급 후 첫 로그인 시도시 패스워드 설정 진입 |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,8,PO-CMM-A030000, |  | 로그아웃 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,9,PO-CMM-B010000, |  | 내 계정 | 내 정보 |  | ,page |  | O |  | webview | 파트너사 | 조회만 가능 |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,10,PO-MAI-A010000, |  | PO 메인 | 홈 | 주문현황 |  | ,page |  | O |  | webview | 파트너사 | 주문/공지 |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,11,PO-ORD-A010000, |  | 주문조회 | 주문 | 목록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,12,PO-ORD-A020000, |  | 상세 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,15,PO-CSO-A010000, |  | 문의 | 1:1 문의 | 문의하기 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-03.PO_IA.html,16,PO-CSO-A020000, |  | 1:1 문의 내역 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,41ecb11888407fa67d855c07d64ee66670ff52da9100f9d154eb6733c82fd716
-04.OO_IA.html,6,OO-OOS-A010000, | 1 | OO | 로그인 | 로그인 |  | ,page |  | O | O | webview | 현장운영자 | (공통) 로고 - [로고] 클릭 시 메인화면으로 이동 |  | 이윤희 |  |  |  |  | 10/1~10/30 | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,7,OO-OOS-A020000, | 2 | 비밀번호 재설정 |  | ,page |  | O | O | webview | 현장운영자 | 임시 비밀번호 발급 후 첫 로그인 시도시 패스워드 설정 진입 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,8,OO-OOS-A030000, | 3 | 로그아웃 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,9,OO-OOS-B010000, | 4 | 내 계정 | 비밀번호 확인 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,10,OO-OOS-B020000, | 5 | 내 정보 |  | ,page |  | O | O | webview | 현장운영자 | 본인 계정 정보 수정 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,11,OO-OOS-C010100, | 6 | 사용(입장/취소) 처리 | 국내 라운지 | 입장/취소 처리 | ,Tab |  | O | O | webview | 현장운영자 | 국내라운지 이용권 입장/취소 처리 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,12,OO-OOS-C010200, | 7 | 처리내역 조회 | ,Tab |  | O | O | webview | 현장운영자 | 국내라운지 처리 내역 조회 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,31,OO-OOS-C020000, | 26 | 인원수 |  | ,Layer |  | O | O | webview | 현장운영자 | 입장 인원 수 선택 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,32,OO-OOS-C030000, | 27 | 취소사유 |  | ,Layer |  | O | O | webview | 현장운영자 | 취소 사유 선택 및 입력 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,33,OO-OOS-C040000, | 28 | 추가 결제 |  | ,Layer |  | O | O | webview | 현장운영자 | 업그레이드 결제 시 추가 결제 입력 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,34,OO-OOS-D010000, | 29 | 공지사항 | 목록 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,35,OO-OOS-D020000, | 30 | 상세 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,36,OO-OOS-E010000, | 31 | 1:1 문의 | 목록 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,37,OO-OOS-E020000, | 32 | 문의 작성 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,38,OO-OOS-E030000, | 33 | 상세 |  | ,page |  | O | O | webview | 현장운영자 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,39,OO-OOS-F010000, | 34 | OO-K | 로그인 | 로그인 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  | 10/1~10/30 | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,40,OO-OOS-F020000, | 35 | 비밀번호 재설정 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,41,OO-OOS-F030000, | 36 | 로그아웃 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,44,OO-OOS-G010000, | 37 | 사용(입장/취소) 처리 | 입장/취소 |  | ,Tab |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,45,OO-OOS-G020000, | 38 | 내역 조회 |  | ,Tab |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,46,OO-OOS-G030000, | 39 | 취소사유 |  | ,Layer |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,47,OO-OOS-H010000, | 40 | 공지사항 | 목록 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,48,OO-OOS-H020000, | 41 | 상세 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,49,OO-OOS-I010000, | 42 | 1:1 문의 | 목록 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,50,OO-OOS-I020000, | 43 | 문의 작성 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,51,OO-OOS-I030000, | 44 | 상세 |  | ,page |  | O | O | webview | 승무사원 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,54,OO-OOS-J010000, | 45 | PO-K | K공항리무진 제휴카드 | 목록 |  | ,"page |  | O |  | webview | 파트너사 | BO의 기능으로 구성됨, 반응형 모바일 구현 여부는 확인해야 함 |  |  |  |  |  |  | 10/1~10/30 | ",36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,55,OO-OOS-J020000, | 46 | 등록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,56,OO-OOS-J030000, | 47 | 상세 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,57,OO-OOS-K010000, | 48 | 리무진 정보 | 목록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,58,OO-OOS-K020000, | 49 | 등록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,59,OO-OOS-K030000, | 50 | 상세 |  | ,page |  | O |  | webview | 파트너사 | 나의 1:1문의 목록 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,60,OO-OOS-L010000, | 51 | 노선정보 | 목록 |  | ,page |  | O |  | webview | 파트너사 | 1:1 문의 작성 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,61,OO-OOS-L020000, | 52 | 등록 |  | ,page |  | O |  | webview | 파트너사 | 작성한 문의 및 답변 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,62,OO-OOS-L030000, | 53 | 상세 |  | ,page |  | O |  | webview | 파트너사 | K공항리무진에서 사용가능한 할인 제휴카드 목록 |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,63,OO-OOS-M010000, | 54 | 승무사원 | 목록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,64,OO-OOS-M020000, | 55 | 등록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,65,OO-OOS-M030000, | 55 | 상세 |  | ,"page |  | O |  | webview | 파트너사 | 리무진 차량 및 매표소 정보, 단말 코드 |  |  |  |  |  |  |  | ",36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,66,OO-OOS-N000000, | 55 | 승무사원 로그인 |  |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,67,OO-OOS-O010000, | 55 | 거래 기록 | 목록 |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,68,OO-OOS-O020000, | 55 | 취소 사유 선택 |  | ,"Layer |  | O |  | webview | 파트너사 | 노선 번호, 설명, 배차 간격 및 양방향 노선정보 |  |  |  |  |  |  |  | ",36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,69,OO-OOS-P000000, | 55 | 단말기 결제 통보 이력 |  |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,70,OO-OOS-Q000000, | 55 | 연동 이력 - DSP |  |  | ,page |  | O |  | webview | 파트너사 |  |  |  |  |  |  |  |  | ,36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
-04.OO_IA.html,71,OO-OOS-R000000, | 55 | 연동 이력(취소) - GAON) |  |  | ,"page |  | O |  | webview | 파트너사 | 승무원(기사) 계정, 근무 위치, 직원코드 |  |  |  |  |  |  |  | ",36ee294d81090dd2fdd0f4452d0f45ab03ab80cb3a6fdd50124467fce0757d7e
+﻿source_sheet,source_row,source_no,screen_id,category,depth_1,depth_2,depth_3,depth_4,page_type,native,webview,api,app,pc,mo,app_view,source_sha256
+TO-BE  FO_APPWEB,4,1.0,FO-CMM-A010000,공통,앱 실행,,,,Page,ㅇ,,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,5,2.0,FO-CMM-B020100,,헤더,알림 목록,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,6,3.0,FO-CMM-B020200,,,키워드 검색,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,7,4.0,FO-CMM-B020201,,,,사용처,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,8,5.0,FO-CMM-B020202,,,,이용권,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,9,6.0,FO-CMM-C000000,,플로팅 메뉴,,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,10,7.0,FO-CMM-D000000,,전체 보기,,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,11,8.0,FO-CMM-D010000,,,유튜브,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,12,9.0,FO-CMM-D020000,,,네이버 블로그,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,13,10.0,FO-CMM-D030000,,,카카오톡 채널,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,14,11.0,FO-CMM-D030000,,,인스타그램,,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,15,,,,GNB,,,,,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,16,,,,Footer,,,,,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,17,12.0,FO-CMM-J010000,,네비게이션,뒤로가기 공통 처리,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,18,13.0,FO-CMM-K010000,,노티피케이션,알림 공통 처리,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,19,14.0,FO-CMM-I000000,,보안 위협 탐지 안내,,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,20,15.0,FO-CMM-F000000,,장애 대응 안내,,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,21,16.0,FO-CMM-F000000,,이메일 Form,,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,22,,FO-CMM-E000000,,오프라인 모드,,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,23,17.0,FO-MYP-A010900,앱설정,목록,기본화면,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,24,18.0,FO-MYP-A010600,,,다국어 설정,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,25,20.0,FO-CMM-G000000,,,앱 접근권한 안내,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,26,21.0,FO-CMM-H000000,,,앱 업데이트 안내,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,27,22.0,FO-MYP-A110000,,,사업자 정보,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,28,23.0,FO-MEM-A010000,회원/로그인,로그인-로그인 선택,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,29,24.0,FO-MEM-A010100,,,ID/비번 로그인,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,30,25.0,FO-MEM-A010200,,,생체인증 로그인,,,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,31,26.0,FO-MEM-A010300,,,SNS 토큰 인증,,,Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,32,27.0,FO-MEM-A010400,,,잠금 비밀번호 입력,,,Layer,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,33,28.0,FO-MEM-A020100,,아이디-비번 찾기,아이디 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,34,29.0,FO-MEM-A020200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,35,30.0,FO-MEM-A020201,,,,,ID 찾기 결과,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,36,31.0,FO-MEM-A030100,,,비밀번호 찾기,휴대전화번호로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,37,32.0,FO-MEM-A030200,,,,이메일로 찾기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,38,33.0,FO-MEM-A030201,,,,,새 비밀번호 입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,39,34.0,FO-MEM-A030202,,,,,비밀번호 변경완료,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,40,35.0,FO-MEM-B010000,,회원가입-회원 유형 선택,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,41,36.0,FO-MEM-B010100,,,"내국인, 외국인",본인인증 요청,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,42,37.0,FO-MEM-B010200,,,,본인인증 결과,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,43,38.0,FO-MEM-B010300,,,,로그인 방법 선택,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,44,39.0,FO-MEM-B010400,,,,ID/PW 설정하기,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,45,40.0,FO-MEM-B010500,,,,약관 동의,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,46,41.0,FO-MEM-B010501,,,,,약관보기 상세,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,47,42.0,FO-MEM-B010600,,,,회원정보 추가입력,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,48,43.0,FO-MEM-B010700,,,,회원가입 완료,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,49,44.0,FO-MEM-B010800,,,,핀번호 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,50,45.0,FO-MEM-B020100,,,어린이 회원,보호자 결제 동의,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,51,46.0,FO-MEM-B020200,,,,보호자(법정 대리인) 동의,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,52,47.0,FO-MAI-A010000,메인,홈,기본화면,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,53,48.0,,,,팝업,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,54,49.0,,,,스플래시,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,55,50.0,,,,전체 보기,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,56,51.0,FO-MAI-A010000,,,회원가입 혜택,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,57,52.0,FO-MAI-A010100,,,개인화 서비스 안내,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,58,53.0,FO-MAI-A010200,,,GPS 감지 안내 (공항 내),,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,59,54.0,FO-MAI-A010300,,,GPS 감지 안내 (공항 외),,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,60,55.0,FO-MYP-A000000,마이페이지,마이페이지,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,61,56.0,FO-MYP-A010100,,,내 번호,,,Layer,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,62,57.0,FO-MYP-A010101,,,내 정보관리,간편 로그인 연결,생체인증,Page,ㅇ,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,63,58.0,FO-MYP-A010102,,,,,간편비밀번호,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,64,59.0,FO-MYP-A010200,,,,회원정보 변경,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,65,60.0,FO-MYP-A010201,,,,,본인인증 정보 변경,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,66,61.0,FO-MYP-A010300,,,,비밀번호 변경,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,67,62.0,FO-MYP-A010400,,,,정보수신 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,68,63.0,FO-MYP-A010500,,,,기업회원 설정,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,69,64.0,FO-MYP-A010700,,,,이용약관,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,70,65.0,FO-MYP-A010800,,,,개인정보처리방침,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,71,66.0,FO-MYP-A011000,,,,로그아웃,,function,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,72,67.0,FO-MYP-A011100,,,,회원탈퇴,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,73,68.0,FO-MYP-A020100,,,이용권,이용권 보관함,,Swipe View,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,74,69.0,FO-MYP-A020201,,,,사용내역,목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,75,70.0,FO-MYP-A020202,,,,,상세_카드 혜택용,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,76,71.0,FO-MYP-A020203,,,,,상세_구매/증정용,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,77,72.0,FO-MYP-A020300,,,,이용권 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,78,73.0,FO-MYP-A020301,,,,,QR/바코드 스캔,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,79,74.0,FO-MYP-A020400,,,,유효기간 연장,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,80,75.0,FO-MYP-A030100,,,내 카드,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,81,76.0,FO-MYP-A030200,,,,상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,82,77.0,FO-MYP-A030201,,,,,이용권 발급 내역,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,83,78.0,FO-MYP-A040101,,,내 주문관리,주문 내역,주문 목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,84,79.0,FO-MYP-A040102,,,,,주문 상세,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,85,80.0,FO-MYP-A040103,,,,,취소신청 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,86,81.0,FO-MYP-A040104,,,,,교환신청 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,87,82.0,FO-MYP-A040105,,,,,선물하기 정보입력,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,88,83.0,FO-MYP-A040200,,,,취소/교환 내역,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,89,84.0,FO-MYP-A050100,,,내 활동관리,위시 리스트,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,90,85.0,FO-MYP-A050201,,,,내 리뷰,작성한 리뷰,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,91,86.0,FO-MYP-A050202,,,,,작성 가능한 리뷰,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,92,87.0,FO-MYP-A050301,,,,1:1문의,목록,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,93,88.0,FO-MYP-A050302,,,,,상세,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,94,89.0,FO-MYP-A050400,,,,참여 이벤트,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,95,90.0,FO-MYP-A060000,,,포인트 현황,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,96,91.0,FO-MYP-A070000,,,등급 혜택,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,97,92.0,FO-MYP-A080100,,,선물함,보낸 선물 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,98,93.0,FO-MYP-A080201,,,,,이용권,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,99,94.0,FO-MYP-A080202,,,,,보낸 선물 이력보기,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,100,95.0,FO-MYP-A080203,,,,,선물 취소,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,101,96.0,FO-MYP-A080200,,,,받은 선물 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,102,97.0,FO-MYP-A090101,,,내 쿠폰함,쿠폰 목록,할인 쿠폰,tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,103,98.0,FO-MYP-A090102,,,,,제휴사 쿠폰,tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,104,99.0,FO-MYP-A090200,,,,쿠폰 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,105,100.0,FO-MYP-A090201,,,,,QR code•Barcode scan,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,106,101.0,FO-MYP-A090300,,,,할인 쿠폰 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,107,102.0,FO-MYP-A090400,,,,제휴사 쿠폰 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,108,,FO-AIP-A010000,,,내 항공편 관리,항공편 등록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,109,,FO-AIP-A010100,,,,항공편 검색 결과,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,110,103.0,FO-MYP-A100100,,,,항공편 목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,111,104.0,FO-MYP-A100200,,,,항공편 상세(항공편 등록 완료),,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,112,105.0,FO-PRD-C030304,,,더라운지 eSIM,eSIM 데이터 상세,데이터 그래프,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,113,106.0,FO-SCM-A010000,사용처,사용처 탐색,공항 라운지 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,114,107.0,FO-SCM-A010100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,115,108.0,FO-SCM-A010201,,,,라운지 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,116,109.0,FO-SCM-A010202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,117,110.0,FO-SCM-A020000,,,공항 F&B 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,118,111.0,FO-SCM-A020100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,119,112.0,FO-SCM-A020201,,,,다이닝 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,120,113.0,FO-SCM-A020202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,121,114.0,FO-SCM-A020301,,,,공항커피 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,122,115.0,FO-SCM-A020302,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,123,116.0,FO-SCM-A030000,,,공항 교통 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,124,117.0,FO-SCM-A030100,,,,사용처 탐색(교통),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,125,118.0,FO-SCM-A030200,,,,리무진 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,126,119.0,FO-SCM-A030300,,,,공항직통열차 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,127,120.0,FO-SCM-A040000,,,공항 편의 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,128,121.0,FO-SCM-A040100,,,,사용처 탐색(공항),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,129,122.0,FO-SCM-A040201,,,,공항편의 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,130,123.0,FO-SCM-A040202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,131,124.0,FO-SCM-A040300,,,,공항발렛 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,132,125.0,FO-SCM-A050000,,,호텔 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,133,126.0,FO-SCM-A050100,,,,사용처 탐색(호텔),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,134,127.0,FO-SCM-A050201,,,,호텔 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,135,128.0,FO-SCM-A050202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,136,129.0,FO-SCM-A050300,,,,호텔발렛 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,137,130.0,FO-SCM-A060000,,,골프장 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,138,131.0,FO-SCM-A060100,,,,사용처 탐색(골프),,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,139,132.0,FO-SCM-A060201,,,,골프장 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,140,133.0,FO-SCM-A060202,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,141,134.0,FO-SCM-A060301,,,,골프연습장 상세,상세설명,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,142,135.0,FO-SCM-A060302,,,,,리뷰,Tab,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,143,136.0,FO-PRD-B010000,,,패스트트랙,소개,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,144,137.0,FO-PRD-B010100,,,,상세,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,145,138.0,FO-PRD-C010000,,,더라운지 eSIM,더라운지 eSIM 상세,,Link,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,146,139.0,FO-PRD-A010000,상품,상품,상품 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,147,140.0,FO-PRD-A010100,,,,상품 상세_공통,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,148,141.0,FO-PRD-B010000,,상품 > 패스트 트랙,상품 상세_패스트트랙,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,149,142.0,FO-PRD-B010100,,,,상품소개,,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,150,143.0,FO-PRD-B010200,,,,공항 검색,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,151,144.0,FO-PRD-B010300,,,,상품 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,152,145.0,FO-PRD-B010400,,,,예약 정보 입력_1. 날짜/시간,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,153,146.0,FO-PRD-B010500,,,,예약 정보 입력_2.예약자,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,154,147.0,FO-PRD-B010105,,,,주문정보 확인,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,155,148.0,FO-PRD-C010000,,상품 > eSIM,eSIM 상품 선택,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,156,149.0,FO-PRD-C020100,,,국가별 eSIM,국가 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,157,150.0,FO-PRD-C020200,,,,플랜 선택,,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,158,151.0,FO-PRD-C020201,,,,,선택한 플랜 확인,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,159,152.0,FO-PRD-C020301,,,,구매/선물,eSIM_선물하기,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,160,153.0,FO-PRD-C020302,,,,,eSIM_주문/결제,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,161,154.0,FO-PRD-C020303,,,,,알림톡_구매 완료,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,162,155.0,FO-PRD-C020304,,,,,알림톡_eSIM 발급 완료,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,163,156.0,FO-PRD-C020305,,,,,알림톡_출국일 입력 안내,알림톡,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,164,157.0,FO-PRD-C020306,,,,,eSIM 상세 정보_국가별,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,165,158.0,FO-PRD-C030100,,,글로벌 eSIM,상품 상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,166,159.0,FO-PRD-C030201,,,,구매/선물,용량 선택,Bottom Sheet,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,167,160.0,FO-PRD-C030202,,,,,선물하기_공통,중복,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,168,161.0,FO-PRD-C030203,,,,,주문/결제_공통,중복,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,169,162.0,FO-PRD-C030301,,,,eSIM 발급,eSIM 충전/발급 진행중,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,170,163.0,FO-PRD-C030302,,,,,eSIM 발급 완료,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,171,164.0,FO-PRD-C030303,,,,,eSIM 간편등록 안내,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,172,165.0,FO-PRD-C030304,,,,,데이터 그래프,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,173,166.0,FO-PRD-C030305,,,,,eSIM 상세 정보_전세계,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,174,167.0,FO-PRD-C030306,,,,,디바이스 변경 안내,External Page,,ㅇ,ㅇ,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,175,168.0,FO-PRD-C030307,,,,,충전 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,176,169.0,FO-PRD-C030401,,,,가이드,eSIM 지원 단말기 보기,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,177,170.0,FO-PRD-C030402,,,,,이용 가능 국가 목록,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,178,171.0,FO-PRD-C030403,,,,,휴대폰 설정 가이드_AOS,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,179,172.0,FO-PRD-C030404,,,,,휴대폰 설정 가이드_IOS,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,180,173.0,FO-PRD-C030405,,,,,출국/귀국시 설정 가이드,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,181,174.0,FO-PRD-C030406,,,,,일별 사용 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,182,175.0,FO-PRD-C030407,,,,,국가별 사용 내역,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,183,176.0,FO-PRD-C030408,,,,,홍콩/대만 실명인증 안내,External Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,184,177.0,FO-PLC-A010000,제휴카드,제휴카드,제휴카드 등록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,185,178.0,FO-PLC-A010100,,,,OCR 스캔,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,186,179.0,FO-PLC-A010101,,,,,추가정보 입력,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,187,180.0,FO-PLC-A010200,,,,카드번호 직접입력,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,188,181.0,FO-PLC-A010201,,,,,검색된 카드,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,189,182.0,FO-PLC-A010202,,,,,제휴카드 등록완료,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,190,183.0,FO-PLC-A020000,,,제휴카드 검색,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,191,184.0,FO-ORD-A000000,회원 주문/결제,장바구니,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,192,185.0,FO-ORD-A010000,,,"옵션 변경(인원, 매수)",,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,193,186.0,FO-ORD-A020000,,,옵션 변경(연령별),,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,194,187.0,FO-ORD-A030000,,,"옵션 변경(시간대별, 연령별)",,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,195,188.0,FO-ORD-A040000,,,옵션 변경(패키지 상품),,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,196,189.0,FO-ORD-B000000,,주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,197,190.0,FO-ORD-B010000,,,블루멤버스 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,198,,FO-ORD-B020000,,,기아멤버스 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,199,,FO-ORD-B030000,,,엘포인트 약관 동의,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,200,191.0,FO-ORD-B040000,,,쿠폰 적용,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,201,192.0,FO-ORD-B050000,,,주문실패,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,202,193.0,FO-ORD-B060000,,,예약실패,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,203,194.0,FO-ORD-B070000,,,주문완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,204,195.0,FO-ORD-B080000,,,예약완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,205,,FO-ORD-B090000,,,개인정보 제공 동의,,,Layer,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,206,196.0,FO-ORD-C000000,,주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,207,197.0,FO-ORD-C010000,,,선물발송완료,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,208,198.0,FO-ORD-D000000,비회원 주문/결제,비회원 주문서_바로구매,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,209,199.0,FO-ORD-D010000,,,쿠폰 등록,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,210,200.0,FO-ORD-D020000,,,주문완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,211,201.0,FO-ORD-D030000,,,예약완료,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,212,202.0,FO-ORD-E000000,,비회원 주문서_선물하기,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,213,203.0,FO-ORD-F000000,,비회원 주문조회,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,214,204.0,FO-ORD-F010000,,,비회원 주문 상세,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,215,205.0,FO-PMT-A010000,프로모션/이벤트,이벤트,이벤트 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,216,206.0,FO-PMT-A010200,,,이벤트 상세,기본형,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,217,207.0,FO-PMT-A010210,,,,룰렛,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,218,208.0,FO-PMT-A010220,,,,출석체크,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,219,209.0,FO-PMT-A010230,,,,친구초대,,Page,,o,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,220,210.0,FO-PMT-A010300,,,당첨자 발표,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,221,211.0,FO-COU-A000000,쿠폰북,쿠폰북,기본화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,222,212.0,FO-COU-A010000,,,쿠폰북 목록,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,223,213.0,FO-COU-A020000,,,쿠폰북 상세,,,Layer,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,224,216.0,FO-AIP-A020100,공항 안내,공항 안내,국내 공항 라운지 안내,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,225,217.0,FO-CSO-A010000,고객센터,고객센터,공지사항,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,226,218.0,,,,,상세,,,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,227,219.0,FO-CSO-A020000,,,자주 묻는 질문,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,228,220.0,FO-CSO-A030000,,,1:1문의,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,229,221.0,FO-CSO-A040100,,,이용안내,목록,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,230,222.0,FO-CSO-A040200,,,,상세,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,231,223.0,FO-CSO-A050000,,,제휴문의,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,232,224.0,,ETC,오퍼월,동의화면,,,Page,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,233,225.0,FO-ETC-B010000,,쿠폰팩,외부 화면,,,Page,,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,234,226.0,FO-ETC-C010100,,Error,Error 페이지,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,235,227.0,FO-ETC-C010200,,,시스템 점검,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,236,228.0,FO-ETC-D000001,,Loading,,,,,,,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_APPWEB,237,229.0,FO-ETC-D000000,,,,,,Page,ㅇ,ㅇ,,,,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,4,1.0,SC-MAI-A000000,메인,메인,메인(상품목록),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,5,2.0,SC-MAI-B010000,,,상품상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,6,3.0,SC-ORD-A010000,주문/결제,장바구니,장바구니(회원/비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,7,4.0,SC-ORD-B010000,,결제,주문/결제(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,8,5.0,SC-ORD-C010000,,,주문/결제(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,9,6.0,SC-ORD-D010000,,,선물하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,10,7.0,SC-ORD-E010000,,,선물하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,11,8.0,SC-ORD-F010000,,,쿠폰 등록,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,12,9.0,SC-ORD-G010000,,,결제완료,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,13,10.0,SC-ORD-H010000,,,이용권 상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,14,11.0,SC-ORD-I010000,,,주문/결제 내역(정보입력),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,15,12.0,SC-ORD-J010000,,,주문/결제 내역(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,16,13.0,SC-ORD-K010000,,,주문/결제 내역(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,17,14.0,SC-ORD-K020000,,,,구매영수증,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,18,15.0,SC-CMM-A000000,공통,공통,고객센터 1:1 문의하기(회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,19,16.0,SC-CMM-B000000,,,고객센터 1:1 문의하기(비회원),,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,20,17.0,SC-CMM-C000000,,,개인정보 처리 방침,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  FO_판매채널,21,18.0,SC-CMM-D000000,,,이용약관,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,4,1.0,PO-CMM-A010100,공통,공통,로그인,PO 로그인,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,5,2.0,PO-CMM-A020200,,,,비밀번호 재설정,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,6,3.0,PO-CMM-A030300,,,,로그아웃,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,7,4.0,PO-CMM-A020100,,,내 계정,내 정보,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,8,6.0,PO-ORD-C010100,주문조회,주문조회,주문,목록,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,9,7.0,PO-ORD-C010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,10,8.0,PO-NOT-D010100,공지,공지,공지사항,목록,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,11,9.0,PO-NOT-D010200,,,,상세,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,12,10.0,PO-QNA-E010100,문의,문의,1:1 문의,문의하기,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,13,11.0,PO-QNA-E010200,,,,1:1 문의 내역,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,14,12.0,PO-POK-A010000,"운수사
+ (PO-K)","K공항리무진
+  제휴카드",목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,15,13.0,PO-POK-A020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,16,14.0,PO-POK-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,17,15.0,PO-POK-B010000,,리무진 정보,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,18,16.0,PO-POK-B020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,19,17.0,PO-POK-B030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,20,18.0,PO-POK-C010000,,노선정보,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,21,19.0,PO-POK-C020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,22,20.0,PO-POK-C030000,,,수정,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,23,21.0,PO-POK-D010000,,승무사원,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,24,22.0,PO-POK-D020000,,,등록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,25,23.0,PO-POK-D030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,26,24.0,PO-POK-E000000,,승무사원 로그인,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,27,25.0,PO-POK-F010000,,거래 기록,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,28,26.0,PO-POK-F020000,,,취소 사유 선택,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,29,27.0,PO-POK-G000000,,단말기 결제 통보 이력,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,30,28.0,PO-POK-H000000,,연동 이력 - DSP,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  PO-PO-K,31,29.0,PO-POK-I000000,,연동 이력(취소) - GAON,,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,4,1.0,OO-MEM-A010000,회원,로그인,로그인,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,5,2.0,OO-MEM-A020000,,,비밀번호 재설정,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,6,3.0,OO-MEM-B010000,,내 계정,비밀번호 확인,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,7,4.0,OO-MEM-B020000,,,내 정보,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,8,5.0,OO-PRS-A010200,사용처리,사용(입장/취소) 처리,입장/취소 처리,,,Tab,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,9,6.0,,,,처리내역 조회,,,Tab,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,10,7.0,OO-PRS-A110000,,,인원수,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,11,8.0,OO-PRS-A120000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,12,9.0,OO-PRS-A130000,,,추가 결제,,,Layer,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,13,10.0,OO-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,14,11.0,OO-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,15,12.0,OO-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,16,13.0,OO-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO,17,14.0,OO-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,4,1.0,OK-MEM-A010100,회원,로그인,로그인,웹,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,5,2.0,OK-MEM-A010200,,,,모바일,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,6,3.0,OK-MEM-A030000,,,로그아웃,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,7,4.0,OK-PRS-A010000,사용처리,사용(입장/취소) 처리,입장/취소,,,Tab,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,8,5.0,OK-PRS-A020000,,,내역 조회,,,Tab,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,9,6.0,OK-PRS-A030000,,,취소사유,,,Layer,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,10,7.0,OK-NOT-A010000,공지,공지사항,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,11,8.0,OK-NOT-A020000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,12,9.0,OK-QNA-A010000,문의,1:1 문의,목록,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,13,10.0,OK-QNA-A020000,,,문의 작성,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157
+TO-BE  OO_K,14,11.0,OK-QNA-A030000,,,상세,,,Page,,ㅇ,,,ㅇ,ㅇ,,b0ec29c06b26c300a37c8b207863baa0ddd6b1a6ff27caaf2cef5649a7174157

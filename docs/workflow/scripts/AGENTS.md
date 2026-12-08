@@ -10,7 +10,7 @@
 
 ## 실행 기준
 
-문서 저장소 루트에서 python docs/workflow/scripts/validate_workflow.py로 확인합니다. IA를 갱신했을 때만 refresh_ia.py를 실행합니다.
+문서 저장소 루트에서 `python docs/workflow/scripts/validate_workflow.py`로 파생본 일관성을 확인합니다. IA를 갱신할 때는 `python docs/workflow/scripts/refresh_ia.py "내려받은 FO IA.xlsx"`를 실행한 뒤 `python docs/workflow/scripts/validate_workflow.py --ia "내려받은 FO IA.xlsx"`로 원본까지 대조합니다.
 
 내보내기는 [도구 연결 안내](../agent-adapters.md)의 실제 경로를 넣어 먼저 미리보기합니다. --apply는 사용자가 내보내기·설치를 요청한 범위에서 사용합니다.
 

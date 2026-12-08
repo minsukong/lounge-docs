@@ -1,16 +1,19 @@
 """Validate local links, skill metadata, encoding and derived IA evidence."""
+import argparse
 import csv
-import hashlib
 import re
 from pathlib import Path
 from urllib.parse import unquote
 
+from refresh_ia import FIELDS, SHEETS, extract, render_audit
+
 ROOT = Path(__file__).resolve().parents[3]
 WF = ROOT / "docs" / "workflow"
 
-def validate():
+def validate(source=None):
     errors = []
     files = list(WF.glob("*.md"))
+    files += list((ROOT / "work").glob("IA-WBS-변경사항-*.md"))
     files += list((WF / "skills").glob("lounge-*/SKILL.md"))
     files += [ROOT / "AGENTS.md", ROOT / "docs/AGENTS.md", ROOT / "work/AGENTS.md", WF / "skills/AGENTS.md", WF / "scripts/AGENTS.md"]
     skills = list((WF / "skills").glob("lounge-*/SKILL.md"))
@@ -40,24 +43,39 @@ def validate():
             relative = unquote(link.split("#")[0])
             if relative and not (path.parent / relative).exists():
                 errors.append("Missing link: " + str(path) + " -> " + relative)
-    inventory = list(csv.DictReader((WF / "ia-inventory.csv").open(encoding="utf-8-sig", newline="")))
+    with (WF / "ia-inventory.csv").open(encoding="utf-8-sig", newline="") as file:
+        reader = csv.DictReader(file)
+        inventory = list(reader)
+        if reader.fieldnames != list(FIELDS):
+            errors.append("Invalid IA inventory columns")
+            return errors, len(files), len(inventory)
     keys = set()
     for row in inventory:
-        key = (row["source_file"], row["source_row"], row["screen_id"])
+        key = (row["source_sheet"], row["source_row"])
         if key in keys:
-            errors.append("Duplicate source key: " + repr(key))
+            errors.append("Duplicate IA source row: " + repr(key))
         keys.add(key)
-        source = ROOT / "work" / "더라운지_IA FO_v0.2.xlsx" / row["source_file"]
-        if hashlib.sha256(source.read_bytes()).hexdigest() != row["source_sha256"]:
-            errors.append("IA source changed since extraction: " + row["source_file"])
-    if not inventory:
-        errors.append("Empty IA inventory")
+        if not row["source_row"].isdigit() or int(row["source_row"]) < 4:
+            errors.append("Invalid IA source row: " + repr(key))
+    if {row["source_sheet"] for row in inventory} != set(SHEETS):
+        errors.append("Missing or unexpected IA worksheet")
+    digests = {row["source_sha256"] for row in inventory}
+    if len(digests) != 1 or not all(re.fullmatch("[0-9a-f]{64}", digest) for digest in digests):
+        errors.append("Invalid or inconsistent IA source hash")
+    if inventory and (WF / "ia-audit.md").read_text(encoding="utf-8") != render_audit(inventory):
+        errors.append("IA audit does not match inventory")
+    if source is not None and inventory != extract(source):
+        errors.append("IA inventory does not match the supplied XLSX")
     return errors, len(files), len(inventory)
 
 if __name__ == "__main__":
-    errors, documents, rows = validate()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--ia", type=Path, help="Compare against the original IA workbook")
+    args = parser.parse_args()
+    errors, documents, rows = validate(args.ia)
     print("Markdown files checked:", documents, "| IA records:", rows)
     if errors:
         print("\n".join(sorted(set(errors))))
         raise SystemExit(1)
-    print("PASS: local links, metadata, encoding, whitespace, IA source keys and hashes")
+    print("PASS: local links, metadata, encoding, whitespace and IA derived files")
+    print("IA XLSX verified" if args.ia else "IA XLSX comparison skipped (use --ia to verify)")

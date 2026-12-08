@@ -15,7 +15,8 @@
 | 카드 ID | 예: TASK-MEM-001. 하나의 검증 가능한 작업에 하나의 ID |
 | 종류 | UI / Integration / Contract / Infrastructure / Document |
 | 부모 명세 | 해당 문서 링크 / N/A |
-| IA 근거 | 원본 파일명 + HTML 원본 행 + 화면 ID. 없으면 N/A |
+| IA 근거 | 원본 버전·시트·행·화면 ID. 공백 ID는 화면명과 원본 행 기록 |
+| WBS 근거 | Schedule의 작업 ID 및 연결된 선행 작업. 없으면 N/A |
 | Phase | 0 / 1 / 2 / 3 / 4. 작업 순서와 별개 |
 | 플랫폼 | App-WebView / Responsive-Web / Flutter-Native / Sales-Channel / PO / OO / Shared |
 | 담당·협의자 | FE / BE / Native / 기획·운영. 미정은 TBD |
@@ -125,7 +126,7 @@
 
 ## ID 원칙
 
-- IA 원본 화면 ID는 보존합니다. 서로 다른 파일의 동일 ID는 파일명·원본 행으로 구분합니다.
+- IA 원본 화면 ID는 보존합니다. 같은 ID가 여러 행에 있으면 시트·행·화면명으로 구분합니다.
 - 작업 ID는 TASK-[모듈]-[번호], 인프라는 INFRA-[번호], 결정은 DEC-[번호]를 사용할 수 있습니다.
 - 하나의 카드가 여러 IA 화면을 연결하거나 하나의 화면이 UI·연동 카드로 나뉠 수 있습니다.
 - FO·MO 접두어만으로 플랫폼을 결정하지 않습니다. APP IA는 대부분 WebView이며 Native는 현재 원본 View가 Native인 항목으로 구분합니다. 화면 구현 구분과 Native 지원 기능·Bridge 계약을 별도로 확인합니다.
