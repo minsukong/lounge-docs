@@ -47,8 +47,8 @@
 - 앱 환경과 일반 웹 환경은 Bridge로 전달되는 환경 값을 기준으로 판별하며, 화면 너비에 따른 반응형 배치와 앱 실행 환경 판별은 별개의 기준입니다. 앱 환경으로 확인된 경우에만 합의된 Native 기능을 사용하고, Native 기능 실행 지점에서도 사용 가능 여부를 확인합니다. Bridge 값 수신 전의 초기 상태와 일반 웹으로 판별된 상태를 구분하며, 값이 없거나 시간 제한만으로 일반 웹을 확정하지 않습니다. 환경 값의 이름·형식·전달 방식과 Native 기능별 지원 계약은 `TBD`이므로 미정 Bridge command, 전역 객체, handler와 parser를 추측해서 구현하지 않습니다. 클라이언트의 앱 환경 값은 UI와 기능 실행 경로를 선택하는 기준이며 서버 인증·권한 검증을 대신하지 않습니다.
 - 공통 CSS 하한은 Safari 15입니다. 최신 CSS 표현보다 핵심 정보, 입력, 이동과 업무 흐름의 동작을 우선하고 필요한 경우 호환 표현으로 대체합니다.
 - 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
-- 사용자 승인으로 공통 UI·토큰·스타일을 shadcn/ui `base-nova`와 공식 neutral 기본값에 맞춥니다. 디자인팀도 이 코드 기준에 맞춰 작업하며, 과거 팔레트·별도 CSS 체계를 유지하지 않습니다. 기본값 이후 서비스에 필요한 변경은 디자인·개발이 함께 정합니다.
-- 기본 디자인 토큰의 단일 원본은 `tokens/shadcn/neutral.tokens.json`입니다. `front-end/`에서 `npm run tokens:sync`로 CSS와 Storybook 참조를 생성하고 `npm run tokens:check`로 일치를 검사합니다. 생성 파일을 직접 수정하거나 Figma와 별도 네이밍을 만들지 않습니다. Figma·Tokens Studio도 이 원본의 의미 토큰과 값에 맞춥니다.
+- 화면과 공통 UI를 작성하기 전에 [lounge 디자인 가이드](docs/ai/lounge-design-guide.md)와 해당 Figma 컴포넌트를 확인합니다. [디자인 토큰 기준](docs/ai/design-tokens.md)에 따라 컴포넌트가 책임지는 치수는 사용처가 드러나는 이름으로 정하고 Figma px를 코드의 rem으로 환산합니다.
+- 공통 UI에서 사용하는 토큰은 `tokens/lounge/tokens.json`에 둡니다. Figma 컴포넌트와 연결된 값, Tokens Studio 세트, 코드 이름을 대조합니다. `front-end/`에서 `npm run tokens:sync`로 CSS와 Storybook 참조를 생성하고 `npm run tokens:check`로 검사합니다.
 - 기존 feature 구현과 `front-end/packages/ui/src/components`를 새 컴포넌트보다 우선하며, import, Props와 variant를 실제 코드에서 확인합니다.
 - 화면·Feature 신규 구현과 데이터·상태·주요 UI 영역 확장 전에는 [TSX 가독성과 데이터·로직·UI 분리 기준](docs/guides/frontend/component-structure.md)을 반드시 적용합니다. 긴 고정 데이터·복잡한 처리·큰 UI를 한 파일에 누적하지 않고, 직접 작성한 TSX가 약 200줄을 넘으면 구조 검토와 분리 또는 유지 이유를 작업 기록에 남깁니다. 줄 수는 강제 상한이 아니며 작은 수정에 전체 개편을 추가하지 않습니다.
 - 공통 UI, 독립 검수 가치가 있는 Feature 또는 사용자 노출 Screen을 추가하거나 공개 Props·주요 상태·화면 구조를 바꾸면 관련 Storybook 대상도 확인합니다. Storybook을 위해 제품에 필요 없는 Props나 Mock을 추가하지 않습니다.

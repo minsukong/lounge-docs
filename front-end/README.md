@@ -15,7 +15,7 @@ Front-end 애플리케이션의 package, 설정과 source는 각 폴더에서 �
 이번 FO 공통 구현 초안의 완료 조건에서는 실기기 검증을 제외합니다.
 ## 디자인 기준
 
-공통 UI는 shadcn/ui `base-nova`, 색상은 공식 neutral 기본 테마를 사용합니다. 디자인팀도 같은 컴포넌트·variant·size·의미 토큰명을 사용합니다. 토큰 원본은 `../tokens/shadcn/neutral.tokens.json`이며 `npm run tokens:sync`로 생성하고 `npm run tokens:check`로 검사합니다.
+공통 UI는 Base UI·Nova 기반의 lounge 컴포넌트를 사용합니다. 작업 전에 [lounge 디자인 가이드](../docs/ai/lounge-design-guide.md)와 [토큰 기준](../docs/ai/design-tokens.md)을 확인합니다. `../tokens/lounge/tokens.json`에서 `npm run tokens:sync`로 공통 CSS·Storybook 참조를 생성하고 `npm run tokens:check`로 검사합니다.
 
 ## 실행
 

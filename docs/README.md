@@ -37,7 +37,8 @@
 - [Storybook 구축·운영 가이드](./guides/storybook/index.html)
 - [Zustand UI 상태 관리 가이드](./guides/ui/zustand.html)
 - [React Code Exports 가이드](./guides/ui/react_code_exports.html)
-- [디자인 토큰 가이드](./guides/ui/design_tokens.html)
+- [lounge 디자인 가이드](./guides/ui/lounge-design-guide.html) · [AI용 Markdown](./ai/lounge-design-guide.md)
+- [lounge 디자인 토큰 가이드](./guides/ui/design_tokens.html) · [AI용 토큰 기준](./ai/design-tokens.md)
 - [UI 접근성 준수 가이드](./guides/ui/accessibility.html)
 
 ---

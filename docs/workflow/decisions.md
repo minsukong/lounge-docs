@@ -27,6 +27,8 @@
 
 | DEC-014 | 공식 base-nova·neutral 기본값 즉시 적용과 기존 자산 삭제 | Confirmed | 사용자·디자인·FE | 기본화 검증 범위 | 디자인 확정 전 소스 적용 승인. DEC-013의 코드 반영 유예 해제. [작업 카드](tasks/phase-0-shadcn-defaults.md) 참조 |
 
+| DEC-015 | lounge 공통 변수와 토큰 운영 | Confirmed | 사용자·디자인·FE | 공통 UI와 테마 변경 | Figma 컴포넌트 기준, 사용처 중심 네이밍과 px→rem 환산을 적용합니다. [상세 근거](#dec-015-lounge-공통-변수와-토큰-운영) 참조 |
+
 모든 항목이 모든 카드를 막지는 않습니다. 예를 들어 합의된 버튼 표시 작업은 결제 정책 결정에 종속되지 않습니다.
 
 ## DEC-013 shadcn 기반 디자인과 코드 반영 시점
@@ -34,7 +36,7 @@
 - 상태: Confirmed
 - 근거: 2026-10-27 사용자 지시. 기존 자체 공통 디자인 중심의 접근에서 프로젝트 shadcn 기반으로 디자인하는 방향으로 전환하고, 현재는 문서만 변경하며 front-end 반영은 디자인 이후로 지정함.
 - 결정: 디자인팀은 `base-nova`를 출발점으로 프로젝트 컴포넌트·variant·size·의미 토큰명을 공유한다. 필요한 공통 확장은 디자인·개발이 함께 정한다.
-- 공유 문서: [shadcn 기반 디자인 작업 기준](../../work/design_tobe.md). 디자인 전달 문서이며 개발 기준은 project·UI·Figma·토큰·상세 가이드에 함께 반영한다.
+- 당시 디자인 전달 기준을 project·UI·Figma·토큰 가이드에 반영했다. 현재 운영은 [DEC-015](#dec-015-lounge-공통-변수와-토큰-운영)를 따른다.
 - 적용 경계: 이번 변경은 문서에 한정한다. 실제 컴포넌트·스타일·토큰·설정·Story 수정과 검증은 디자인 확정 후 별도 작업으로 진행한다.
 - 미확정: 브랜드 팔레트와 의미 토큰의 연결, 최종 폰트·수치·추가 variant·dark 디자인 범위. 현재 neutral 초안의 최종 승인이나 Phase 0 완료를 뜻하지 않는다.
 
@@ -42,9 +44,16 @@
 
 - 상태: Confirmed. 2026-10-27 사용자가 디자인 확정 전 소스 반영과 필요 없는 토큰·CSS·팔레트 삭제를 명시 승인함.
 - DEC-013의 shadcn 공유 체계는 유지하며, 코드 반영 유예는 이번 결정으로 해제함. 기본값은 공식 base-nova 컴포넌트와 neutral light·dark 테마로 통일함.
-- 디자인팀도 이 코드·이름·값을 기준으로 작업함. 기존 Figma 팔레트 보존·추가 매핑 대기를 현재 착수 조건으로 사용하지 않음.
-- 토큰 원본은 tokens/shadcn/neutral.tokens.json. Figma·Tokens Studio도 이 원본에 맞춤. 실제 Figma 동기화나 업무 계약은 이번 작업에서 수행하지 않음.
+- 당시 공통 UI 실행 기반에 이 값과 이름을 적용함. 현행 토큰 운영은 [DEC-015](#dec-015-lounge-공통-변수와-토큰-운영)에서 전환함.
+- 당시 공식 neutral 값을 생성기 입력으로 사용함. 세부 실행 범위는 역사 기록의 작업 카드를 참조함.
 - 실행과 검증: [TASK-P0-SHADCN-001](tasks/phase-0-shadcn-defaults.md).
+
+## DEC-015 lounge 공통 변수와 토큰 운영
+
+- 상태: Confirmed. 2026-12-08 사용자 승인.
+- 운영: Figma Components 원본에서 실제 공통 규격을 선정합니다. 이름은 `components/button/height/default`처럼 사용처가 드러나게 짓고, Figma 표시는 px, 비례 치수의 Tokens Studio·코드 값은 rem으로 운영합니다.
+- 코드: 기존 테스트 세트를 lounge 토큰으로 교체합니다. 토큰 값과 작업 순서는 [lounge 디자인 토큰 기준](../ai/design-tokens.md)을, 화면 비교는 [lounge 디자인 가이드](../ai/lounge-design-guide.md)를 따릅니다.
+- 사용처별 전환 검수는 공통 UI와 실제 화면에서 진행합니다. Figma 파일의 기존 변수 바인딩과 Tokens Studio 연결 상태는 별도로 확인합니다.
 
 ## 개별 결정 기록 양식
 

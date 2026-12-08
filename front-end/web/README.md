@@ -6,7 +6,7 @@ PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되�
 
 ## 공통 디자인 기준
 
-공통 UI와 스타일은 `@lounge/ui/*`를 사용합니다. 공식 shadcn `base-nova`·neutral 의미 토큰이 기본값이며 `../`에서 `npm run tokens:sync`와 `npm run tokens:check`를 실행합니다.
+공통 UI와 스타일은 `@lounge/ui/*`를 사용합니다. lounge의 [디자인 가이드](../../docs/ai/lounge-design-guide.md)와 [토큰 기준](../../docs/ai/design-tokens.md)을 적용합니다. `front-end/`에서 `npm run tokens:sync`로 생성하고 `npm run tokens:check`로 검사합니다.
 
 ## 실행
 
@@ -27,7 +27,7 @@ Node.js 22.12 이상에서 의존성 설치는 `front-end/`의 `npm ci`로 수�
 
 이 화면의 메뉴와 폼은 기반 검수용이며 확정된 서비스 메뉴나 회원가입 정책이 아닙니다. 폼은 입력 형식만 확인하고 전송하지 않습니다. 화면 상태 선택은 지역 UI 미리보기이며 API Mock이 아닙니다. 인증·세션·토큰 저장, 실제 API, Native Bridge, 업무 데이터와 보호 라우트는 미구현입니다.
 
-공통 스타일은 `../packages/ui/src/styles.css`에 있으며 공식 shadcn base-nova·neutral 기본값을 사용합니다. 원본은 `tokens/shadcn/neutral.tokens.json`이고 기존 Figma 팔레트와 별도 색상 변수는 삭제했습니다. 앱 최소 지원 범위는 `app_webview_guide.html` 4·5번 섹션과 `react_code_exports.html`의 프로젝트 기준을 따릅니다. 최신 CSS 표현은 기본 스타일로 대체했지만 iOS 15 WKWebView·Android System WebView 호환 결과는 미검증입니다.
+공통 스타일은 `../packages/ui/src/styles.css`에 있으며 [lounge 토큰 JSON](../../tokens/lounge/tokens.json)과 공통 컴포넌트를 사용합니다. 앱 최소 지원 범위는 `app_webview_guide.html` 4·5번 섹션과 `react_code_exports.html`의 프로젝트 기준을 따릅니다. 최신 CSS 표현은 기본 스타일로 대체했지만 iOS 15 WKWebView·Android System WebView 호환 결과는 미검증입니다.
 
 ## 추후 검증 명령
 

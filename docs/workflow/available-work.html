@@ -86,7 +86,7 @@
 <tr><th scope="row">Dialog·BottomSheet</th><td>진입·닫기·포커스 복귀, 스크롤, 모바일 키보드, 접근 가능한 이름을 봅니다.</td><td>복합 상호작용을 따로 검수해 실제 화면에서 같은 문제가 반복되는 것을 줄이기 위한 것입니다.</td></tr>
 </tbody></table></div>
 <p>Story의 단순한 문구와 UI 상태 예시는 검수에 필요한 최소 범위로 작성할 수 있습니다. 서버 응답·인증·결제 상태를 흉내 낸 fixture·handler는 계약이 승인된 뒤에 만듭니다. 후보를 한 번에 모두 만들기보다, 사용처가 확인된 소수부터 완성합니다.</p>
-<p class="note">기본 토큰은 tokens/shadcn/neutral.tokens.json의 공식 neutral 값으로 관리합니다. Figma도 같은 이름·값에 맞추고 npm run tokens:sync로 생성한 뒤 npm run tokens:check로 확인합니다. 기존 자체 팔레트는 사용하지 않습니다. 서비스별 추가 역할은 별도 합의합니다.</p>
+<p class="note">공통 UI부터 Figma 컴포넌트에서 확인한 lounge 토큰을 적용합니다. <code>tokens/lounge/tokens.json</code>에서 <code>npm run tokens:sync</code>로 생성하고 <code>npm run tokens:check</code>와 관련 Story로 검증합니다.</p>
 <p class="source">근거: <a href="../ai/design-tokens.md">토큰 관리 기준</a>, <a href="../ai/storybook.md">Story 대상과 작성 원칙</a>, <a href="../ai/accessibility.md">접근성 기준</a>.</p>
 </section><hr>
 <section>
@@ -120,7 +120,7 @@
 <h2>7. 팀이 확인해야 할 결정과 연결 시점</h2>
 <div class="table-wrap"><table><thead><tr><th scope="col">확인할 결정</th><th scope="col">협의 대상</th><th scope="col">언제 필요한가</th></tr></thead><tbody>
 <tr><th scope="row">패키지 관리 도구·설치 버전</th><td>FE</td><td>npm workspace·공용 잠금 파일과 기존 package에서 확인합니다. 변경이 필요할 때 영향·호환성을 검토합니다.</td></tr>
-<tr><th scope="row">공통 UI 디자인·토큰 출처·폰트·variant <code class="badge-tbd">TBD</code></th><td>디자인·FE</td><td>각 UI의 시각적 구현 전에 필요합니다. 확정된 항목부터 시작할 수 있습니다.</td></tr>
+<tr><th scope="row">추가 공통 UI 디자인·폰트·variant <code class="badge-tbd">TBD</code></th><td>디자인·FE</td><td>각 UI의 시각적 구현 전에 필요합니다. 확정된 항목부터 시작할 수 있습니다.</td></tr>
 <tr><th scope="row">헤더·하단 탐색·뒤로가기를 Native와 WebView 중 어디에서 책임지는가 <code class="badge-tbd">TBD</code></th><td>앱·FE·기획</td><td>페이지 셸과 탐색을 연결하기 전에 필요합니다.</td></tr>
 <tr><th scope="row">회원·결제 정책, API·인증·Bridge 계약 <code class="badge-tbd">TBD</code></th><td>기획·Backend·앱·FE</td><td>해당 기능을 통합하기 전에 필요합니다. 독립적인 UI 준비와는 구분합니다.</td></tr>
 <tr><th scope="row">업무 기능 공유·환경 차이, 판매채널·OO·OO-K 상세 책임 <code class="badge-tbd">TBD</code></th><td>프로젝트·기획·각 개발 책임자</td><td>홈페이지 스택·공통 UI 공유는 구성됐습니다. 새 업무 기능·별도 영역을 연결하기 전에 남은 범위·책임을 확인합니다.</td></tr>

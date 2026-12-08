@@ -44,8 +44,8 @@
 
 - 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
 - `base`는 Base UI 동작 기반, `nova`는 시각 스타일입니다. 현재 프로젝트에서 조정한 조작 영역·호환성을 포함한 컴포넌트와 Storybook을 공식 예제보다 우선합니다.
-- 사용자 승인으로 공통 UI·토큰·스타일을 공식 shadcn/ui `base-nova`·neutral 기본값으로 선반영합니다. 디자인팀도 이 코드와 같은 이름·값에서 작업합니다. 과거 팔레트와 별도 CSS 체계는 삭제하며 서비스별 확장은 이후 함께 결정합니다.
-- 디자인팀과의 공통 기준은 [디자인 작업 기준](../../work/design_tobe.md)을 따릅니다.
+- 공통 토큰은 Figma Components에서 사용처를 확인하고 lounge 토큰에 연결합니다. 부품이 책임지는 값은 `components/button/height/default`처럼 역할을 드러내고, 공통 색상 역할은 여러 부품이 같은 이름으로 사용합니다.
+- 디자인팀과의 공통 기준은 [lounge 디자인 가이드](lounge-design-guide.md)을 따릅니다.
 
 - 토큰의 종류와 연결 방식은 `docs/ai/design-tokens.md`를 함께 확인합니다.
 - 먼저 `front-end/packages/ui/src/styles.css`의 토큰과 `front-end/packages/ui/src/components`의 기존 컴포넌트를 확인합니다.

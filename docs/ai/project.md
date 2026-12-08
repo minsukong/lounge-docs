@@ -73,14 +73,14 @@
 
 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
 
-사용자 승인으로 공통 UI·토큰·스타일을 공식 shadcn/ui `base-nova`·neutral 기본값으로 선반영합니다. 디자인팀도 이 코드와 같은 이름·값에서 작업합니다. 과거 팔레트와 별도 CSS 체계는 삭제하며 서비스별 확장은 이후 함께 결정합니다.
+공통 UI는 Figma Components에서 확인한 lounge의 의미 색상과 부품별 치수를 사용합니다. 새 규격을 추가할 때는 사용하는 부품과 속성이 이름에 드러나도록 하고 Figma px를 코드 rem으로 환산합니다.
 
-디자인 공유 기준은 [shadcn 기반 디자인 작업 기준](../../work/design_tobe.md), 결정 근거는 [DEC-013](../workflow/decisions.md#dec-013-shadcn-기반-디자인과-코드-반영-시점)을 따릅니다.
+작업할 때는 [lounge 디자인 가이드](lounge-design-guide.md)와 [토큰 기준](design-tokens.md)을 먼저 확인합니다. 운영 결정은 [DEC-015](../workflow/decisions.md#dec-015-lounge-공통-변수와-토큰-운영)에 기록합니다.
 
 ### 공유 범위와 현재 상태
 
 - `front-end/web/`은 PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되는 단일 웹 애플리케이션입니다. 기존 홈페이지 https://theloungemembers.com/renew/ 는 콘텐츠·서비스 안내의 참고 자료이며 리뉴얼의 회원·주문·결제 정책을 대신하지 않습니다.
-- 하나의 디자인 시스템을 사용합니다. 색상·폰트·간격·라운드 등 디자인 토큰, 기본 스타일과 Button·Input·Card·Dialog 등 기본 UI는 `front-end/packages/ui/`에서 단일 소스로 관리하고 앱이 사용합니다. 토큰의 단일 원본은 `tokens/shadcn/neutral.tokens.json`이며 생성 CSS·개발 참조는 직접 수정하지 않습니다. Figma도 이 원본과 맞춥니다.
+- 하나의 디자인 시스템을 사용합니다. 색상·폰트·간격·라운드 등 디자인 토큰, 기본 스타일과 Button·Input·Card·Dialog 등 기본 UI는 `front-end/packages/ui/`에서 단일 소스로 관리하고 앱이 사용합니다. 코드 생성 입력은 `tokens/lounge/tokens.json`입니다. Figma와 Tokens Studio에서 확인한 결정은 이 파일을 통해 공통 CSS·개발 참조에 반영합니다.
 - 공통 UI Storybook은 공통 패키지를 기준으로 한곳에서 관리합니다. 앱의 Feature·Screen Story는 실제 구현 가까이에 두고 검수 환경에서 탐색할 수 있도록 구성합니다. Story·테스트·검수 전용 코드는 제품 배포에서 제외합니다.
 - 페이지·라우트·레이아웃은 앱에서 조합합니다. PC 메뉴·반응형 배치는 화면 너비에 따라 결정되고, 앱 헤더·하단 메뉴·Safe Area·키보드 대응은 앱 환경 판별에 따라 결정됩니다. 공통 UI는 특정 환경의 라우터·인증·API·Native Bridge에 의존하지 않습니다.
 - 빌드 입력에는 앱과 공통 UI 패키지를 함께 포함하고 배포 결과물은 앱 단위로 생성합니다. 패키지 연결·CSS 검색·외부 소스 추적·검수 코드 제외와 standalone 실행 경로는 [공용 빌드 기준](../guides/architecture/build-boundary.md#공통-ui를-사용하는-앱의-빌드)에 따라 확인합니다.

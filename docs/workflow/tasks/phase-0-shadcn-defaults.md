@@ -1,12 +1,14 @@
 # TASK-P0-SHADCN-001 base-nova 기본 컴포넌트와 neutral 토큰
 
+> 초기 UI 기반의 검증 이력입니다. 현재 작업에는 [lounge 디자인 토큰 기준](../../ai/design-tokens.md)을 적용합니다.
+
 ## 범위와 근거
 
 - 상태: Done / Ready-UI. 2026-10-27 사용자가 코드 선반영과 이전 토큰·팔레트·CSS 삭제를 명시 승인했습니다. DEC-014에 연결합니다.
 - 적용: 공식 base-nova 컴포넌트 10종과 neutral 의미 색상 31개, light·dark, radius 7단계. Button 크기는 24·28·32·36px로 복원하며 일괄 44px 보정을 제거합니다.
 - 삭제: 기존 Figma 색상 원본·샘플 토큰, 원시 색상 생성기, lounge-* CSS·색상표 데이터와 전용 스타일. StatusPanel과 실제 검수용 폼·팝업 조합은 해당 기본 컴포넌트를 사용합니다.
-- 단일 원본: tokens/shadcn/neutral.tokens.json. CSS·개발 참조 생성기는 front-end/scripts/sync-theme-tokens.mjs. Figma 변경·디자인 일치 검수·API·인증·Bridge는 범위 밖입니다.
-- 현재 기본값은 디자인팀과 공유할 출발점이며 전체 Phase 0나 서비스 화면 완료가 아닙니다.
+- 당시 공식 neutral 테스트 원본으로 CSS와 개발 참조를 생성했습니다. Figma 변경·디자인 일치 검수·API·인증·Bridge는 당시 작업 범위 밖이었습니다.
+- 당시 값은 디자인팀과 공유한 초기 기반이며, 서비스 화면 완료는 별도 검증 대상이었습니다.
 
 ## 구조와 적용 기준
 

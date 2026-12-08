@@ -1,189 +1,160 @@
-// Generated from tokens/shadcn/neutral.tokens.json; development reference only.
+// Generated from tokens/lounge/tokens.json; development reference only.
 export const themeTokens = [
   {
     "name": "background",
     "variable": "--background",
-    "light": "oklch(1 0 0)",
-    "dark": "oklch(0.145 0 0)"
+    "light": "#FFFFFF",
+    "dark": "#131920"
   },
   {
     "name": "foreground",
     "variable": "--foreground",
-    "light": "oklch(0.145 0 0)",
-    "dark": "oklch(0.985 0 0)"
+    "light": "#030712",
+    "dark": "#F4F5F7"
   },
   {
     "name": "card",
     "variable": "--card",
-    "light": "oklch(1 0 0)",
-    "dark": "oklch(0.205 0 0)"
+    "light": "#FFFFFF",
+    "dark": "#FFFFFF"
   },
   {
     "name": "card-foreground",
     "variable": "--card-foreground",
-    "light": "oklch(0.145 0 0)",
-    "dark": "oklch(0.985 0 0)"
+    "light": "#030712",
+    "dark": "#030712"
   },
   {
     "name": "popover",
     "variable": "--popover",
-    "light": "oklch(1 0 0)",
-    "dark": "oklch(0.205 0 0)"
+    "light": "#FFFFFF",
+    "dark": "#333D4B"
   },
   {
     "name": "popover-foreground",
     "variable": "--popover-foreground",
-    "light": "oklch(0.145 0 0)",
-    "dark": "oklch(0.985 0 0)"
+    "light": "#030712",
+    "dark": "#F4F5F7"
   },
   {
     "name": "primary",
     "variable": "--primary",
-    "light": "oklch(0.205 0 0)",
-    "dark": "oklch(0.922 0 0)"
+    "light": "#435CBC",
+    "dark": "#435CBC"
   },
   {
     "name": "primary-foreground",
     "variable": "--primary-foreground",
-    "light": "oklch(0.985 0 0)",
-    "dark": "oklch(0.205 0 0)"
+    "light": "#FFFFFF",
+    "dark": "#FFFFFF"
+  },
+  {
+    "name": "primary-hover",
+    "variable": "--primary-hover",
+    "light": "#ECEFF8",
+    "dark": "#4E5968"
   },
   {
     "name": "secondary",
     "variable": "--secondary",
-    "light": "oklch(0.97 0 0)",
-    "dark": "oklch(0.269 0 0)"
+    "light": "#E7EBEE",
+    "dark": "#333D4B"
   },
   {
     "name": "secondary-foreground",
     "variable": "--secondary-foreground",
-    "light": "oklch(0.205 0 0)",
-    "dark": "oklch(0.985 0 0)"
+    "light": "#030712",
+    "dark": "#F4F5F7"
   },
   {
     "name": "muted",
     "variable": "--muted",
-    "light": "oklch(0.97 0 0)",
-    "dark": "oklch(0.269 0 0)"
+    "light": "#E7EBEE",
+    "dark": "#333D4B"
   },
   {
     "name": "muted-foreground",
     "variable": "--muted-foreground",
-    "light": "oklch(0.556 0 0)",
-    "dark": "oklch(0.708 0 0)"
+    "light": "#8B95A1",
+    "dark": "#B0B8C1"
   },
   {
     "name": "accent",
     "variable": "--accent",
-    "light": "oklch(0.97 0 0)",
-    "dark": "oklch(0.269 0 0)"
+    "light": "#E7EBEE",
+    "dark": "#4E5968"
   },
   {
     "name": "accent-foreground",
     "variable": "--accent-foreground",
-    "light": "oklch(0.205 0 0)",
-    "dark": "oklch(0.985 0 0)"
+    "light": "#131920",
+    "dark": "#F4F5F7"
   },
   {
     "name": "destructive",
     "variable": "--destructive",
-    "light": "oklch(0.577 0.245 27.325)",
-    "dark": "oklch(0.704 0.191 22.216)"
+    "light": "#BD2C0F",
+    "dark": "#BD2C0F"
+  },
+  {
+    "name": "destructive-subtle",
+    "variable": "--destructive-subtle",
+    "light": "#D32F2F33",
+    "dark": "#D32F2F33"
   },
   {
     "name": "border",
     "variable": "--border",
-    "light": "oklch(0.922 0 0)",
-    "dark": "oklch(1 0 0 / 10%)"
+    "light": "#DCE0E4",
+    "dark": "#4E5968"
   },
   {
     "name": "input",
     "variable": "--input",
-    "light": "oklch(0.922 0 0)",
-    "dark": "oklch(1 0 0 / 15%)"
+    "light": "#DCE0E4",
+    "dark": "#131920"
   },
   {
     "name": "ring",
     "variable": "--ring",
-    "light": "oklch(0.708 0 0)",
-    "dark": "oklch(0.556 0 0)"
+    "light": "#8B95A1",
+    "dark": "#8B95A1"
+  }
+] as const;
+export const radiusTokens = [
+  {
+    "name": "sm",
+    "variable": "--lounge-radius-sm",
+    "value": "0.25rem"
   },
   {
-    "name": "chart-1",
-    "variable": "--chart-1",
-    "light": "oklch(0.646 0.222 41.116)",
-    "dark": "oklch(0.488 0.243 264.376)"
+    "name": "md",
+    "variable": "--lounge-radius-md",
+    "value": "0.5rem"
   },
   {
-    "name": "chart-2",
-    "variable": "--chart-2",
-    "light": "oklch(0.6 0.118 184.704)",
-    "dark": "oklch(0.696 0.17 162.48)"
+    "name": "lg",
+    "variable": "--lounge-radius-lg",
+    "value": "0.625rem"
   },
   {
-    "name": "chart-3",
-    "variable": "--chart-3",
-    "light": "oklch(0.398 0.07 227.392)",
-    "dark": "oklch(0.769 0.188 70.08)"
+    "name": "xl",
+    "variable": "--lounge-radius-xl",
+    "value": "0.875rem"
   },
   {
-    "name": "chart-4",
-    "variable": "--chart-4",
-    "light": "oklch(0.828 0.189 84.429)",
-    "dark": "oklch(0.627 0.265 303.9)"
+    "name": "2xl",
+    "variable": "--lounge-radius-2xl",
+    "value": "1.125rem"
   },
   {
-    "name": "chart-5",
-    "variable": "--chart-5",
-    "light": "oklch(0.769 0.188 70.08)",
-    "dark": "oklch(0.645 0.246 16.439)"
+    "name": "3xl",
+    "variable": "--lounge-radius-3xl",
+    "value": "1.375rem"
   },
   {
-    "name": "sidebar",
-    "variable": "--sidebar",
-    "light": "oklch(0.985 0 0)",
-    "dark": "oklch(0.205 0 0)"
-  },
-  {
-    "name": "sidebar-foreground",
-    "variable": "--sidebar-foreground",
-    "light": "oklch(0.145 0 0)",
-    "dark": "oklch(0.985 0 0)"
-  },
-  {
-    "name": "sidebar-primary",
-    "variable": "--sidebar-primary",
-    "light": "oklch(0.205 0 0)",
-    "dark": "oklch(0.488 0.243 264.376)"
-  },
-  {
-    "name": "sidebar-primary-foreground",
-    "variable": "--sidebar-primary-foreground",
-    "light": "oklch(0.985 0 0)",
-    "dark": "oklch(0.985 0 0)"
-  },
-  {
-    "name": "sidebar-accent",
-    "variable": "--sidebar-accent",
-    "light": "oklch(0.97 0 0)",
-    "dark": "oklch(0.269 0 0)"
-  },
-  {
-    "name": "sidebar-accent-foreground",
-    "variable": "--sidebar-accent-foreground",
-    "light": "oklch(0.205 0 0)",
-    "dark": "oklch(0.985 0 0)"
-  },
-  {
-    "name": "sidebar-border",
-    "variable": "--sidebar-border",
-    "light": "oklch(0.922 0 0)",
-    "dark": "oklch(1 0 0 / 10%)"
-  },
-  {
-    "name": "sidebar-ring",
-    "variable": "--sidebar-ring",
-    "light": "oklch(0.708 0 0)",
-    "dark": "oklch(0.556 0 0)"
+    "name": "4xl",
+    "variable": "--lounge-radius-4xl",
+    "value": "1.625rem"
   }
 ] as const;

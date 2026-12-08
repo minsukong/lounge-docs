@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="lounge Figma 가이드의 모바일 레이아웃, 버튼, 컬러, Pretendard, 3D 아이콘과 컴포넌트 70종을 정리합니다." />
+    <title>lounge 디자인 가이드</title>
+    <link rel="stylesheet" href="../../assets/style/presentation-theme.css" />
+    <style>
+      .lounge-guide {
+        --lounge-ink: #17284d;
+        --lounge-line: #dce0e4;
+        --lounge-brand: #435cbc;
+        --lounge-tint: #eceff8;
+        --lounge-paper: #fff;
+        --lounge-muted: #4e5968;
+      }
+      .lounge-guide .lounge-heading-links, .lounge-guide .lounge-sources {
+        font-size: .92rem;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+      }
+      .lounge-guide .lounge-sources {
+        color: var(--lounge-muted);
+        margin-top: 1.25rem;
+      }
+      .lounge-guide .lounge-table-wrap { margin: 1rem 0; }
+      .lounge-guide .lounge-table {
+        width: 100%;
+        display: table;
+        margin: 0;
+        table-layout: auto;
+      }
+      .lounge-guide .lounge-table :is(th, td) {
+        text-align: left;
+        vertical-align: top;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .lounge-guide .lounge-table tbody th {
+        color: var(--lounge-ink);
+        background: #f4f5f7;
+        font-weight: 600;
+      }
+      .lounge-guide .lounge-catalogue tbody th { width: 30%; }
+      .lounge-guide .lounge-scroll { overflow-x: auto; }
+      .lounge-guide .lounge-palette { min-width: 42rem; table-layout: auto; }
+      .lounge-guide .lounge-palette :is(th, td) { white-space: nowrap; }
+      .lounge-guide .lounge-details {
+        margin: .75rem 0;
+        border: 1px solid var(--lounge-line);
+        border-radius: .65rem;
+        background: var(--lounge-paper);
+      }
+      .lounge-guide .lounge-details summary {
+        cursor: pointer;
+        color: var(--lounge-ink);
+        background: #f4f5f7;
+        padding: .8rem 1rem;
+        border-radius: .65rem;
+        font-weight: 700;
+      }
+      .lounge-guide .lounge-details[open] summary { border-radius: .65rem .65rem 0 0; }
+      .lounge-guide .lounge-details summary:focus-visible,
+      .lounge-guide .lounge-scroll:focus-visible,
+      .lounge-guide .lounge-figure a:focus-visible {
+        outline: 2px solid var(--lounge-brand);
+        outline-offset: 2px;
+      }
+      .lounge-guide .lounge-details-body { padding: 0 .75rem; }
+      .lounge-guide .lounge-figure,
+      .lounge-guide .lounge-diagram {
+        margin: 1.25rem 0;
+        padding: .8rem;
+        background: #f4f5f7;
+        border: 1px solid var(--lounge-line);
+        border-radius: .8rem;
+      }
+      .lounge-guide .lounge-figure a { display: block; }
+      .lounge-guide .lounge-figure img {
+        width: 100%;
+        height: auto;
+        display: block;
+        border-radius: .45rem;
+      }
+      .lounge-guide :is(.lounge-diagram, .lounge-figure) figcaption {
+        margin: .65rem .15rem 0;
+        color: var(--lounge-muted);
+        text-align: left;
+        font-size: .9rem;
+      }
+      .lounge-guide .lounge-diagram { padding: 1rem; }
+      .lounge-guide .lounge-diagram h3 { margin: 0 0 .8rem; }
+      .lounge-guide .lounge-diagram-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+        gap: .85rem;
+        align-items: center;
+      }
+      .lounge-guide .lounge-screen, .lounge-guide .lounge-overlay {
+        border: 1px solid var(--lounge-line);
+        border-radius: .6rem;
+        background: var(--lounge-paper);
+        padding: .55rem;
+      }
+      .lounge-guide .lounge-device, .lounge-guide .lounge-area, .lounge-guide .lounge-overlay {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .25rem .7rem;
+        padding: .42rem .7rem;
+        justify-content: space-between;
+        font-size: .91rem;
+        background: #f4f5f7;
+      }
+      .lounge-guide :is(.lounge-device, .lounge-area, .lounge-overlay) span { color: var(--lounge-muted); }
+      .lounge-guide .lounge-wrap {
+        margin-top: .45rem;
+        padding: .44rem;
+        border: 1px solid #aab7e2;
+        border-radius: .45rem;
+      }
+      .lounge-guide .lounge-wrap-label {
+        display: block;
+        margin: 0 .26rem .27rem;
+        color: var(--lounge-brand);
+        font-size: .84rem;
+        font-weight: 700;
+      }
+      .lounge-guide .lounge-area + .lounge-area { margin-top: .26rem; }
+      .lounge-guide .lounge-body { background: var(--lounge-tint); padding-block: .85rem; }
+      .lounge-guide .lounge-overlay {
+        display: grid;
+        padding: .7rem;
+        border: 1px dashed var(--lounge-brand);
+        background: var(--lounge-tint);
+      }
+      .lounge-guide .lounge-swatch-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: .6rem;
+      }
+      .lounge-guide .lounge-swatch-card {
+        background: var(--lounge-paper);
+        border: 1px solid var(--lounge-line);
+        border-radius: .6rem;
+        overflow: hidden;
+        padding: 0 0 .45rem;
+      }
+      .lounge-guide .lounge-swatch-card dt,
+      .lounge-guide .lounge-swatch-card dd { margin: 0 .53rem; }
+      .lounge-guide .lounge-swatch-card dt { font-size: .9rem; font-weight: 700; }
+      .lounge-guide .lounge-swatch-card dd { font-size: .79rem; }
+      .lounge-guide .lounge-color {
+        height: 2.45rem;
+        background: var(--lounge-color);
+        border-bottom: 1px solid var(--lounge-line);
+        margin-bottom: .45rem;
+      }
+      .lounge-guide .lounge-dot {
+        display: inline-block;
+        width: .76rem;
+        height: .76rem;
+        border: 1px solid #8b95a1;
+        border-radius: 50%;
+        background: var(--lounge-color);
+        margin-right: .3rem;
+        vertical-align: -.04rem;
+      }
+      @media (max-width: 640px) {
+        .lounge-guide .lounge-swatch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .lounge-guide .lounge-diagram-grid { grid-template-columns: 1fr; }
+        .lounge-guide .lounge-table:not(.lounge-palette) { table-layout: fixed; }
+        .lounge-guide .lounge-table :is(th, td) { padding: .49rem; font-size: .86rem; }
+        .lounge-guide .lounge-table:not(.lounge-palette) code { white-space: normal; }
+        .lounge-guide .lounge-details-body { padding: 0 .45rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="type">FRONT-END · UI GUIDE</div>
+      <h1>lounge 디자인 가이드</h1>
+      <p>Figma의 lounge 디자인 가이드를 바탕으로 정리한 공통 UI 참고 문서입니다. 모바일 레이아웃, 버튼과 입력, 컬러, 타이포그래피, 3D 아이콘, 컴포넌트 70종의 사용 기준을 찾을 수 있습니다.</p>
+      <p class="lounge-heading-links"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5003-3">Figma 원본</a> · <a href="../../ai/lounge-design-guide.md">AI용 Markdown</a></p>
+    </header>
+
+    <main class="lounge-guide">
+      <section>
+        <h2 class="bx-active" id="section-1">1. 원본과 현재 코드 기준</h2>
+        <p>이 가이드는 Figma 원본 01–81번 프레임의 설계값을 정리합니다. 공통 코드에 반영된 토큰과 원본에서 확인하는 디자인 항목을 함께 보여줍니다.</p>
+        <blockquote><p>Button·Icon Button·Input의 치수와 상태를 공통 토큰에 연결했습니다. Pretendard 적용은 별도로 확인합니다.</p></blockquote>
+        <div class="lounge-table-wrap">
+   <table class="lounge-table">
+     <thead><tr><th scope="col">항목</th><th scope="col">Figma 가이드</th><th scope="col">현재 공통 UI</th></tr></thead>
+     <tbody>
+       <tr><th scope="row">버튼 높이 · XS / Small / Default / Large</th><td>32 / 36 / 40 / 48px</td><td><code>xs / sm / default / lg</code>는 32 / 36 / 40 / 48px로 연결합니다.</td></tr>
+       <tr><th scope="row">버튼 색상·종류</th><td>Primary는 채움, Secondary는 브랜드 색 선, Third는 회색 선</td><td><code>default</code>, <code>secondary</code>, <code>outline</code>을 포함한 Nova 제공 종류를 사용합니다. Figma 이름과 코드 <code>variant</code>의 매핑이 필요합니다.</td></tr>
+       <tr><th scope="row">입력 높이·모서리</th><td>Default 40px, Button·Input·Input Group Default에 <code>radius-sm</code> 4px</td><td>Input과 기본 Button은 40px 높이와 <code>radius-sm</code> 4px에 연결합니다.</td></tr>
+       <tr><th scope="row">브랜드 색과 폰트</th><td>Light <code>primary</code>는 <code>indigo/500</code> <code>#435CBC</code>, 공용 폰트는 Pretendard</td><td>공통 테마는 lounge 의미 색상을 사용하며, 폰트는 현재 <code>font-sans</code>입니다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+        <p class="lounge-sources"><a href="../../../front-end/packages/ui/src/components/button.tsx">현재 Button</a> · <a href="../../../front-end/packages/ui/src/components/input.tsx">현재 Input</a> · <a href="../../ai/design-tokens.md">공통 토큰 기준</a> · <a href="../../../front-end/packages/ui/src/styles.css">현재 공통 테마</a></p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-2">2. 모바일 레이아웃과 간격</h2>
+        <figure class="lounge-diagram" aria-labelledby="mobile-diagram-title">
+   <h3 id="mobile-diagram-title">모바일 화면의 영역 관계</h3>
+   <div class="lounge-diagram-grid">
+     <div class="lounge-screen">
+       <div class="lounge-device"><strong>Device-header</strong><span>기기 상태바</span></div>
+       <div class="lounge-wrap">
+         <span class="lounge-wrap-label">Wrap</span>
+         <div class="lounge-area"><strong>Header</strong><span>상단 탐색</span></div>
+         <div class="lounge-area lounge-body"><strong>Container</strong><span>탭·폼·본문</span></div>
+         <div class="lounge-area"><strong>Bottom</strong><span>본문과 독립된 하단 동작</span></div>
+       </div>
+     </div>
+     <div class="lounge-overlay"><strong>별도 레이어</strong><span>Dialog · Bottom Sheet</span></div>
+   </div>
+   <figcaption>기기 상태바 위계와 Wrap 안의 Header·Container·Bottom을 보여줍니다. Dialog와 Bottom Sheet는 그 위의 별도 레이어입니다.</figcaption>
+ </figure>
+        <div class="lounge-table-wrap">
+   <table class="lounge-table">
+     <thead><tr><th scope="col">영역</th><th scope="col">Figma 가이드의 적용값</th><th scope="col">사용 위치</th></tr></thead>
+     <tbody>
+       <tr><th scope="row">Device-header</th><td>기기 상태바</td><td>앱 환경에서 상태바가 표시되는 영역입니다.</td></tr>
+       <tr><th scope="row">Header</th><td>48px · Header 컴포넌트 기준</td><td>뒤로 가기, 제목 등 화면 상단 탐색에 씁니다.</td></tr>
+       <tr><th scope="row">Container</th><td>상하좌우 20px · <code>p-5</code></td><td>375px 화면 예시에서 본문은 335px입니다. 탭·폼·본문·본문 버튼을 둡니다.</td></tr>
+       <tr><th scope="row">서로 다른 콘텐츠 단락</th><td>28px · <code>gap-7</code></td><td>제목과 폼 사이, 탭 뒤 본문 등에 씁니다.</td></tr>
+       <tr><th scope="row">같은 입력 묶음·하단 버튼 사이</th><td>8px · <code>gap-2</code></td><td>라벨·입력·도움말과 나란한 하단 버튼 사이에 씁니다.</td></tr>
+       <tr><th scope="row">Bottom</th><td>본문에서 독립된 버튼은 Large 48px</td><td>본문의 좌우 기준선에 맞추고 기기 하단 영역과 구분합니다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+        <ul>
+  <li>전체 폭 이미지와 배너는 Container의 본문 여백과 구분합니다. 인접한 경계에서 여백과 gap이 중복되지 않도록 확인합니다.</li>
+  <li>시안의 375×812px는 예시 화면입니다. 구현 시 화면 폭과 키보드가 달라질 때 입력 및 하단 버튼을 사용할 수 있는지 확인합니다.</li>
+  <li>PC·모바일 배치는 화면 너비, 앱 WebView 전용 헤더·하단 탐색과 Safe Area는 앱 환경 기준을 적용합니다.</li>
+</ul>
+        <figure class="lounge-figure">
+   <a href="../../assets/design/lounge-design-guide/mobile-layout.png" aria-label="회원가입 화면의 모바일 치수 표본 원본 이미지 열기"><img src="../../assets/design/lounge-design-guide/mobile-layout.png" alt="회원가입 화면을 예로 Container 20px, 콘텐츠 단락 28px, 입력 묶음 8px와 하단 버튼 48px를 표시한 Figma 프레임." loading="lazy" width="1440" height="810" /></a>
+   <figcaption>회원가입 화면의 모바일 치수 표본 · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15541">Figma 5쪽</a></figcaption>
+ </figure>
+        <p class="lounge-sources"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15460">화면 구조</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15502">계층별 간격</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17015">Header</a> · <a href="../../../front-end/web/AGENTS.md">WebView 환경 기준</a></p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-3">3. 버튼·폼·오버레이</h2>
+        <div class="lounge-table-wrap">
+   <table class="lounge-table">
+     <thead><tr><th scope="col">Figma 크기</th><th scope="col">높이</th><th scope="col">Pretendard</th><th scope="col">주요 사용처</th></tr></thead>
+     <tbody>
+       <tr><th scope="row">XS</th><td>32px</td><td>14px Medium</td><td>공간이 좁은 보조 동작</td></tr>
+       <tr><th scope="row">Small</th><td>36px</td><td>14px Medium</td><td>보조 동작</td></tr>
+       <tr><th scope="row">Default</th><td>40px</td><td>16px Medium</td><td>본문, 로그인·회원가입 Dialog</td></tr>
+       <tr><th scope="row">Large</th><td>48px</td><td>16px Bold</td><td>본문과 독립된 하단 동작</td></tr>
+     </tbody>
+   </table>
+ </div>
+        <ul>
+  <li>Figma의 Primary는 채움, Secondary는 브랜드 색 선, Third는 회색 선으로 구분합니다. 포커스는 <code>ring</code>을 확인하고 기본·호버·비활성도 함께 대조합니다.</li>
+  <li>버튼 두 개가 있는 Dialog Footer는 왼쪽에 취소 Secondary, 오른쪽에 확인 Primary를 둡니다. 확인 문구에는 실제 수행될 동작을 드러냅니다.</li>
+  <li>Button 계열과 Input·Input Group Default의 모서리는 <code>radius-sm</code> 4px입니다. Button Group은 외곽에 4px을 두고 연결부는 0px로 맞춥니다.</li>
+  <li>Field는 라벨, 입력, 도움말, 오류를 묶습니다. 한 줄 자유값은 Input, 단위·아이콘·버튼과 붙으면 Input Group, 여러 줄은 Textarea입니다. 입력값에는 <code>foreground</code>, 플레이스홀더에는 <code>muted-foreground</code>를 사용합니다.</li>
+  <li>짧은 입력·추가 정보는 Dialog, 결과가 큰 결정은 Alert Dialog, 가장자리 옵션과 보조 작업은 Sheet 또는 해당 Drawer·Bottom Sheet 패턴을 봅니다. 배치가 같아도 닫기·스크롤·키보드 동작은 원본 패턴별로 확인합니다.</li>
+</ul>
+        <figure class="lounge-figure">
+   <a href="../../assets/design/lounge-design-guide/button-scale.png" aria-label="Figma의 버튼 높이와 배치 원본 이미지 열기"><img src="../../assets/design/lounge-design-guide/button-scale.png" alt="보조 동작 32·36px, 본문과 Dialog 40px, 독립 하단 48px, 두 버튼 순서와 모서리 규칙을 설명한 프레임." loading="lazy" width="1440" height="810" /></a>
+   <figcaption>Figma의 버튼 높이와 배치 · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15597">Figma 6쪽</a></figcaption>
+ </figure>
+        <p class="lounge-sources"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16295">버튼</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16815">Dialog</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17215">Input</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18095">Sheet</a> · <a href="../../ai/ui.md">컴포넌트 조합 기준</a></p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-4">4. 컬러와 의미 토큰</h2>
+        <p>가이드는 Indigo를 브랜드, Neutral을 기본 무채색으로 사용합니다. 상태 팔레트는 위험 Red, 주의 Orange, 성공 Green, 안내 Blue입니다. 화면에서는 배경·전경·동작·상태에 해당하는 의미 토큰을 사용합니다.</p>
+        <dl class="lounge-swatch-grid">
+   <div class="lounge-swatch-card"><div class="lounge-color" style="--lounge-color:#435CBC" aria-hidden="true"></div><dt>Light primary</dt><dd><code>indigo/500</code> <code>#435CBC</code></dd></div>
+   <div class="lounge-swatch-card"><div class="lounge-color" style="--lounge-color:#030712" aria-hidden="true"></div><dt>Light foreground</dt><dd><code>neutral/950</code> <code>#030712</code></dd></div>
+   <div class="lounge-swatch-card"><div class="lounge-color" style="--lounge-color:#FFFFFF" aria-hidden="true"></div><dt>Light background</dt><dd><code>white</code> <code>#FFFFFF</code></dd></div>
+   <div class="lounge-swatch-card"><div class="lounge-color" style="--lounge-color:#131920" aria-hidden="true"></div><dt>Dark background</dt><dd><code>neutral/900</code> <code>#131920</code></dd></div>
+ </dl>
+        <ul>
+  <li>밝은 모드의 배경은 <code>white</code>, 글자는 <code>neutral/950</code>이며 어두운 모드 배경은 실제 <code>mode/background</code> 바인딩인 <code>neutral/900</code>을 사용합니다. 항상 흰색이어야 하는 요소는 <code>white</code>를 사용합니다.</li>
+  <li>Light와 Dark에서 전경·배경 대비를 확인합니다. 상태 원시 팔레트 단계는 참고용이며, 실제 상태색은 컴포넌트에 연결된 역할을 따릅니다. 가이드에 적히지 않은 모드의 역할 값은 해당 Figma 변수에서 확인합니다.</li>
+  <li>아래 HEX는 가이드의 견본 텍스트 값입니다. 앱 소스에서는 승인된 매핑을 토큰 원본에 반영한 뒤 생성 절차와 Story를 확인합니다.</li>
+</ul>
+        <details class="lounge-details">
+   <summary>Figma 원시 팔레트 6종 · 66개 값</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap lounge-scroll" tabindex="0" role="region" aria-label="Figma 원시 팔레트 표">
+   <table class="lounge-table lounge-palette">
+     <thead><tr><th scope="col">단계</th><th scope="col">Indigo</th><th scope="col">Neutral</th><th scope="col">Red</th><th scope="col">Orange</th><th scope="col">Green</th><th scope="col">Blue</th></tr></thead>
+     <tbody>
+       <tr><th scope="row">50</th><td><span class="lounge-dot" style="--lounge-color:#ECEFF8" aria-hidden="true"></span><code>#ECEFF8</code></td><td><span class="lounge-dot" style="--lounge-color:#F4F5F7" aria-hidden="true"></span><code>#F4F5F7</code></td><td><span class="lounge-dot" style="--lounge-color:#FDEFEC" aria-hidden="true"></span><code>#FDEFEC</code></td><td><span class="lounge-dot" style="--lounge-color:#FFF3DB" aria-hidden="true"></span><code>#FFF3DB</code></td><td><span class="lounge-dot" style="--lounge-color:#EAF6EC" aria-hidden="true"></span><code>#EAF6EC</code></td><td><span class="lounge-dot" style="--lounge-color:#E7F4FE" aria-hidden="true"></span><code>#E7F4FE</code></td></tr>
+       <tr><th scope="row">100</th><td><span class="lounge-dot" style="--lounge-color:#D9DEF2" aria-hidden="true"></span><code>#D9DEF2</code></td><td><span class="lounge-dot" style="--lounge-color:#E7EBEE" aria-hidden="true"></span><code>#E7EBEE</code></td><td><span class="lounge-dot" style="--lounge-color:#FCDFD9" aria-hidden="true"></span><code>#FCDFD9</code></td><td><span class="lounge-dot" style="--lounge-color:#FFE0A3" aria-hidden="true"></span><code>#FFE0A3</code></td><td><span class="lounge-dot" style="--lounge-color:#D8EEDD" aria-hidden="true"></span><code>#D8EEDD</code></td><td><span class="lounge-dot" style="--lounge-color:#D3EBFD" aria-hidden="true"></span><code>#D3EBFD</code></td></tr>
+       <tr><th scope="row">200</th><td><span class="lounge-dot" style="--lounge-color:#B4BEE4" aria-hidden="true"></span><code>#B4BEE4</code></td><td><span class="lounge-dot" style="--lounge-color:#DCE0E4" aria-hidden="true"></span><code>#DCE0E4</code></td><td><span class="lounge-dot" style="--lounge-color:#F7AFA1" aria-hidden="true"></span><code>#F7AFA1</code></td><td><span class="lounge-dot" style="--lounge-color:#FFC95C" aria-hidden="true"></span><code>#FFC95C</code></td><td><span class="lounge-dot" style="--lounge-color:#A9DAB4" aria-hidden="true"></span><code>#A9DAB4</code></td><td><span class="lounge-dot" style="--lounge-color:#9ED2FA" aria-hidden="true"></span><code>#9ED2FA</code></td></tr>
+       <tr><th scope="row">300</th><td><span class="lounge-dot" style="--lounge-color:#697CC9" aria-hidden="true"></span><code>#697CC9</code></td><td><span class="lounge-dot" style="--lounge-color:#C6CCD2" aria-hidden="true"></span><code>#C6CCD2</code></td><td><span class="lounge-dot" style="--lounge-color:#F48771" aria-hidden="true"></span><code>#F48771</code></td><td><span class="lounge-dot" style="--lounge-color:#FFB114" aria-hidden="true"></span><code>#FFB114</code></td><td><span class="lounge-dot" style="--lounge-color:#7EC88E" aria-hidden="true"></span><code>#7EC88E</code></td><td><span class="lounge-dot" style="--lounge-color:#5FB5F7" aria-hidden="true"></span><code>#5FB5F7</code></td></tr>
+       <tr><th scope="row">400</th><td><span class="lounge-dot" style="--lounge-color:#566CC2" aria-hidden="true"></span><code>#566CC2</code></td><td><span class="lounge-dot" style="--lounge-color:#B0B8C1" aria-hidden="true"></span><code>#B0B8C1</code></td><td><span class="lounge-dot" style="--lounge-color:#F05F42" aria-hidden="true"></span><code>#F05F42</code></td><td><span class="lounge-dot" style="--lounge-color:#C78500" aria-hidden="true"></span><code>#C78500</code></td><td><span class="lounge-dot" style="--lounge-color:#3FA654" aria-hidden="true"></span><code>#3FA654</code></td><td><span class="lounge-dot" style="--lounge-color:#2098F3" aria-hidden="true"></span><code>#2098F3</code></td></tr>
+       <tr><th scope="row">500</th><td><span class="lounge-dot" style="--lounge-color:#435CBC" aria-hidden="true"></span><code>#435CBC</code></td><td><span class="lounge-dot" style="--lounge-color:#8B95A1" aria-hidden="true"></span><code>#8B95A1</code></td><td><span class="lounge-dot" style="--lounge-color:#DE3412" aria-hidden="true"></span><code>#DE3412</code></td><td><span class="lounge-dot" style="--lounge-color:#9E6A00" aria-hidden="true"></span><code>#9E6A00</code></td><td><span class="lounge-dot" style="--lounge-color:#228738" aria-hidden="true"></span><code>#228738</code></td><td><span class="lounge-dot" style="--lounge-color:#0B78CB" aria-hidden="true"></span><code>#0B78CB</code></td></tr>
+       <tr><th scope="row">600</th><td><span class="lounge-dot" style="--lounge-color:#364996" aria-hidden="true"></span><code>#364996</code></td><td><span class="lounge-dot" style="--lounge-color:#6B7684" aria-hidden="true"></span><code>#6B7684</code></td><td><span class="lounge-dot" style="--lounge-color:#BD2C0F" aria-hidden="true"></span><code>#BD2C0F</code></td><td><span class="lounge-dot" style="--lounge-color:#8A5C00" aria-hidden="true"></span><code>#8A5C00</code></td><td><span class="lounge-dot" style="--lounge-color:#267337" aria-hidden="true"></span><code>#267337</code></td><td><span class="lounge-dot" style="--lounge-color:#096AB3" aria-hidden="true"></span><code>#096AB3</code></td></tr>
+       <tr><th scope="row">700</th><td><span class="lounge-dot" style="--lounge-color:#283771" aria-hidden="true"></span><code>#283771</code></td><td><span class="lounge-dot" style="--lounge-color:#4E5968" aria-hidden="true"></span><code>#4E5968</code></td><td><span class="lounge-dot" style="--lounge-color:#8A240F" aria-hidden="true"></span><code>#8A240F</code></td><td><span class="lounge-dot" style="--lounge-color:#614100" aria-hidden="true"></span><code>#614100</code></td><td><span class="lounge-dot" style="--lounge-color:#285D33" aria-hidden="true"></span><code>#285D33</code></td><td><span class="lounge-dot" style="--lounge-color:#085691" aria-hidden="true"></span><code>#085691</code></td></tr>
+       <tr><th scope="row">800</th><td><span class="lounge-dot" style="--lounge-color:#1B254B" aria-hidden="true"></span><code>#1B254B</code></td><td><span class="lounge-dot" style="--lounge-color:#333D4B" aria-hidden="true"></span><code>#333D4B</code></td><td><span class="lounge-dot" style="--lounge-color:#5C180A" aria-hidden="true"></span><code>#5C180A</code></td><td><span class="lounge-dot" style="--lounge-color:#422C00" aria-hidden="true"></span><code>#422C00</code></td><td><span class="lounge-dot" style="--lounge-color:#1F4727" aria-hidden="true"></span><code>#1F4727</code></td><td><span class="lounge-dot" style="--lounge-color:#053961" aria-hidden="true"></span><code>#053961</code></td></tr>
+       <tr><th scope="row">900</th><td><span class="lounge-dot" style="--lounge-color:#1E1B4B" aria-hidden="true"></span><code>#1E1B4B</code></td><td><span class="lounge-dot" style="--lounge-color:#131920" aria-hidden="true"></span><code>#131920</code></td><td><span class="lounge-dot" style="--lounge-color:#390D05" aria-hidden="true"></span><code>#390D05</code></td><td><span class="lounge-dot" style="--lounge-color:#2E1F00" aria-hidden="true"></span><code>#2E1F00</code></td><td><span class="lounge-dot" style="--lounge-color:#122B18" aria-hidden="true"></span><code>#122B18</code></td><td><span class="lounge-dot" style="--lounge-color:#03253F" aria-hidden="true"></span><code>#03253F</code></td></tr>
+       <tr><th scope="row">950</th><td><span class="lounge-dot" style="--lounge-color:#0D1226" aria-hidden="true"></span><code>#0D1226</code></td><td><span class="lounge-dot" style="--lounge-color:#030712" aria-hidden="true"></span><code>#030712</code></td><td><span class="lounge-dot" style="--lounge-color:#260903" aria-hidden="true"></span><code>#260903</code></td><td><span class="lounge-dot" style="--lounge-color:#241800" aria-hidden="true"></span><code>#241800</code></td><td><span class="lounge-dot" style="--lounge-color:#0E2012" aria-hidden="true"></span><code>#0E2012</code></td><td><span class="lounge-dot" style="--lounge-color:#021A2C" aria-hidden="true"></span><code>#021A2C</code></td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <p class="lounge-sources"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15675">브랜드·기본 팔레트</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15703">상태 컬러</a> · <a href="../../ai/design-tokens.md">코드의 토큰 생성·검사 기준</a></p>
+        <p class="lounge-sources"><a href="./design_tokens.html">lounge 공통 변수·토큰 운영 기준</a></p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-5">5. Pretendard와 3D 아이콘</h2>
+        <p>Figma 타이포그래피는 <strong>Pretendard</strong>, 자간 <strong>0px</strong>을 기준으로 합니다. Heading은 행간 130%, Body와 Button은 150%이며 제목·본문·보조 정보의 역할에 맞춰 텍스트 스타일을 선택합니다.</p>
+        <details class="lounge-details" open>
+   <summary>Pretendard 텍스트 스타일 18개</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table">
+     <thead><tr><th scope="col">스타일</th><th scope="col">크기</th><th scope="col">굵기</th><th scope="col">행간</th><th scope="col">사용처</th></tr></thead>
+     <tbody>
+       <tr><th scope="row">Text-4xl</th><td>36px</td><td>Bold</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-3xl</th><td>30px</td><td>Bold</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-2xl</th><td>24px</td><td>Bold</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-xl</th><td>20px</td><td>Bold</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-xl</th><td>20px</td><td>Regular</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-lg</th><td>18px</td><td>Bold</td><td>130%</td><td>제목</td></tr>
+       <tr><th scope="row">Text-base</th><td>16px</td><td>Bold</td><td>150%</td><td>Large 버튼</td></tr>
+       <tr><th scope="row">Text-base</th><td>16px</td><td>Medium</td><td>150%</td><td>Default 버튼</td></tr>
+       <tr><th scope="row">Text-base</th><td>16px</td><td>Regular</td><td>150%</td><td>본문</td></tr>
+       <tr><th scope="row">Text-sm</th><td>14px</td><td>Bold</td><td>150%</td><td>로딩 데이터</td></tr>
+       <tr><th scope="row">Text-sm</th><td>14px</td><td>Medium</td><td>150%</td><td>Small·XS 버튼</td></tr>
+       <tr><th scope="row">Text-sm</th><td>14px</td><td>Regular</td><td>150%</td><td>본문</td></tr>
+       <tr><th scope="row">Text-xs</th><td>12px</td><td>Bold</td><td>150%</td><td>Service Menu</td></tr>
+       <tr><th scope="row">Text-xs</th><td>12px</td><td>Medium</td><td>150%</td><td>Service Menu</td></tr>
+       <tr><th scope="row">Text-xs</th><td>12px</td><td>Regular</td><td>150%</td><td>Bottom Menu</td></tr>
+       <tr><th scope="row">Text-11</th><td>11px</td><td>Bold</td><td>150%</td><td>Pagination 숫자</td></tr>
+       <tr><th scope="row">Text-11</th><td>11px</td><td>Medium</td><td>150%</td><td>Pagination 숫자</td></tr>
+       <tr><th scope="row">Text-11</th><td>11px</td><td>Regular</td><td>150%</td><td>부가 설명·주석</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <p>3D 아이콘은 56×56px 외곽 안에 48×48px 아이콘을 배치해 사방에 4px 여백을 둡니다. 정면 또는 좌우 45도 시점, 무광 질감, 아이보리를 기본으로 사용합니다. 화면에는 3D 아이콘 원본 인스턴스를 배치하며, 검색처럼 가이드가 lounge 아이콘을 지정한 제어 요소는 해당 아이콘 원본을 확인합니다.</p>
+        <figure class="lounge-figure">
+   <a href="../../assets/design/lounge-design-guide/icon-spec.png" aria-label="3D 아이콘 제작 규격 원본 이미지 열기"><img src="../../assets/design/lounge-design-guide/icon-spec.png" alt="외곽 56px, 아이콘 48px, 사방 4px과 공항라운지 3D 아이콘 표본을 보여주는 Figma 프레임." loading="lazy" width="1440" height="810" /></a>
+   <figcaption>3D 아이콘 제작 규격 · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=6247-2457">Figma 11쪽</a></figcaption>
+ </figure>
+        <p class="lounge-sources"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15636">행간·입력 색상</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15730">Pretendard 표</a> · <a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=6247-2457">3D 아이콘 원본</a></p>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-6">6. 컴포넌트 찾아보기</h2>
+        <p>Figma 12–81쪽의 70종을 사용 역할로 묶었습니다. 각 이름을 선택하면 원본의 실제 예시, 사용 조건, 연결 토큰을 확인할 수 있습니다.</p>
+        <details class="lounge-details" open>
+   <summary>탐색·화면 전환 · 11종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15855">Accordion · 12</a></th><td>FAQ처럼 여러 제목을 각각 펼쳐 확인하는 데 쓴다. 보조 영역 하나는 Collapsible, 콘텐츠 묶음 전환은 Tabs.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16175">Bottom Menu · 20</a></th><td>앱 주요 목적지의 고정 하단 탐색에 쓴다. 현재 탭만 선택하고 전체 메뉴는 별도 화면으로 연결한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16215">Breadcrumb · 21</a></th><td>상위 페이지에서 현재 위치까지 계층을 보여준다. 단순 이전 이동은 뒤로 가기.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16575">Collapsible · 28</a></th><td>보조 콘텐츠 한 영역을 접고 펼친다. 여러 독립 제목은 Accordion.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17015">Header · 39</a></th><td>앱 상단에 로고·제목·탐색을 놓는다. Main·Guest Order Lookup·All Menu·Sub·Sub 2Depth·Login 중 화면 역할에 맞춘다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17495">Menubar · 51</a></th><td>PC에서 여러 명령 그룹을 한 줄로 제공한다. 단일 메뉴는 Dropdown Menu, 서비스 이동은 Navigation Menu.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17655">Navigation Menu · 55</a></th><td>서비스나 사이트의 주요 목적지로 이동한다. 화면 안의 내용 전환은 Tabs, 계층 경로는 Breadcrumb.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17695">Pagination · 56</a></th><td>목록 페이지를 직접 이동한다. 처음·마지막의 이동 가능 여부와 현재 페이지를 표시한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18615">Sales Channel Header · 64</a></th><td>판매채널 웹의 상단 탐색이다. 앱 상단 Header와 용도를 구분하고 모바일·PC에 맞는 형태를 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18135">Sidebar · 70</a></th><td>넓은 화면에서 보조 섹션을 탐색한다. 축약하거나 펼쳐도 목적지와 순서를 유지한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18415">Tabs · 77</a></th><td>같은 화면 안의 내용 묶음을 전환한다. 한 묶음에서 Default 또는 Underline을 일관되게 사용한다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <details class="lounge-details">
+   <summary>입력·선택·행동 · 20종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16015">Attachment · 16</a></th><td>선택한 파일의 이름·형식과 열기·삭제를 표시한다. 파일을 고르는 입력과 첨부 결과를 구분한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16295">Button · 22</a></th><td>실행·제출에 쓴다. 본문·로그인군 Dialog는 Default, 본문과 독립된 하단 동작은 Large를 선택한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16335">Button Group · 23</a></th><td>한 작업에 속하는 버튼을 연결한다. 그룹 안에서 높이와 유형을 맞추고 외곽과 연결부 모서리를 구분한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16375">Calendar · 24</a></th><td>월 단위 날짜와 선택 가능 범위를 탐색한다. 폼 값으로 날짜를 확정할 때는 Date Picker.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16535">Checkbox · 27</a></th><td>복수 독립 선택이나 동의에 쓴다. 단일 선택은 Radio Group, 곧바로 반영하는 설정은 Switch.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16615">Combobox · 29</a></th><td>검색으로 긴 목록을 좁혀 한 항목을 선택한다. 짧은 목록은 Select, 자유 입력은 Input.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16775">Date Picker · 33</a></th><td>날짜를 선택해 폼 값으로 확정한다. 형식과 선택 가능 범위를 안내한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16975">Field · 38</a></th><td>라벨·컨트롤·도움말·오류를 입력 단위로 묶는다. 입력창 안에 부가 요소가 있으면 Field 안에서 Input Group을 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17095">Icon Button · 41</a></th><td>닫기·검색·더보기처럼 익숙한 아이콘 동작에 쓴다. 접근 가능한 이름을 제공하고 의미가 모호하면 텍스트를 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17215">Input · 44</a></th><td>한 줄 자유 입력에 쓴다. 라벨은 위, 안내와 오류는 아래에 둔다. 여러 줄은 Textarea, 정해진 옵션은 Select.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17255">Input Group · 45</a></th><td>단위·아이콘·버튼을 입력과 한 구조로 묶는다. 입력 높이와 연결부를 맞추고 각 실행 동작을 구별한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17295">Input OTP · 46</a></th><td>정해진 자리의 인증 코드나 PIN을 입력한다. 자리 수와 상태를 표시하며 PIN Slot은 숫자를 가리고 36×36px을 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17415">Label · 49</a></th><td>입력·선택 대상에 이름을 붙인다. 도움말과 오류가 있으면 Field에서 함께 묶는다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17615">Native Select · 54</a></th><td>OS·브라우저 기본 선택 UI가 적합할 때 사용한다. lounge 목록은 Select, 검색이 필요하면 Combobox.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17895">Radio Group · 63</a></th><td>서로 배타적인 선택지 중 하나를 고른다. 독립 복수 선택은 Checkbox, 공간이 좁거나 목록이 길면 Select.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17975">Select · 66</a></th><td>검색 없이 정해진 옵션 하나를 고른다. 검색 목록은 Combobox, 명령 목록은 Dropdown Menu.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18215">Slider · 72</a></th><td>연속 범위나 단계 값을 조정한다. 범위·간격·현재 값을 안내하고 정밀 입력이 필요하면 숫자 Input.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18335">Switch · 75</a></th><td>즉시 반영되는 설정 하나를 켜거나 끈다. 저장·제출 때 확정하는 동의에는 Checkbox.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18455">Textarea · 78</a></th><td>여러 줄 자유 입력에 쓴다. 한 줄은 Input이며 긴 입력의 스크롤과 오류 표시를 확인한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18535">Toggle &amp; Toggle Group · 80</a></th><td>보기·서식 같은 선택 상태를 유지하거나 전환한다. 그룹의 단일·복수 선택 규칙을 먼저 정한다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <details class="lounge-details">
+   <summary>팝업·보조 작업 · 10종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15935">Alert Dialog · 14</a></th><td>삭제·취소처럼 결과가 큰 동작을 확인한다. 일반 입력은 Dialog. 계속하기 버튼에는 실제 결과가 드러나는 문구를 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16655">Command · 30</a></th><td>검색해서 실행할 명령이나 바로가기를 찾는다. 폼 값 선택은 Combobox 또는 Select.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16695">Context Menu · 31</a></th><td>행·객체에 종속된 동작을 제공한다. 쉽게 발견해야 하는 동작은 화면의 Button이나 Dropdown Menu에서도 접근하게 한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16815">Dialog · 34</a></th><td>현재 화면 위에서 짧은 입력이나 결정을 처리한다. 두 버튼은 왼쪽 취소, 오른쪽 확인 순서다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16855">Drawer · 35</a></th><td>화면 가장자리의 보조 작업 영역이다. 짧은 확인은 Dialog, 모바일 하단 옵션은 해당 Bottom Sheet 패턴을 확인한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16895">Dropdown Menu · 36</a></th><td>더보기처럼 한 트리거의 짧은 명령 목록에 쓴다. 폼 선택은 Select, 상위 목적지 이동은 Navigation Menu.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17055">Hover Card · 40</a></th><td>포인터로 살펴볼 때 상세 정보를 미리 보여준다. 터치에서도 접근 경로를 마련한다. 조작이 필요하면 Popover.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17735">Popover · 58</a></th><td>트리거 근처에서 보충 정보나 간단한 조작을 제공한다. 짧은 설명은 Tooltip, 집중 작업은 Dialog.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18095">Sheet · 69</a></th><td>화면 가장자리에서 추가 옵션이나 보조 작업을 제공한다. 본문 스크롤과 하단 고정 동작을 구분한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18575">Tooltip · 81</a></th><td>아이콘의 이름이나 보충 설명을 일시적으로 보여준다. 필수 안내는 라벨이나 도움말로 화면에 표시한다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <details class="lounge-details">
+   <summary>안내·상태 · 9종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15895">Alert · 13</a></th><td>계속 보여줘야 하는 안내나 오류를 본문에 둔다. 잠깐 보여줄 결과는 Toast, 사용자 결정이 필요하면 Alert Dialog.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16095">Badge · 18</a></th><td>짧은 상태나 분류를 표시한다. 선택에는 Toggle, 실행에는 Button, 설명이 길면 Alert.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16935">Empty · 37</a></th><td>데이터 없음이나 검색 결과 없음을 안내한다. 최초 로딩과 조회 오류에는 각각의 상태 표현을 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17135">Indicator · 42</a></th><td>캐러셀의 현재 위치를 점이나 현재/전체 숫자로 표시한다. 직접 페이지를 이동할 때는 Pagination.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17455">Marker · 50</a></th><td>특정 텍스트나 영역의 주목 지점을 표시한다. 항목 상태는 Badge, 설명이 필요하면 Alert.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17815">Progress · 60</a></th><td>완료량을 알 수 있는 작업의 진행률을 보여준다. 수치를 모르면 Spinner, 배치 예고는 Skeleton.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18175">Skeleton · 71</a></th><td>구조를 알고 있는 최초 로딩의 자리를 보여준다. 짧은 처리에는 Spinner, 수치 진행에는 Progress.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18295">Spinner · 74</a></th><td>진행량을 수치로 알기 어려운 짧은 처리에 쓴다. 사용자가 어느 영역을 기다리는지 표시한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18495">Toast · 79</a></th><td>저장 완료 같은 결과를 잠깐 알린다. 계속 봐야 하는 오류는 Alert, 선택이 필요하면 Dialog.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <details class="lounge-details">
+   <summary>콘텐츠·표시 구조 · 10종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-15975">Aspect Ratio · 15</a></th><td>이미지·영상의 비율을 유지한다. 같은 목록에서 비율을 통일하고 중요한 피사체는 크롭 위치로 보존한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16055">Avatar · 17</a></th><td>계정·작성자·참여자를 표시한다. 같은 목록에서는 크기를 맞추고 이미지가 없으면 대체 문자를 쓴다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16415">Card · 25</a></th><td>Thumbnail Card는 이미지·제목·가격·동작을 묶는다. 목록의 이미지 비율과 정보 순서를 통일한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16455">Carousel · 26</a></th><td>같은 유형의 카드나 배너를 좌우로 탐색한다. 한눈에 비교해야 하는 항목은 목록이나 그리드에 둔다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16735">Data Table · 32</a></th><td>정렬·필터·검색·행 선택이 필요한 데이터를 보여준다. 읽고 비교하는 용도는 Table.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17335">Item · 47</a></th><td>아이콘·제목·보조 정보·우측 동작을 한 줄로 묶는다. 행 전체와 우측 버튼의 동작을 구분한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17375">Kbd · 48</a></th><td>실제로 지원하는 키보드 단축키를 표시한다. 눌러서 실행하는 요소는 Button.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17935">Scroll Area · 65</a></th><td>패널 등 일부 영역에 독립 스크롤을 둔다. 일반 본문은 페이지 스크롤을 사용하고 같은 방향의 중첩을 줄인다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18015">Separator · 67</a></th><td>영역이나 그룹 경계를 선으로 표시한다. 간격만 필요한 곳은 레이아웃의 gap으로 표현한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18375">Table · 76</a></th><td>행과 열의 값을 읽고 비교한다. 정렬·필터 등 조작이 필요하면 Data Table.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <details class="lounge-details">
+   <summary>라운지 서비스 패턴 · 10종</summary>
+   <div class="lounge-details-body">
+     <div class="lounge-table-wrap">
+   <table class="lounge-table lounge-catalogue">
+     <thead><tr><th scope="col">컴포넌트 · Figma 쪽</th><th scope="col">선택 기준</th></tr></thead>
+     <tbody>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16135">Banner · 19</a></th><td>혜택·안내·이동을 강조한다. 가격과 구매 동작을 상품 이미지와 함께 보여줄 때는 Thumbnail Card.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17175">Info Menu · 43</a></th><td>공지·제휴·고객지원처럼 정보성 링크를 모은다. 주요 서비스 시작점은 Service Menu.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17535">Message · 52</a></th><td>발화 하나에 본문·작성 정보·첨부를 묶는다. 발화 모양만 필요하면 Bubble, 여러 메시지 영역은 Message Scroller.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17575">Message Scroller · 53</a></th><td>대화 목록에 전용 스크롤을 제공한다. 신규·과거 메시지를 탐색할 때 읽던 위치를 유지한다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16255">Personalization · 57</a></th><td>홈에서 카드·eSIM·여정 정보를 보여준다. 카드와 여정 상태는 독립이며 등록한 eSIM은 두 항목 사이에 둔다.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17775">Product Display · 59</a></th><td>판매채널에서 가격·혜택·구매 동작을 상품 단위로 보여준다. 일반 콘텐츠는 Card, 전면 소개는 Banner.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-16495">Promotion · 61</a></th><td>이벤트·혜택 등 프로모션 상세를 유형별로 구성한다. 목록 대표 이미지는 Banner, 일반 상품 목록은 Product Display.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-17855">Questionnaire · 62</a></th><td>여러 문항을 설문이나 확인 흐름으로 구성한다. 일반 입력 한두 개는 Field, 하나를 고르는 문항은 Radio Group.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18055">Service Menu · 68</a></th><td>공항라운지·다이닝 등 주요 서비스의 시작점이다. 정보 링크는 Info Menu, 고정 탐색은 Bottom Menu.</td></tr>
+       <tr><th scope="row"><a href="https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=5831-18255">Social Login Button · 73</a></th><td>Kakao·Naver·Google·Apple 계정 인증의 시작점이다. 제공자 로고와 이름을 짝지어 표시한다.</td></tr>
+     </tbody>
+   </table>
+ </div>
+   </div>
+ </details>
+        <blockquote><p>컴포넌트 목록은 Figma 카탈로그의 범위입니다. Store·API·Bridge·인증 흐름과 코드에서 사용할 수 있는 공개 컴포넌트는 실제 저장소의 구현과 승인된 계약을 확인합니다.</p></blockquote>
+      </section>
+
+      <hr />
+
+      <section>
+        <h2 class="bx-active" id="section-7">7. 라운지에서 구현하고 검수하는 순서</h2>
+        <ol>
+  <li>먼저 인계된 Figma 화면의 원본 컴포넌트·상태·변수 역할을 확인하고, 이 가이드의 해당 원본 프레임을 찾습니다.</li>
+  <li>기존 <code>@lounge/ui/*</code>의 공개 컴포넌트와 Props·variant·size를 대조합니다. 공통 UI의 확장은 패키지에서 관리하고 화면 전용 조합과 상태는 <code>front-end/web</code>의 기능 가까이에 둡니다.</li>
+  <li>가이드와 코드가 다른 크기·폰트·토큰·variant는 적용 범위를 먼저 정합니다. 스타일 값을 적용할 때는 기존 공동 토큰 원본과 생성 절차를 따릅니다.</li>
+  <li>확정된 화면 상태는 Story의 표시용 데이터로 확인합니다. UI는 필요한 값과 사용자 이벤트를 기준으로 만들고 API·인증·Native 동작은 계약이 확정된 실제 연동 작업에서 연결합니다.</li>
+  <li>Story와 앱 화면을 대조합니다. 모바일 너비, 긴 문구, 키보드, 오류·포커스 및 닫기·스크롤처럼 화면에 필요한 상태를 검수하고 Safari 15와 실제 WebView의 확인 여부를 기록합니다.</li>
+</ol>
+        <p class="lounge-sources"><a href="../../ai/figma.md">Figma 구현 흐름</a> · <a href="../../ai/ui.md">UI 구현 규칙</a> · <a href="../../ai/storybook.md">Storybook 기준</a> · <a href="../../ai/accessibility.md">접근성 기준</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>lounge 디자인 가이드</p>
+    </footer>
+    <script src="../../assets/js/common.js"></script>
+  </body>
+</html>

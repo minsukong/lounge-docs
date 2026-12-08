@@ -13,6 +13,17 @@
 
 ## 2026-12-08
 
+### lounge 토큰 운영과 디자인 가이드 이름 통일
+
+- [lounge 토큰 기준](ai/design-tokens.md)을 공통 UI와 Figma 작업 지침에 연결했습니다. Figma의 px와 코드·Tokens Studio의 rem 환산, 사용처가 드러나는 이름, 변경 검수 순서를 문서화했습니다.
+- 테스트 테마를 lounge 색상과 컴포넌트 치수로 교체하고 CSS와 Storybook 참조를 다시 생성했습니다. 디자인 가이드 Markdown·HTML·이미지 경로와 검색을 `lounge` 명칭으로 정리했습니다.
+
+### lounge Figma 디자인 가이드 정리
+
+- Design Guide 초안 81쪽을 [AI용 Markdown](ai/lounge-design-guide.md)과 [사람용 HTML](guides/ui/lounge-design-guide.html)로 정리했습니다. 컴포넌트 70종을 역할별로 찾아 원본 프레임으로 이동할 수 있으며, 모바일 구조도와 원본 이미지 3장을 추가했습니다.
+- Figma의 버튼·입력 규격, 브랜드 색, Pretendard를 현재 Nova 공통 UI와 대조했습니다. 실제 공통 코드에 적용할 값과 범위는 디자인 인계 과정에서 확인합니다.
+- Markdown·HTML의 링크와 예시 이미지, 문서 검색 섹션 7개, 데스크톱과 모바일 너비의 표시를 검증했습니다.
+
 ### FO IA v0.8 및 WBS v4.0 문서 반영
 
 - FO APP/WEB 통합 IA와 판매채널·PO/PO-K·OO/OO-K 시트로 화면 기준을 갱신했습니다. 시트·행·구현 표시를 추출하고 ID 공백·중복을 원본 위치와 연결했습니다.

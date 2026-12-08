@@ -1,21 +1,55 @@
-# 디자인 토큰 핵심 규칙
+# lounge 디자인 토큰 기준
 
-> 기준 원본: [디자인 토큰 가이드](../guides/ui/design_tokens.html)
+[디자인 토큰 가이드](../guides/ui/design_tokens.html) · [lounge 디자인 가이드](lounge-design-guide.md) · [Figma Components 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=2429-55&m=dev)
 
-## 현재 기준
+## 1. 공통 규격의 근거
 
-- shadcn/ui `base-nova`, neutral, Lucide와 CSS 변수 방식을 사용합니다. 기본 컴포넌트와 의미 토큰을 디자인·개발이 함께 사용합니다.
-- 단일 원본은 `tokens/shadcn/neutral.tokens.json`입니다. 공식 neutral light·dark 의미 색상 31개와 radius 0.625rem을 담습니다. 기존 Figma 팔레트·lounge-* 변수·샘플 토큰은 삭제했습니다.
-- `front-end/`에서 `npm run tokens:sync`로 `packages/ui/src/theme-tokens.css`와 Storybook용 `src/dev/colors/theme-tokens.ts`를 생성하고 `npm run tokens:check`로 검사합니다. 생성 파일은 직접 수정하지 않습니다.
-- 공통 `styles.css`가 생성 테마를 가져오므로 앱과 Storybook이 같은 값을 사용합니다. Safari 15에는 sRGB 대체값, 지원 브라우저에는 공식 OKLCH 값을 적용합니다.
-- 간격과 글자 크기는 Tailwind 기본 체계를 사용합니다. 폰트는 Tailwind 기본 sans 스택이며 별도 브랜드 폰트를 추가하지 않습니다. radius는 공식 sm·md·lg·xl·2xl·3xl·4xl 배율로 연결합니다.
+- [Figma Components 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/lounge?node-id=2429-55&m=dev)에서 Button·Input·Header의 높이·모서리·상태를 확인합니다. 메인·로그인 등 실제 화면에서는 조합한 결과를 검수합니다.
+- 공통 UI의 토큰은 앞으로도 같은 이름으로 함께 바꿀 값 위주로 선정합니다. 특정 화면의 배치는 해당 화면 가까이에서 관리합니다.
+- lounge 공통 UI는 프로젝트가 소유하는 Base UI·Nova 기반 컴포넌트를 사용합니다. 디자인 작업 전 [lounge 디자인 가이드](lounge-design-guide.md)를 읽고, 필요한 Figma 원본과 현재 코드의 공개 Props·variant·size를 대조합니다.
 
-## 이름과 사용
+## 2. 이름과 범위
 
-- Figma도 `primary`, `primary-foreground`, `background`처럼 같은 의미 토큰명을 사용합니다. CSS용 `--`와 Tailwind용 `bg-`·`text-`는 Figma 역할 이름에 붙이지 않습니다.
-- `Button`의 종류 `default`와 색상 역할 `primary`를 구분합니다. variant·size는 현재 컴포넌트 이름을 그대로 사용합니다.
-- 화면 스타일은 의미 토큰을 사용하고 별도 브랜드 색상·중복 CSS 체계를 만들지 않습니다. chart·sidebar 토큰도 공식 기본값에 포함하되 해당 UI에서 사용합니다.
-- 새로운 서비스 역할·컴포넌트 확장은 실제 요구가 있을 때 함께 결정합니다. 토큰 변경은 JSON 원본과 Figma를 맞춘 뒤 생성·검사하고 관련 컴포넌트와 Story를 확인합니다.
-- Figma와 Tokens Studio는 이 원본의 이름·값을 기준으로 구성합니다. 원본 JSON은 수동 변경과 생성 결과를 재현하는 기준이며 Figma 자동 동기화가 완료됐다는 뜻은 아닙니다.
+| 종류 | 예시 | 적용 |
+| --- | --- | --- |
+| 컴포넌트 치수 | `components/button/height/default` | 부품·속성·크기가 이름에서 드러나게 합니다. Button과 Input이 같은 수치여도 각자 변경될 수 있으면 따로 이름을 둡니다. |
+| 화면 공통 레이아웃 | `layout/mobile/content-padding-inline` | 같은 규격을 지키는 화면 영역과 환경을 이름에 적습니다. |
+| 공통 역할 | `primary`, `border`, `ring`, `radius-sm` | 여러 컴포넌트가 같은 의미로 쓰는 역할은 하나로 공유합니다. Light·Dark에 따라 달라지는 색은 각각 연결합니다. |
 
-디자인팀 전달 기준은 [shadcn 기반 디자인 작업 기준](../../work/design_tobe.md)을 따릅니다.
+같은 Button의 크기가 같으면 Primary·Secondary에서 높이를 공유합니다. 색·테두리·포커스는 각 상태에 맞는 공통 역할을 연결합니다. Hover·Focus·Disabled는 구성과 동작에 맞춰 Storybook에서 확인합니다.
+
+## 3. 단위와 표기
+
+Figma에서는 px로 확인하고, Tokens Studio Dimension과 코드는 글자 크기와 비례하는 높이·간격·글자 크기·모서리를 rem으로 관리합니다. **16px은 환산 기준**이며, 루트 글자 크기는 사용자 설정을 따릅니다. 1px 구분선처럼 고정 두께가 의도된 값에는 px를 사용합니다.
+
+| 이름 | Figma | Tokens Studio·코드 |
+| --- | --- | --- |
+| `components/button/height/xs` | 32px | `2rem` |
+| `components/button/height/small` | 36px | `2.25rem` |
+| `components/button/height/default` | 40px | `2.5rem` |
+| `components/button/height/large` | 48px | `3rem` |
+| `components/input/height/default` | 40px | `2.5rem` |
+
+Figma의 `components/button/height/default`, Tokens Studio의 `components.button.height.default`, CSS의 `--button-height-default`는 같은 결정을 가리킵니다. Figma의 화면 상태 이름은 기존 컴포넌트 공개 API와 실제 동작에 맞춰 연결합니다.
+
+| 컴포넌트 | Tokens Studio | 코드 CSS 변수 | 값 |
+| --- | --- | --- | --- |
+| Button | `components.button.padding-inline.default` | `--button-padding-inline-default` | 0.625rem (10px) |
+| Button | `components.button.gap` | `--button-gap` | 0.25rem (4px) |
+| Icon Button | `components.icon-button.icon-size.xs` | `--icon-button-icon-size-xs` | 0.75rem (12px) |
+| Input | `components.input.padding-block` | `--input-padding-block` | 0.25rem (4px) |
+
+## 4. Tokens Studio와 코드 연결
+
+1. Figma 컴포넌트 원본의 사용처와 모드별 실제 값을 확인합니다.
+2. 선정한 역할과 필요한 참조값을 Tokens Studio 세트로 관리합니다. 공통 치수와 단일 상태 값은 `shared`, Light·Dark에 각각 정의한 색은 `light`·`dark`에 둡니다. 기존 Figma Modes와 플러그인에서 갱신하는 방식은 팀의 플러그인 기능을 확인합니다.
+3. 코드에서 사용할 값을 [lounge 토큰 JSON](../../tokens/lounge/tokens.json)에 기록합니다. `front-end/`에서 `npm run tokens:sync`로 공통 CSS와 Storybook 참조를 생성하고 `npm run tokens:check`로 최신 여부를 확인합니다. 생성 파일은 토큰 JSON을 통해 갱신합니다.
+4. 버튼·입력의 치수와 포커스·비활성·오류, 모드별 대비를 담당 Story와 화면에서 검수합니다. 공통 적용은 `packages/ui`에 모으고 화면 전용 조합은 `front-end/web`의 해당 기능에 둡니다.
+
+[Tokens Studio Figma 변수 가져오기](https://docs.tokens.studio/figma/import/variables/) · [Tokens Studio Figma 내보내기](https://docs.tokens.studio/figma/export/)
+
+## 5. 현재 적용과 후속 변경
+
+Button·Icon Button·Input은 Figma 원본의 치수와 상태를 사용합니다. Dark `background`는 Figma의 실제 `mode/background` 연결인 `neutral/900`을 기준으로 합니다. Header·화면 여백과 소셜 로그인은 해당 컴포넌트를 작업할 때 사용처를 확인하고 채택합니다.
+
+Button과 Icon Button은 코드의 `default`를 Figma Primary, `secondary`를 Secondary, `outline`을 Third에 연결합니다. Primary Hover는 텍스트 버튼의 배경색과 아이콘 버튼의 불투명도를 각각 관리합니다. Tokens Studio와 Figma 원본을 연결할 때 세트와 모드 적용을 확인합니다.

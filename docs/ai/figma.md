@@ -8,9 +8,13 @@
 
 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
 
-사용자 승인으로 공통 UI·토큰·스타일을 공식 shadcn/ui `base-nova`·neutral 기본값으로 선반영합니다. 디자인팀도 이 코드와 같은 이름·값에서 작업합니다. 과거 팔레트와 별도 CSS 체계는 삭제하며 서비스별 확장은 이후 함께 결정합니다.
+lounge에서는 Figma Components에서 확인한 공통 규격과 역할을 Tokens Studio·코드 토큰에 연결합니다. 부품의 치수는 `components/button/height/default`처럼 사용처가 드러나게 이름을 짓고, Figma px는 코드 rem으로 환산합니다.
 
-[디자인 공유 문서](../../work/design_tobe.md)로 기준을 맞추고, 아래 구현 절차는 기본 컴포넌트와 이후 승인된 화면에 적용합니다.
+[lounge 디자인 토큰 기준](design-tokens.md)을 적용합니다.
+
+## lounge 디자인 가이드
+
+모바일 화면 구조, 버튼·폼, 컬러·타이포그래피, 아이콘과 컴포넌트 선택은 [lounge 디자인 가이드](lounge-design-guide.md)를 먼저 확인합니다. Figma 가이드와 현재 공통 코드가 다른 항목은 적용 범위를 확인한 뒤 구현합니다. 원본 프레임과 예시는 [사람용 가이드](../guides/ui/lounge-design-guide.html)에서 볼 수 있습니다.
 
 ## 작업 전
 
@@ -31,7 +35,7 @@
 - 공통 컴포넌트뿐 아니라 독립적으로 검수할 가치가 있는 Feature와 사용자에게 노출되는 Screen도 실제 구현과 Story를 함께 작성하거나 갱신합니다.
 
 - **디자인 토큰(Design Token) 적용 엄격 준수**
-  - **Hardcoded 값 사용 금지**: `px`, `rem`, `hex`, `rgb` 등의 값을 코드에 직접 입력하지 마세요. (예: `w-[340px]`, `text-[#737373]` 등은 모두 금지)
+  - **공통 값 연결**: 공통 치수는 이름이 있는 토큰과 기존 유틸리티로 연결합니다. 글자 크기와 비례하는 치수는 rem을 쓰고, 구분선처럼 고정된 두께가 의도인 값은 px을 사용합니다.
   - **Fallback 사용 금지**: `var(--token, #fallback)` 형태의 코드를 작성하지 마세요. 토큰 이름이 확실하지 않다면 임의의 값을 넣지 말고, 사용자에게 어떤 토큰을 사용해야 하는지 질문하세요.
   - **Color (색상)**: `#737373` 같은 색상 코드 대신, 프로젝트의 Semantic Token을 사용하세요. (예: `text-muted-foreground`, `text-foreground`, `bg-popover` 등)
   - **Spacing & Sizing (간격 및 크기)**: `p-[16px]`, `gap-[8px]` 대신 Tailwind 유틸리티 클래스(예: `p-4`, `gap-2`) 또는 정의된 간격 토큰(예: `p-[var(--spacing-md)]`)을 사용하세요.

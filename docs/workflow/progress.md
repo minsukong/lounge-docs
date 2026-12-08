@@ -19,7 +19,7 @@
 
 | 작업 | 브랜치·상태 | 다음 행동 |
 | --- | --- | --- |
-| [TASK-P0-SHADCN-001: base-nova 기본 컴포넌트와 neutral 토큰](tasks/phase-0-shadcn-defaults.md) | Done · 공식 기본값·토큰·Storybook·운영 빌드·부분 브라우저 검수 | Figma 동일 기준 적용과 서비스 화면 설계, 실기기 검증은 후속 |
+| [TASK-P0-SHADCN-001: base-nova 기본 컴포넌트와 neutral 토큰](tasks/phase-0-shadcn-defaults.md) | Done · 공식 기본값·토큰·Storybook·운영 빌드·부분 브라우저 검수 | 초기 기반 검증 이력입니다. 현재 공통 토큰은 [lounge 기준](../ai/design-tokens.md)을 적용하며, 실기기 검증은 별도입니다. |
 | [TASK-P0-FOUNDATION-001: 실행 기반과 공통 UI 초안](tasks/phase-0-foundation.md) | Review · 초기 카드의 최종 리뷰 미완료. `phase-0-foundation`은 초기 브랜치 이력 | 후속 카드의 완료·검증 기록을 반영해 초기 범위의 리뷰·완료 조건 정리 |
 | [TASK-P0-COLOR-001: Figma 색상 export와 공통 CSS 연결](tasks/phase-0-color-tokens.md) | Superseded · 공식 shadcn 기본값 전환으로 대체 | TASK-P0-SHADCN-001 참조 |
 | [TASK-P0-SHARED-UI-001: 공통 UI 이전과 website 실행 기반](tasks/common-ui-workspaces.md) | Done · 공통 소스·workspace·두 앱 preview 구성 및 빌드 확인 | 실제 서비스 화면·승인 디자인·계약 연동은 별도 작업 |
