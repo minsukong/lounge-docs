@@ -1,0 +1,55 @@
+.art { background: center / contain no-repeat; }
+.mask {
+  background: currentColor;
+  -webkit-mask: var(--glyph) center / contain no-repeat;
+  mask: var(--glyph) center / contain no-repeat;
+}
+.qr {
+  background: currentColor;
+  -webkit-mask: url("./assets/header/Union.svg") center / 74% no-repeat, url("./assets/header/Vector61235957Stroke.svg") center / 90% no-repeat;
+  mask: url("./assets/header/Union.svg") center / 74% no-repeat, url("./assets/header/Vector61235957Stroke.svg") center / 90% no-repeat;
+}
+.avatar-body { background-image: url("./assets/avatar-body.svg"); }
+.avatar-head { background-image: url("./assets/avatar-head.svg"); }
+.avatar-small { background-image: url("./assets/avatar-small.svg"); }
+.boarding-plane { background-image: url("./assets/boarding-plane.svg"); }
+.brand-apple { background-image: url("./assets/brand-apple.png"); }
+.brand-google { background-image: url("./assets/brand-google.png"); }
+.brand-kakao { background-image: url("./assets/brand-kakao.png"); }
+.brand-naver { background-image: url("./assets/brand-naver.png"); }
+.guide { background-image: url("./assets/info-guide.svg"); }
+.identity-certificate { background-image: url("./assets/identity-certificate.svg"); }
+.identity-fingerprint { background-image: url("./assets/identity-fingerprint.svg"); }
+.identity-kakao { background-image: url("./assets/identity-kakao.png"); }
+.identity-phone { background-image: url("./assets/identity-phone.svg"); }
+.identity-toss { background-image: url("./assets/identity-toss.png"); }
+.link-apple { background-image: url("./assets/link-apple.png"); }
+.link-google { background-image: url("./assets/link-google.png"); }
+.link-kakao { background-image: url("./assets/link-kakao.png"); }
+.link-naver { background-image: url("./assets/link-naver.png"); }
+.member-adult { background-image: url("./assets/member-adult.svg"); }
+.member-child { background-image: url("./assets/member-child.svg"); }
+.member-foreign { background-image: url("./assets/member-foreign.svg"); }
+.notice { background-image: url("./assets/info-notice.svg"); }
+.partner { background-image: url("./assets/info-partner.svg"); }
+.service-airport-coffee { background-image: url("./assets/service-airport-coffee.png"); }
+.service-brunch { background-image: url("./assets/service-brunch.png"); }
+.service-dining { background-image: url("./assets/service-dining.png"); }
+.service-esim { background-image: url("./assets/service-esim.png"); }
+.service-fast-track { background-image: url("./assets/service-fast-track.png"); }
+.service-golf-coffee { background-image: url("./assets/service-golf-coffee.png"); }
+.service-hotel { background-image: url("./assets/service-hotel.png"); }
+.service-limousine { background-image: url("./assets/service-limousine.png"); }
+.service-lounge { background-image: url("./assets/service-lounge.png"); }
+.service-tour { background-image: url("./assets/service-tour.png"); }
+.service-train { background-image: url("./assets/service-train.png"); }
+.service-valet { background-image: url("./assets/service-valet.png"); }
+.support { background-image: url("./assets/info-support.svg"); }
+.account { --glyph: url("./assets/bottom-account.svg"); }
+.bell { --glyph: url("./assets/header/IconBell.svg"); }
+.home { --glyph: url("./assets/bottom-home.svg"); }
+.locations { --glyph: url("./assets/bottom-locations.svg"); }
+.more { --glyph: url("./assets/bottom-more.svg"); }
+.search { --glyph: url("./assets/header/IconSearch.svg"); }
+.ticket { --glyph: url("./assets/bottom-ticket.svg"); }
+:global(.dark) .notice, :global(.dark) .partner, :global(.dark) .support, :global(.dark) .guide { filter: invert(1); }

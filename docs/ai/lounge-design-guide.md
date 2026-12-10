@@ -8,7 +8,7 @@ Figma의 lounge 디자인 가이드를 바탕으로 정리한 공통 UI 참고 �
 
 이 가이드는 Figma 원본 01–81번 프레임의 설계값을 정리합니다. 공통 코드에 반영된 토큰과 원본에서 확인하는 디자인 항목을 함께 보여줍니다.
 
-> Button·Icon Button·Input의 치수와 상태를 공통 토큰에 연결했습니다. Pretendard 적용은 별도로 확인합니다.
+> Button·Icon Button·Input과 Badge·Checkbox·Textarea의 치수와 상태를 코드 토큰에 연결했습니다. Figma 변수 적용 상태는 토큰 기준에 기록하며, Pretendard 적용은 별도로 확인합니다.
 
 | 항목 | Figma 가이드 | 현재 공통 UI |
 | --- | --- | --- |
@@ -21,7 +21,8 @@ Figma의 lounge 디자인 가이드를 바탕으로 정리한 공통 UI 참고 �
 
 ## 2. 모바일 레이아웃과 간격
 
-**모바일 화면의 영역 관계**  
+**모바일 화면의 영역 관계**
+
 Device-header → Wrap〔Header → Container → Bottom〕. 기기 상태바 위계와 Wrap 안의 Header·Container·Bottom을 보여줍니다. Dialog와 Bottom Sheet는 그 위의 별도 레이어입니다.
 
 | 영역 | Figma 가이드의 적용값 | 사용 위치 |

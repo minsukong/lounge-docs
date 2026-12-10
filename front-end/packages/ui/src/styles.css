@@ -2,15 +2,35 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "./theme-tokens.css";
+@import "./motion.css";
 @source "./components";
 @source not "./**/*.stories.tsx";
 @source not "./**/*.test.tsx";
+
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("./fonts/PretendardVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 45 920;
+  font-display: swap;
+}
+@theme {
+  --font-sans: "Pretendard Variable", system-ui, sans-serif;
+}
 
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
   * { @apply border-border outline-ring/50; }
   body { @apply bg-background text-foreground font-sans; }
+
+  :where(
+    a[href], button, select, summary,
+    input:is([type="button"], [type="submit"], [type="reset"], [type="checkbox"], [type="radio"]),
+    [role="button"], [role="link"], [role="tab"], [role="checkbox"], [role="radio"], [role="switch"]
+  ):not(:disabled, [aria-disabled="true"], [data-disabled]) {
+    cursor: pointer;
+  }
 }
 
 /* Preserve scroll access and device insets on shared overlays. */
@@ -18,12 +38,14 @@
 [data-slot="sheet-content"] { overflow-y: auto; }
 [data-slot="sheet-content"][data-side="bottom"] { max-height: 90vh; padding-bottom: env(safe-area-inset-bottom, 0px); }
 [data-slot="sheet-content"][data-side="top"] { max-height: 90vh; padding-top: env(safe-area-inset-top, 0px); }
+[data-slot="drawer-panel"][data-swipe-direction="down"] { max-height: 90vh; padding-bottom: env(safe-area-inset-bottom, 0px); }
+[data-slot="drawer-panel"][data-swipe-direction="up"] { max-height: 90vh; padding-top: env(safe-area-inset-top, 0px); }
 
 /* Functional fallbacks for Safari 15. */
 @supports not (color: color-mix(in oklch, white, black)) {
   body { background: var(--background); color: var(--foreground); font-family: var(--font-sans); }
   :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
-  [data-slot="dialog-overlay"], [data-slot="sheet-overlay"] { background: rgba(0, 0, 0, 0.1); }
+  [data-slot="dialog-overlay"], [data-slot="sheet-overlay"], [data-slot="drawer-overlay"] { background: rgba(0, 0, 0, 0.1); }
   [data-slot="card"], [data-slot="dialog-content"] { border: 1px solid var(--border); }
   [data-slot="card-footer"] { background: var(--muted); }
   [data-slot="badge"][data-variant="outline"] { box-shadow: inset 0 0 0 1px var(--border); }
@@ -32,9 +54,18 @@
   [data-slot="card"] { --card-spacing: 1rem; }
   [data-slot="card"][data-size="sm"] { --card-spacing: 0.75rem; }
 }
-@supports not (translate: -50% -50%) {
-  [data-slot="dialog-content"] { transform: translate(-50%, -50%); }
-}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@layer components {
+  .tlds-control { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-md border bg-background px-3 py-1 text-sm transition-colors focus-visible:ring-2 disabled:opacity-50; }
+  .tlds-popup { @apply z-50 grid min-w-32 gap-1 rounded-lg border bg-popover p-2 text-popover-foreground shadow-lg; }
+  @media (prefers-reduced-motion: no-preference) {
+    .tlds-popup {
+      @apply origin-(--transform-origin) duration-100 data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95;
+      @apply data-[side=top]:slide-in-from-bottom-2 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2;
+    }
+  }
+  .tlds-option { @apply block cursor-pointer rounded-md px-3 py-2 text-start hover:bg-accent focus-visible:bg-accent data-highlighted:bg-accent data-disabled:opacity-50; }
 }

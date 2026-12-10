@@ -180,6 +180,11 @@ export const componentTokens = [
     "value": "3rem"
   },
   {
+    "name": "components.button.height.compact",
+    "variable": "--button-height-compact",
+    "value": "1.5rem"
+  },
+  {
     "name": "components.button.padding-inline.xs",
     "variable": "--button-padding-inline-xs",
     "value": "0.5rem"
@@ -188,6 +193,11 @@ export const componentTokens = [
     "name": "components.button.padding-inline.default",
     "variable": "--button-padding-inline-default",
     "value": "0.625rem"
+  },
+  {
+    "name": "components.button.padding-inline.compact",
+    "variable": "--button-padding-inline-compact",
+    "value": "1rem"
   },
   {
     "name": "components.button.gap",
@@ -203,6 +213,11 @@ export const componentTokens = [
     "name": "components.button.font-size.default",
     "variable": "--button-font-size-default",
     "value": "1rem"
+  },
+  {
+    "name": "components.button.font-size.compact",
+    "variable": "--button-font-size-compact",
+    "value": "0.75rem"
   },
   {
     "name": "components.button.line-height",
@@ -238,6 +253,11 @@ export const componentTokens = [
     "name": "components.button.disabled.opacity",
     "variable": "--button-disabled-opacity",
     "value": 0.5
+  },
+  {
+    "name": "components.button.min-width.compact",
+    "variable": "--button-min-width-compact",
+    "value": "3.4375rem"
   },
   {
     "name": "components.input.height.default",
@@ -308,6 +328,56 @@ export const componentTokens = [
     "name": "components.icon-button.primary.hover-opacity",
     "variable": "--icon-button-primary-hover-opacity",
     "value": 0.8
+  },
+  {
+    "name": "components.sales-header.cart-count-size",
+    "variable": "--sales-header-cart-count-size",
+    "value": "1.0625rem"
+  },
+  {
+    "name": "components.sales-header.cart-count-offset",
+    "variable": "--sales-header-cart-count-offset",
+    "value": "1.125rem"
+  },
+  {
+    "name": "components.sales-header.cart-count-background",
+    "variable": "--sales-header-cart-count-background",
+    "value": "#FF3636"
+  },
+  {
+    "name": "components.sales-header.action-font-size",
+    "variable": "--sales-header-action-font-size",
+    "value": "0.6875rem"
+  },
+  {
+    "name": "components.sales-header.action-height",
+    "variable": "--sales-header-action-height",
+    "value": "1.875rem"
+  },
+  {
+    "name": "components.sales-header.history-width",
+    "variable": "--sales-header-history-width",
+    "value": "5.875rem"
+  },
+  {
+    "name": "components.sales-header.login-width",
+    "variable": "--sales-header-login-width",
+    "value": "5.75rem"
+  },
+  {
+    "name": "components.sales-header.logout-width",
+    "variable": "--sales-header-logout-width",
+    "value": "6.3125rem"
+  },
+  {
+    "name": "components.sales-header.logout-color",
+    "variable": "--sales-header-logout-color",
+    "value": "#AC7F5E"
+  },
+  {
+    "name": "components.radio.checked-border-width",
+    "variable": "--radio-checked-border-width",
+    "value": "0.3125rem"
   },
   {
     "name": "components.badge.height.default",

@@ -1,0 +1,14 @@
+.lounge-service-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.lounge-service-track::-webkit-scrollbar {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lounge-service-track {
+    scroll-behavior: smooth;
+  }
+}

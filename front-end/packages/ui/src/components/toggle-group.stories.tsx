@@ -1,0 +1,63 @@
+import { Bold, Italic, Underline } from "lucide-react";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { LoungeIcon } from "./icon";
+import { Toggle, ToggleOptions } from "./toggle-group";
+
+
+const meta = {
+  title: "Components/T/Toggle & Toggle Group",
+  tags: ["autodocs"],
+  parameters: { docs: { description: { component: "독립 토글 및 연결된 그룹에서 강조 상태와 단일·다중 선택을 확인합니다." } } },
+} satisfies Meta;
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+const formatIcons = { 굵게: <Bold aria-hidden />, 기울임: <Italic aria-hidden />, 밑줄: <Underline aria-hidden /> };
+
+export const Default: Story = { decorators: [Story => <section><h3 className="mb-3 font-bold">단일 토글</h3><Story /></section>], render: () => <div className="flex items-center gap-2"><Toggle><LoungeIcon name="italic" aria-hidden />Italic</Toggle><Toggle><LoungeIcon name="bold" aria-hidden />Bold</Toggle></div> };
+export const Grouped: Story = { decorators: [Story => <section><h3 className="mb-3 font-bold">옵션 묶음</h3><Story /></section>], render: () => <ToggleOptions label="옵션 묶음" options={["All","Missed"]} /> };
+export const Multiple: Story = { render: () => <ToggleOptions multiple label="스타일" options={["굵게","기울임","밑줄"]} /> };
+export const Vertical: Story = { render: () => <ToggleOptions orientation="vertical" multiple label="서식" options={["굵게","기울임","밑줄"]} icons={formatIcons} /> };
+export const Sizes: Story = { render: () => <div className="flex items-center gap-2"><Toggle size="sm">작은 크기</Toggle><Toggle>기본</Toggle><Toggle size="lg">큰 크기</Toggle></div> };
+
+export const WithText: StoryObj<typeof meta> = {
+  render: () => (
+    <Toggle><LoungeIcon name="italic" />기울임꼴</Toggle>
+  ),
+};
+
+export const Disabled: StoryObj<typeof meta> = {
+  render: () => (
+    <Toggle disabled>비활성</Toggle>
+  ),
+};
+
+export const DisabledBookmark: StoryObj<typeof meta> = {
+  render: () => (
+    <Toggle disabled defaultPressed>북마크<LoungeIcon name="bookmark" /></Toggle>
+  ),
+};
+
+export const GroupSizes: StoryObj<typeof meta> = {
+  render: () => (
+    <div className="grid gap-3">{(["sm","default","lg"] as const).map(size=><ToggleOptions key={size} size={size} label="위치" options={["위쪽","아래쪽","왼쪽","오른쪽"]} />)}</div>
+  ),
+};
+
+export const Spacing: StoryObj<typeof meta> = {
+  render: () => (
+    <div className="[&_[role=group]]:gap-2"><ToggleOptions label="위치" options={["위쪽","아래쪽","왼쪽","오른쪽"]} /></div>
+  ),
+};
+
+export const DisabledStyles: StoryObj<typeof meta> = {
+  render: () => (
+    <ToggleOptions disabled multiple label="서식" options={["굵게","기울임","밑줄"]} icons={formatIcons} />
+  ),
+};
+
+export const DisabledLayout: StoryObj<typeof meta> = {
+  render: () => (
+    <ToggleOptions disabled label="보기" options={["카드","그리드","목록"]} />
+  ),
+};

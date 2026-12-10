@@ -1,0 +1,34 @@
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { RadioGroup } from "./radio-group";
+
+const options = [
+  { value: "default", label: "Default", description: "Standard spacing for most use cases." },
+  { value: "comfortable", label: "Comfortable", description: "More space between elements." },
+  { value: "compact", label: "Compact", description: "Minimal spacing for dense layouts." },
+];
+function Example(props: { disabled?: boolean; invalid?: boolean }) {
+  return <div className="w-fit max-w-full"><RadioGroup label="항목 간격" hideLabel defaultValue="default" options={options} {...props} /></div>;
+}
+const meta = {
+  title: "Components/P–R/Radio Group",
+  tags: ["autodocs"],
+  parameters: { docs: { description: { component: "연관된 선택지 중 하나를 선택합니다. 항목별 보조 설명과 그룹 오류·비활성을 지원합니다." } } },
+} satisfies Meta;
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = { render: () => <Example /> };
+export const Disabled: Story = { render: () => <RadioGroup label="비활성" options={["옵션 1","옵션 2"]} disabled /> };
+export const Invalid: Story = { render: () => <div><p>알림을 받을 방법을 선택해 주세요.</p><RadioGroup label="알림 환경 설정" options={["이메일만 받기","문자만 받기","이메일과 문자 모두 받기"]} invalid /></div> };
+
+export const ChoiceCard: StoryObj<typeof meta> = {
+  render: () => (
+    <div className="max-w-sm [&_label]:rounded-lg [&_label]:border [&_label]:p-3"><RadioGroup hideLabel label="요금제" defaultValue="plus" options={[{value:"plus",label:"플러스",description:"개인과 소규모 팀에 적합합니다."},{value:"pro",label:"프로",description:"성장 중인 기업에 적합합니다."},{value:"enterprise",label:"기업형",description:"대규모 팀과 기업에 적합합니다."}]} /></div>
+  ),
+};
+
+export const Fieldset: StoryObj<typeof meta> = {
+  render: () => (
+    <fieldset><legend>구독 요금제</legend><p>연간 및 평생 요금제를 이용하면 비용을 줄일 수 있습니다.</p><RadioGroup hideLabel label="구독 요금제" options={["월간($9.99/월)","연간($99.99/년)","평생 이용권($299.99)"]} /></fieldset>
+  ),
+};

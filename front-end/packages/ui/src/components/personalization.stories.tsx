@@ -1,0 +1,113 @@
+import Image from "next/image";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { fn } from "storybook/test";
+import { ArrowRight, Download } from "lucide-react";
+import { Button } from "./button";
+import { LoungeIcon } from "./icon";
+import { Personalization } from "./personalization";
+
+const cards = [
+  {
+    id: "sh",
+    name: "신한카드 The BEST-F (SKYPASS)",
+    image: new URL("../dev/assets/card-sh-best.png", import.meta.url).href,
+    allowance: "회수 제한 없음",
+    uses: "사용 5회",
+    cta: "전세계 라운지 받기",
+    ctaIcon: "download",
+  },
+  {
+    id: "samsung",
+    name: "메리어트 본보이 더 프레스티지™ 삼성카드",
+    image: new URL("../dev/assets/card-marriott.png", import.meta.url).href,
+    allowance: "월 6회 / 연 12회",
+    uses: "사용 3회",
+    cta: "이용권 보기",
+    ctaIcon: "arrow",
+  },
+  {
+    id: "woori",
+    name: "우리카드 다이너스클럽 포인트",
+    image: new URL("../dev/assets/card-diners.png", import.meta.url).href,
+    allowance: "월 6회 / 연 12회",
+    uses: "사용 3회",
+    cta: "이용권 받기",
+    ctaIcon: "download",
+  },
+].map(({ image, cta, ctaIcon, ...card }) => ({
+  ...card,
+  artwork: <Image unoptimized width={68} height={107} src={image} alt="" />,
+  action: (
+    <Button size="xs" variant="outline" className="w-full justify-between bg-muted/50 text-sm">
+      <span className="inline-flex items-center gap-1">
+        <LoungeIcon name="ticket" size={18} aria-hidden className="text-primary" />
+        {cta}
+      </span>
+      {ctaIcon === "download" ? <Download aria-hidden /> : <ArrowRight aria-hidden />}
+    </Button>
+  ),
+}));
+const journey = {
+  passenger: "GIL DONG HONG",
+  passLabel: "BOARDING PASS",
+  countdown: "여행 D-7",
+  date: "2026.10.01 14:00",
+  flight: "OZ745",
+  from: "ICN 인천",
+  to: "MEL 멜버른",
+  details: [
+    { label: "출발", value: "T1" },
+    { label: "체크인카운터", value: "H" },
+    { label: "출국장", value: "3번" },
+    { label: "탑승구", value: "(-)" },
+  ],
+};
+const meta = {
+  title: "Components/P–R/Personalization",
+  component: Personalization,
+  tags: ["autodocs"],
+  args: { onAddCard: fn(), onAddJourney: fn(), onDiscoverCards: fn() },
+  decorators: [
+    (Story) => (
+      <div style={{ maxWidth: 335 }}>
+        <Story />
+      </div>
+    ),
+  ],
+} satisfies Meta<typeof Personalization>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Default: Story = {};
+export const CardRegistered: Story = { args: { cards } };
+export const JourneyRegistered: Story = { args: { cards, journey } };
+export const EsimRegistered: Story = {
+  args: {
+    cards,
+    journey,
+    esim: {
+      title: "더라운지 eSIM",
+      remaining: "4.5GB 남음",
+      total: "10GB",
+      fraction: 0.45,
+      updated: "29초전 업데이트",
+      onRefresh: fn(),
+    },
+  },
+};
+
+function HomeState({ title, ...props }: { title: string } & React.ComponentProps<typeof Personalization>) {
+  return <div className="grid w-[335px] max-w-full shrink-0 gap-3"><h3 className="font-bold">{title}</h3><Personalization {...props} /></div>;
+}
+
+export const CardStates: Story = {
+  render: args => <div className="flex w-max flex-wrap gap-6">
+    <HomeState {...args} title="로그인 · 미등록" />
+    <HomeState {...args} title="카드 등록 후" cards={cards} />
+  </div>,
+};
+export const JourneyStates: Story = {
+  render: args => <div className="flex w-max flex-wrap gap-6">
+    <HomeState {...args} title="여정 등록 후" cards={cards} journey={journey} />
+    <HomeState {...args} {...EsimRegistered.args} title="eSIM 등록 후" />
+  </div>,
+};

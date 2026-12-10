@@ -49,9 +49,10 @@
 - 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
 - 화면과 공통 UI를 작성하기 전에 [lounge 디자인 가이드](docs/ai/lounge-design-guide.md)와 해당 Figma 컴포넌트를 확인합니다. [디자인 토큰 기준](docs/ai/design-tokens.md)에 따라 컴포넌트가 책임지는 치수는 사용처가 드러나는 이름으로 정하고 Figma px를 코드의 rem으로 환산합니다.
 - 공통 UI에서 사용하는 토큰은 `tokens/lounge/tokens.json`에 둡니다. Figma 컴포넌트와 연결된 값, Tokens Studio 세트, 코드 이름을 대조합니다. `front-end/`에서 `npm run tokens:sync`로 CSS와 Storybook 참조를 생성하고 `npm run tokens:check`로 검사합니다.
-- 기존 feature 구현과 `front-end/packages/ui/src/components`를 새 컴포넌트보다 우선하며, import, Props와 variant를 실제 코드에서 확인합니다.
+- 페이지를 구현할 때 [TLDS 3.0 Components](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55&m=dev)에서 해당 화면에 쓰이는 컴포넌트의 variant·size·상태를 확인합니다. 기존 feature와 공통 UI의 import·Props·variant를 확인해 먼저 재사용하고, 화면에 필요한 요소나 variant가 빠져 있으면 페이지를 만드는 과정에서 추가하거나 컴포넌트로 추출합니다. 구현 범위는 현재 페이지에서 쓰는 요소와 상태를 기준으로 정하며, 여러 화면에서 쓰는 기본 UI는 `front-end/packages/ui/src/components`에서 관리합니다.
 - 화면·Feature 신규 구현과 데이터·상태·주요 UI 영역 확장 전에는 [TSX 가독성과 데이터·로직·UI 분리 기준](docs/guides/frontend/component-structure.md)을 반드시 적용합니다. 긴 고정 데이터·복잡한 처리·큰 UI를 한 파일에 누적하지 않고, 직접 작성한 TSX가 약 200줄을 넘으면 구조 검토와 분리 또는 유지 이유를 작업 기록에 남깁니다. 줄 수는 강제 상한이 아니며 작은 수정에 전체 개편을 추가하지 않습니다.
 - 공통 UI, 독립 검수 가치가 있는 Feature 또는 사용자 노출 Screen을 추가하거나 공개 Props·주요 상태·화면 구조를 바꾸면 관련 Storybook 대상도 확인합니다. Storybook을 위해 제품에 필요 없는 Props나 Mock을 추가하지 않습니다.
+- 시각·신호·Wi-Fi·배터리 등 기기 상태 표시줄을 모사하는 장식과 자산은 `front-end/web/src/dev/storybook/`의 공통 컴포넌트로 관리하고 Storybook UI 검수에만 사용합니다. 운영 앱의 import·스타일 검색·빌드·배포 결과물에는 개발 전용 소스 제외 기준을 적용하며, 배포 결과물에 장식과 자산이 포함되지 않았는지 확인합니다.
 - 세부 앱 규칙과 검증은 해당 앱의 `AGENTS.md`를 따릅니다. 이번 FO 공통 구현 초안에서는 실기기 검증을 완료 조건으로 요구하지 않습니다. 지원 환경 기준은 유지하며 미검증 결과를 검증 완료로 기록하지 않습니다.
 
 ## 작업과 편집 방식

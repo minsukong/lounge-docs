@@ -1,0 +1,3206 @@
+[
+  {
+    "component": "Accordion",
+    "label": "Accordion",
+    "key": "5843-451",
+    "story": "components-a-accordion--default",
+    "width": 384,
+    "height": 193,
+    "image": true
+  },
+  {
+    "component": "Accordion",
+    "label": "여러 항목",
+    "key": "5851-3932",
+    "story": "components-a-accordion--multiple",
+    "width": 384,
+    "height": 297,
+    "image": true
+  },
+  {
+    "component": "Accordion",
+    "label": "비활성",
+    "key": "5851-3939",
+    "story": "components-a-accordion--disabled",
+    "width": 384,
+    "height": 120,
+    "image": true
+  },
+  {
+    "component": "Accordion",
+    "label": "테두리",
+    "key": "5851-3946",
+    "story": "components-a-accordion--bordered",
+    "width": 384,
+    "height": 214,
+    "image": true
+  },
+  {
+    "component": "Accordion",
+    "label": "카드",
+    "key": "5851-3953",
+    "story": "components-a-accordion--card",
+    "width": 384,
+    "height": 269,
+    "image": true
+  },
+  {
+    "component": "Alert",
+    "label": "Alert",
+    "key": "5843-546",
+    "story": "components-a-alert--default",
+    "width": 464,
+    "height": 81,
+    "image": true
+  },
+  {
+    "component": "Alert",
+    "label": "위험 동작",
+    "key": "5851-3964",
+    "story": "components-a-alert--destructive",
+    "width": 464,
+    "height": 81,
+    "image": true
+  },
+  {
+    "component": "Alert",
+    "label": "동작",
+    "key": "5851-3979",
+    "story": "components-a-alert--with-action",
+    "width": 448,
+    "height": 60,
+    "image": true
+  },
+  {
+    "component": "Alert",
+    "label": "사용자 지정 색상",
+    "key": "5851-3996",
+    "story": "components-a-alert--custom-colors",
+    "width": 464,
+    "height": 81,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "Alert Dialog",
+    "key": "5843-598",
+    "story": "components-a-alert-dialog--opened",
+    "width": 320,
+    "height": 205,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "작은 크기",
+    "key": "5851-4013",
+    "story": "components-a-alert-dialog--small",
+    "width": 320,
+    "height": 181,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "미디어",
+    "key": "5851-4037",
+    "story": "components-a-alert-dialog--media",
+    "width": 424,
+    "height": 181,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "미디어가 있는 작은 크기",
+    "key": "5851-4064",
+    "story": "components-a-alert-dialog--small-with-media",
+    "width": 320,
+    "height": 235,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "위험 동작",
+    "key": "5851-4091",
+    "story": "components-a-alert-dialog--destructive",
+    "width": 320,
+    "height": 253,
+    "image": true
+  },
+  {
+    "component": "Aspect Ratio",
+    "label": "Aspect Radio",
+    "key": "5843-659",
+    "story": "components-a-aspect-ratio--default",
+    "width": 192,
+    "height": 192,
+    "image": true
+  },
+  {
+    "component": "Aspect Ratio",
+    "label": "세로형",
+    "key": "5851-4120",
+    "story": "components-a-aspect-ratio--portrait",
+    "width": 160,
+    "height": 285,
+    "image": true
+  },
+  {
+    "component": "Attachment",
+    "label": "Attachment group",
+    "key": "5843-755",
+    "story": "components-a-attachment--default",
+    "width": 384,
+    "height": 170,
+    "image": true
+  },
+  {
+    "component": "Attachment",
+    "label": "상태",
+    "key": "5851-4310",
+    "story": "components-a-attachment--states",
+    "width": 384,
+    "height": 332,
+    "image": true
+  },
+  {
+    "component": "Attachment",
+    "label": "크기",
+    "key": "5851-4319",
+    "story": "components-a-attachment--sizes",
+    "width": 384,
+    "height": 184,
+    "image": true
+  },
+  {
+    "component": "Attachment",
+    "label": "그룹",
+    "key": "5851-4326",
+    "story": "components-a-attachment--group",
+    "width": 384,
+    "height": 60,
+    "image": true
+  },
+  {
+    "component": "Attachment",
+    "label": "트리거",
+    "key": "5851-4334",
+    "story": "components-a-attachment--trigger",
+    "width": 384,
+    "height": 60,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "Avatar",
+    "key": "5843-838",
+    "story": "components-a-avatar--default",
+    "width": 48,
+    "height": 48,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "배지",
+    "key": "5851-4358",
+    "story": "components-a-avatar--status-badge",
+    "width": 32,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "아이콘이 있는 배지",
+    "key": "5851-4365",
+    "story": "components-a-avatar--badge-with-icon",
+    "width": 32,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "아바타 그룹",
+    "key": "5851-4373",
+    "story": "components-a-avatar--avatar-group-only",
+    "width": 80,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "아바타 그룹 인원수",
+    "key": "5851-4387",
+    "story": "components-a-avatar--group",
+    "width": 104,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "아이콘이 있는 아바타 그룹",
+    "key": "5851-4402",
+    "story": "components-a-avatar--group-with-icon",
+    "width": 104,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "크기",
+    "key": "5851-4418",
+    "story": "components-a-avatar--sizes",
+    "width": 168,
+    "height": 96,
+    "image": true
+  },
+  {
+    "component": "Avatar",
+    "label": "드롭다운",
+    "key": "5851-4425",
+    "story": "components-a-avatar--dropdown",
+    "width": 128,
+    "height": 168,
+    "image": true
+  },
+  {
+    "component": "Badge",
+    "label": "With icon",
+    "key": "5843-980",
+    "story": "components-badge--default",
+    "width": 171,
+    "height": 22,
+    "image": true
+  },
+  {
+    "component": "Badge",
+    "label": "스피너 포함",
+    "key": "5851-4709",
+    "story": "components-badge--with-spinner",
+    "width": 179,
+    "height": 22,
+    "image": true
+  },
+  {
+    "component": "Badge",
+    "label": "링크",
+    "key": "5851-4715",
+    "story": "components-badge--link",
+    "width": 84,
+    "height": 22,
+    "image": true
+  },
+  {
+    "component": "Badge",
+    "label": "사용자 지정 색상",
+    "key": "5851-4724",
+    "story": "components-badge--custom-colors",
+    "width": 249,
+    "height": 22,
+    "image": true
+  },
+  {
+    "component": "Banner",
+    "label": "버튼이 있는 배너",
+    "key": "5851-4735",
+    "story": "components-b-banner--default",
+    "width": 434,
+    "height": 365,
+    "image": true
+  },
+  {
+    "component": "Banner",
+    "label": "안내 배너",
+    "key": "5851-4743",
+    "story": "components-b-banner--info-examples",
+    "width": 434,
+    "height": 355,
+    "image": true
+  },
+  {
+    "component": "Bottom Menu",
+    "label": "Bottom Menu",
+    "key": "5843-1169",
+    "story": "components-b-bottom-menu--default",
+    "width": 375,
+    "height": 90,
+    "image": true
+  },
+  {
+    "component": "Bottom Menu",
+    "label": "하단 메뉴 · 적용 예시",
+    "key": "5851-4754",
+    "story": "components-b-bottom-menu--default",
+    "width": 375,
+    "height": 90,
+    "image": true
+  },
+  {
+    "component": "Breadcrumb",
+    "label": "Breadcrumb",
+    "key": "5843-1331",
+    "story": "components-b-breadcrumb--default",
+    "width": 248,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Breadcrumb",
+    "label": "사용자 지정 구분선",
+    "key": "5851-4798",
+    "story": "components-b-breadcrumb--dot",
+    "width": 248,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Breadcrumb",
+    "label": "드롭다운",
+    "key": "5851-4807",
+    "story": "components-b-breadcrumb--dropdown",
+    "width": 266,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Breadcrumb",
+    "label": "접힌 상태",
+    "key": "5851-4816",
+    "story": "components-b-breadcrumb--collapsed",
+    "width": 288,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Breadcrumb",
+    "label": "링크 컴포넌트",
+    "key": "5851-4827",
+    "story": "components-b-breadcrumb--link-component",
+    "width": 248,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "Dialog 하단 버튼",
+    "key": "5836-12812",
+    "story": "components-button--default",
+    "width": 904,
+    "height": 132,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "크기",
+    "key": "5851-5119",
+    "story": "components-button--sizes",
+    "width": 526,
+    "height": 48,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "기본",
+    "key": "5851-5134",
+    "story": "components-button--primary",
+    "width": 65,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "테두리형",
+    "key": "5851-5143",
+    "story": "components-button--outline",
+    "width": 69,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "보조",
+    "key": "5851-5152",
+    "story": "components-button--secondary",
+    "width": 89,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "고스트 버튼",
+    "key": "5851-5161",
+    "story": "components-button--ghost",
+    "width": 84,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "위험 동작",
+    "key": "5851-5170",
+    "story": "components-button--destructive",
+    "width": 94,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "링크",
+    "key": "5851-5179",
+    "story": "components-button--link",
+    "width": 47,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "아이콘",
+    "key": "5851-5188",
+    "story": "components-button--icon",
+    "width": 40,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "아이콘 포함",
+    "key": "5851-5194",
+    "story": "components-button--with-icon",
+    "width": 120,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "둥근 모서리",
+    "key": "5851-5209",
+    "story": "components-button--rounded",
+    "width": 40,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "스피너",
+    "key": "5851-5215",
+    "story": "components-button--with-spinner",
+    "width": 223,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "버튼 그룹",
+    "key": "5851-5221",
+    "story": "components-button--group",
+    "width": 302,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button",
+    "label": "자식 요소에 스타일 적용",
+    "key": "5851-5232",
+    "story": "components-button--as-child",
+    "width": 57,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "Frame 29",
+    "key": "5843-1530",
+    "story": "components-b-button-group--default",
+    "width": 40,
+    "height": 80,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "크기",
+    "key": "5851-5243",
+    "story": "components-b-button-group--sizes",
+    "width": 229,
+    "height": 188,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "중첩 구성",
+    "key": "5851-5262",
+    "story": "components-b-button-group--nested",
+    "width": 258,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "구분선",
+    "key": "5851-5268",
+    "story": "components-b-button-group--separator",
+    "width": 104,
+    "height": 28,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "분할",
+    "key": "5851-5275",
+    "story": "components-b-button-group--split",
+    "width": 104,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "입력창",
+    "key": "5851-5282",
+    "story": "components-b-button-group--with-input",
+    "width": 226,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "입력 그룹",
+    "key": "5851-5288",
+    "story": "components-b-button-group--with-input-group",
+    "width": 258,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "드롭다운 메뉴",
+    "key": "5851-5294",
+    "story": "components-b-button-group--dropdown",
+    "width": 176,
+    "height": 263,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "선택창",
+    "key": "5851-5312",
+    "story": "components-b-button-group--select",
+    "width": 277,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Button Group",
+    "label": "팝오버",
+    "key": "5851-5320",
+    "story": "components-b-button-group--with-popover",
+    "width": 288,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "기본",
+    "key": "5851-5764",
+    "story": "components-c-calendar--default",
+    "width": 212,
+    "height": 263,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "날짜 범위 달력",
+    "key": "5851-5826",
+    "story": "components-c-calendar--range",
+    "width": 424,
+    "height": 263,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "월과 연도 선택",
+    "key": "5851-5941",
+    "story": "components-c-calendar--month-and-year",
+    "width": 212,
+    "height": 263,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "사전 설정",
+    "key": "5851-6003",
+    "story": "components-c-calendar--presets",
+    "width": 300,
+    "height": 449,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "날짜와 시간 선택",
+    "key": "5851-6065",
+    "story": "components-c-calendar--date-and-time",
+    "width": 220,
+    "height": 425,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "예약된 날짜",
+    "key": "5851-6121",
+    "story": "components-c-calendar--booked",
+    "width": 212,
+    "height": 227,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "사용자 지정 셀 크기",
+    "key": "5851-6168",
+    "story": "components-c-calendar--custom-cell-size",
+    "width": 352,
+    "height": 379,
+    "image": true
+  },
+  {
+    "component": "Calendar",
+    "label": "주차 표시",
+    "key": "5851-6221",
+    "story": "components-c-calendar--week-numbers",
+    "width": 240,
+    "height": 227,
+    "image": true
+  },
+  {
+    "component": "Card",
+    "label": "썸네일 카드 유형",
+    "key": "5843-1742",
+    "story": "components-card--default",
+    "width": 952,
+    "height": 504,
+    "image": true
+  },
+  {
+    "component": "Carousel",
+    "label": "Carousel",
+    "key": "5843-1792",
+    "story": "components-c-carousel--default",
+    "width": 503,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Carousel",
+    "label": "간격",
+    "key": "5851-6293",
+    "story": "components-c-carousel--spacing",
+    "width": 483,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Carousel",
+    "label": "방향",
+    "key": "5851-6310",
+    "story": "components-c-carousel--orientation",
+    "width": 320,
+    "height": 358,
+    "image": true
+  },
+  {
+    "component": "Carousel",
+    "label": "API",
+    "key": "5851-6324",
+    "story": "components-c-carousel--api",
+    "width": 432,
+    "height": 405,
+    "image": true
+  },
+  {
+    "component": "Checkbox",
+    "label": "Checkbox",
+    "key": "5843-2099",
+    "story": "components-checkbox--default",
+    "width": 224,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Checkbox",
+    "label": "설명",
+    "key": "5851-6340",
+    "story": "components-checkbox--description",
+    "width": 288,
+    "height": 65,
+    "image": true
+  },
+  {
+    "component": "Checkbox",
+    "label": "비활성",
+    "key": "5851-6358",
+    "story": "components-checkbox--disabled",
+    "width": 224,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Checkbox",
+    "label": "그룹",
+    "key": "5851-6373",
+    "story": "components-checkbox--group",
+    "width": 320,
+    "height": 184,
+    "image": true
+  },
+  {
+    "component": "Checkbox",
+    "label": "표",
+    "key": "5851-6385",
+    "story": "components-checkbox--with-table",
+    "width": 574,
+    "height": 188,
+    "image": true
+  },
+  {
+    "component": "Collapsible",
+    "label": "Basic",
+    "key": "5843-2227",
+    "story": "components-c-collapsible--expanded",
+    "width": 784,
+    "height": 164,
+    "image": true
+  },
+  {
+    "component": "Collapsible",
+    "label": "설정 패널",
+    "key": "5851-7529",
+    "story": "components-c-collapsible--settings-panel",
+    "width": 656,
+    "height": 174,
+    "image": true
+  },
+  {
+    "component": "Collapsible",
+    "label": "파일 구조",
+    "key": "5851-7551",
+    "story": "components-c-collapsible--file-tree",
+    "width": 176,
+    "height": 554,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "Combobox",
+    "key": "5843-2279",
+    "story": "components-c-combobox--opened",
+    "width": 215,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "여러 항목",
+    "key": "5851-7574",
+    "story": "components-c-combobox--multiple",
+    "width": 320,
+    "height": 189,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "초기화 버튼",
+    "key": "5851-7583",
+    "story": "components-c-combobox--clearable",
+    "width": 216,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "그룹 목록",
+    "key": "5851-7589",
+    "story": "components-c-combobox--grouped",
+    "width": 216,
+    "height": 296,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "사용자 지정 항목",
+    "key": "5851-7595",
+    "story": "components-c-combobox--custom-items",
+    "width": 216,
+    "height": 307,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "오류 상태",
+    "key": "5851-7601",
+    "story": "components-c-combobox--invalid",
+    "width": 216,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "비활성",
+    "key": "5851-7607",
+    "story": "components-c-combobox--disabled",
+    "width": 216,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "자동 강조",
+    "key": "5851-7627",
+    "story": "components-c-combobox--auto-highlight",
+    "width": 216,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "팝업",
+    "key": "5851-7633",
+    "story": "components-c-combobox--popup",
+    "width": 216,
+    "height": 336,
+    "image": true
+  },
+  {
+    "component": "Combobox",
+    "label": "입력 그룹",
+    "key": "5851-7639",
+    "story": "components-c-combobox--input-group",
+    "width": 236,
+    "height": 296,
+    "image": true
+  },
+  {
+    "component": "Command",
+    "label": "Dialog",
+    "key": "5843-2322",
+    "story": "components-c-command--default",
+    "width": 384,
+    "height": 186,
+    "image": true
+  },
+  {
+    "component": "Command",
+    "label": "단축키",
+    "key": "5851-7647",
+    "story": "components-c-command--shortcuts",
+    "width": 384,
+    "height": 186,
+    "image": true
+  },
+  {
+    "component": "Command",
+    "label": "그룹 목록",
+    "key": "5851-7659",
+    "story": "components-c-command--groups",
+    "width": 384,
+    "height": 320,
+    "image": true
+  },
+  {
+    "component": "Command",
+    "label": "스크롤 가능",
+    "key": "5851-7678",
+    "story": "components-c-command--scrollable",
+    "width": 384,
+    "height": 332,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "Context menu",
+    "key": "5843-2371",
+    "story": "components-c-context-menu--default",
+    "width": 144,
+    "height": 95,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "하위 메뉴",
+    "key": "5851-9328",
+    "story": "components-c-context-menu--submenu",
+    "width": 144,
+    "height": 95,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "단축키",
+    "key": "5851-9336",
+    "story": "components-c-context-menu--shortcuts",
+    "width": 144,
+    "height": 161,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "그룹 목록",
+    "key": "5851-9348",
+    "story": "components-c-context-menu--groups",
+    "width": 144,
+    "height": 345,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "아이콘",
+    "key": "5851-9370",
+    "story": "components-c-context-menu--icons",
+    "width": 144,
+    "height": 132,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "체크박스",
+    "key": "5851-9381",
+    "story": "components-c-context-menu--checkboxes",
+    "width": 188,
+    "height": 95,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "라디오 버튼",
+    "key": "5851-9389",
+    "story": "components-c-context-menu--radio",
+    "width": 144,
+    "height": 213,
+    "image": true
+  },
+  {
+    "component": "Context Menu",
+    "label": "위험 동작",
+    "key": "5851-9403",
+    "story": "components-c-context-menu--destructive",
+    "width": 144,
+    "height": 103,
+    "image": true
+  },
+  {
+    "component": "Data Table",
+    "label": "Frame 2",
+    "key": "5843-2835",
+    "story": "components-d-f-data-table--default",
+    "width": 558,
+    "height": 415,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "Group",
+    "key": "5843-2926",
+    "story": "components-d-f-date-picker--opened",
+    "width": 212,
+    "height": 298,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "범위 선택",
+    "key": "5851-9618",
+    "story": "components-d-f-date-picker--range",
+    "width": 424,
+    "height": 335,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "생년월일",
+    "key": "5851-9723",
+    "story": "components-d-f-date-picker--birthday",
+    "width": 212,
+    "height": 299,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "입력창",
+    "key": "5851-9774",
+    "story": "components-d-f-date-picker--input-date",
+    "width": 212,
+    "height": 335,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "시간 선택",
+    "key": "5851-9833",
+    "story": "components-d-f-date-picker--date-and-time",
+    "width": 320,
+    "height": 371,
+    "image": true
+  },
+  {
+    "component": "Date Picker",
+    "label": "자연어 날짜 입력",
+    "key": "5851-9904",
+    "story": "components-d-f-date-picker--natural-language-picker",
+    "width": 320,
+    "height": 371,
+    "image": true
+  },
+  {
+    "component": "Dialog",
+    "label": "Dialog",
+    "key": "5843-3014",
+    "story": "components-d-f-dialog--opened",
+    "width": 448,
+    "height": 213,
+    "image": true
+  },
+  {
+    "component": "Dialog",
+    "label": "닫기 버튼 없는 구성",
+    "key": "5851-9974",
+    "story": "components-d-f-dialog--no-close-button",
+    "width": 384,
+    "height": 103,
+    "image": true
+  },
+  {
+    "component": "Dialog",
+    "label": "고정 푸터",
+    "key": "5851-9979",
+    "story": "components-d-f-dialog--sticky-footer",
+    "width": 448,
+    "height": 517,
+    "image": true
+  },
+  {
+    "component": "Dialog",
+    "label": "스크롤 가능한 콘텐츠",
+    "key": "5851-10005",
+    "story": "components-d-f-dialog--scrollable-content",
+    "width": 448,
+    "height": 443,
+    "image": true
+  },
+  {
+    "component": "Drawer",
+    "label": "Sheet",
+    "key": "5843-3059",
+    "story": "components-d-f-drawer--opened",
+    "width": 384,
+    "height": 822,
+    "image": true
+  },
+  {
+    "component": "Drawer",
+    "label": "위쪽",
+    "key": "5851-10032",
+    "story": "components-d-f-drawer--top",
+    "width": 1502,
+    "height": 262,
+    "image": true
+  },
+  {
+    "component": "Drawer",
+    "label": "아래쪽 · 1",
+    "key": "5851-10043",
+    "story": "components-d-f-drawer--bottom-goal",
+    "width": 1502,
+    "height": 298,
+    "image": true
+  },
+  {
+    "component": "Drawer",
+    "label": "아래쪽 · 2",
+    "key": "5851-10056",
+    "story": "components-d-f-drawer--side-directions",
+    "width": 816,
+    "height": 890,
+    "image": true
+  },
+  {
+    "component": "Drawer",
+    "label": "화면 크기에 따른 다이얼로그",
+    "key": "5851-10088",
+    "story": "components-d-f-drawer--responsive-dialog",
+    "width": 448,
+    "height": 324,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "Frame 30",
+    "key": "5843-3111",
+    "story": "components-d-f-dropdown-menu--open",
+    "width": 904,
+    "height": 342,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "하위 메뉴",
+    "key": "5851-10103",
+    "story": "components-d-f-dropdown-menu--submenu",
+    "width": 250,
+    "height": 204,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "단축키",
+    "key": "5851-10116",
+    "story": "components-d-f-dropdown-menu--shortcuts",
+    "width": 128,
+    "height": 202,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "아이콘",
+    "key": "5851-10127",
+    "story": "components-d-f-dropdown-menu--icons",
+    "width": 128,
+    "height": 176,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "체크박스",
+    "key": "5851-10137",
+    "story": "components-d-f-dropdown-menu--checkboxes",
+    "width": 128,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "아이콘이 있는 체크박스",
+    "key": "5851-10145",
+    "story": "components-d-f-dropdown-menu--checkbox-icons",
+    "width": 192,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "라디오 그룹",
+    "key": "5851-10153",
+    "story": "components-d-f-dropdown-menu--radio-group",
+    "width": 128,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "아이콘이 있는 라디오 버튼",
+    "key": "5851-10161",
+    "story": "components-d-f-dropdown-menu--radio-icons",
+    "width": 192,
+    "height": 165,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "위험 동작",
+    "key": "5851-10169",
+    "story": "components-d-f-dropdown-menu--destructive",
+    "width": 128,
+    "height": 147,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "아바타",
+    "key": "5851-10179",
+    "story": "components-d-f-dropdown-menu--avatar",
+    "width": 128,
+    "height": 168,
+    "image": true
+  },
+  {
+    "component": "Dropdown Menu",
+    "label": "복합 구성 · 1",
+    "key": "5851-10189",
+    "story": "components-d-f-dropdown-menu--complex",
+    "width": 176,
+    "height": 576,
+    "image": true
+  },
+  {
+    "component": "Empty",
+    "label": "Outline",
+    "key": "5843-3160",
+    "story": "components-d-f-empty--default",
+    "width": 558,
+    "height": 216,
+    "image": true
+  },
+  {
+    "component": "Empty",
+    "label": "배경",
+    "key": "5851-11355",
+    "story": "components-d-f-empty--background",
+    "width": 638,
+    "height": 384,
+    "image": true
+  },
+  {
+    "component": "Empty",
+    "label": "아바타",
+    "key": "5851-11367",
+    "story": "components-d-f-empty--with-avatar",
+    "width": 638,
+    "height": 229,
+    "image": true
+  },
+  {
+    "component": "Empty",
+    "label": "아바타 그룹",
+    "key": "5851-11379",
+    "story": "components-d-f-empty--with-avatar-group",
+    "width": 638,
+    "height": 229,
+    "image": true
+  },
+  {
+    "component": "Empty",
+    "label": "입력 그룹",
+    "key": "5851-11391",
+    "story": "components-d-f-empty--with-input-group",
+    "width": 638,
+    "height": 229,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "Field group",
+    "key": "5843-3209",
+    "story": "components-d-f-field--default",
+    "width": 320,
+    "height": 216,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "여러 줄 입력창",
+    "key": "5851-11406",
+    "story": "components-d-f-field--with-textarea",
+    "width": 320,
+    "height": 122,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "선택창",
+    "key": "5851-11413",
+    "story": "components-d-f-field--with-select",
+    "width": 320,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "슬라이더",
+    "key": "5851-11420",
+    "story": "components-d-f-field--with-slider",
+    "width": 320,
+    "height": 70,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "입력 필드 묶음",
+    "key": "5851-11430",
+    "story": "components-d-f-field--fieldset",
+    "width": 384,
+    "height": 224,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "체크박스",
+    "key": "5851-11448",
+    "story": "components-d-f-field--with-checkbox",
+    "width": 320,
+    "height": 326,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "라디오 버튼",
+    "key": "5851-11464",
+    "story": "components-d-f-field--with-radio",
+    "width": 320,
+    "height": 151,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "스위치",
+    "key": "5851-11475",
+    "story": "components-d-f-field--with-switch",
+    "width": 211,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "선택 카드",
+    "key": "5851-11481",
+    "story": "components-d-f-field--choice-card",
+    "width": 320,
+    "height": 203,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "입력 필드 그룹",
+    "key": "5851-11499",
+    "story": "components-d-f-field--field-group",
+    "width": 320,
+    "height": 308,
+    "image": true
+  },
+  {
+    "component": "Field",
+    "label": "반응형 레이아웃",
+    "key": "5851-11517",
+    "story": "components-d-f-field--responsive-layout",
+    "width": 512,
+    "height": 192,
+    "image": true
+  },
+  {
+    "component": "Header",
+    "label": "Header",
+    "key": "5843-3813",
+    "story": "components-h-i-header--default",
+    "width": 375,
+    "height": 48,
+    "image": true
+  },
+  {
+    "component": "Header",
+    "label": "헤더 · 사용 예시",
+    "key": "5851-11876",
+    "story": "components-h-i-header--types",
+    "width": 375,
+    "height": 368,
+    "image": true
+  },
+  {
+    "component": "Hover Card",
+    "label": "Hover card",
+    "key": "5843-3910",
+    "story": "components-h-i-hover-card--open",
+    "width": 272,
+    "height": 153,
+    "image": true
+  },
+  {
+    "component": "Hover Card",
+    "label": "열리는 방향",
+    "key": "5851-11888",
+    "story": "components-h-i-hover-card--sides",
+    "width": 661,
+    "height": 310,
+    "image": true
+  },
+  {
+    "component": "Icon Button",
+    "label": "Icon Button",
+    "key": "5843-3999",
+    "story": "components-h-i-icon-button--default",
+    "width": 40,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Icon Button",
+    "label": "크기",
+    "key": "5851-11906",
+    "story": "components-h-i-icon-button--sizes",
+    "width": 526,
+    "height": 48,
+    "image": true
+  },
+  {
+    "component": "Icon Button",
+    "label": "아이콘",
+    "key": "5851-11921",
+    "story": "components-h-i-icon-button--icon",
+    "width": 40,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Icon Button",
+    "label": "둥근 모서리",
+    "key": "5851-11927",
+    "story": "components-h-i-icon-button--rounded",
+    "width": 40,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Indicator",
+    "label": "Indicator · Examples",
+    "key": "5843-4099",
+    "story": "components-h-i-indicator--default",
+    "width": 294,
+    "height": 68,
+    "image": true
+  },
+  {
+    "component": "Info Menu",
+    "label": "Info Menu",
+    "key": "5843-4144",
+    "story": "components-h-i-info-menu--default",
+    "width": 335,
+    "height": 104,
+    "image": true
+  },
+  {
+    "component": "Info Menu",
+    "label": "정보 메뉴 · 적용 예시",
+    "key": "5851-11935",
+    "story": "components-h-i-info-menu--default",
+    "width": 335,
+    "height": 104,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "Field에 배치",
+    "key": "5836-13052",
+    "story": "components-input--default",
+    "width": 904,
+    "height": 190,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "기본",
+    "key": "5851-12248",
+    "story": "components-input--basic",
+    "width": 320,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "입력 필드 그룹",
+    "key": "5851-12258",
+    "story": "components-input--field-group",
+    "width": 320,
+    "height": 247,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "비활성",
+    "key": "5851-12272",
+    "story": "components-input--disabled",
+    "width": 320,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "오류 상태",
+    "key": "5851-12279",
+    "story": "components-input--invalid",
+    "width": 320,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "파일",
+    "key": "5851-12286",
+    "story": "components-input--file",
+    "width": 320,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "인라인 배치",
+    "key": "5851-12293",
+    "story": "components-input--inline",
+    "width": 395,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "그리드",
+    "key": "5851-12299",
+    "story": "components-input--grid",
+    "width": 384,
+    "height": 69,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "필수",
+    "key": "5851-12309",
+    "story": "components-input--required",
+    "width": 320,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "배지",
+    "key": "5851-12316",
+    "story": "components-input--with-badge",
+    "width": 320,
+    "height": 70,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "입력 그룹",
+    "key": "5851-12322",
+    "story": "components-input--with-input-group",
+    "width": 278,
+    "height": 69,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "버튼 그룹",
+    "key": "5851-12328",
+    "story": "components-input--with-button-group",
+    "width": 320,
+    "height": 69,
+    "image": true
+  },
+  {
+    "component": "Input",
+    "label": "폼",
+    "key": "5851-12336",
+    "story": "components-input--form",
+    "width": 384,
+    "height": 425,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "Group",
+    "key": "5843-4313",
+    "story": "components-h-i-input-group--default",
+    "width": 384,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "인라인 끝",
+    "key": "5851-12362",
+    "story": "components-h-i-input-group--inline-end",
+    "width": 384,
+    "height": 98,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "블록 시작 · 1",
+    "key": "5851-12369",
+    "story": "components-h-i-input-group--block-start",
+    "width": 382,
+    "height": 126,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "블록 시작 · 2",
+    "key": "5851-12378",
+    "story": "components-h-i-input-group--block-start-textarea",
+    "width": 382,
+    "height": 160,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "블록 끝 · 1",
+    "key": "5851-12387",
+    "story": "components-h-i-input-group--block-end",
+    "width": 382,
+    "height": 126,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "블록 끝 · 2",
+    "key": "5851-12396",
+    "story": "components-h-i-input-group--block-end-textarea",
+    "width": 382,
+    "height": 160,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "아이콘",
+    "key": "5851-12405",
+    "story": "components-h-i-input-group--icon",
+    "width": 384,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "텍스트",
+    "key": "5851-12413",
+    "story": "components-h-i-input-group--text",
+    "width": 382,
+    "height": 294,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "버튼",
+    "key": "5851-12423",
+    "story": "components-h-i-input-group--button-addon",
+    "width": 384,
+    "height": 168,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "키보드 단축키",
+    "key": "5851-12430",
+    "story": "components-h-i-input-group--keyboard-shortcut",
+    "width": 384,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "드롭다운",
+    "key": "5851-12461",
+    "story": "components-h-i-input-group--dropdown",
+    "width": 384,
+    "height": 104,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "스피너",
+    "key": "5851-12467",
+    "story": "components-h-i-input-group--with-spinner",
+    "width": 384,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "여러 줄 입력창",
+    "key": "5851-12475",
+    "story": "components-h-i-input-group--textarea",
+    "width": 446,
+    "height": 287,
+    "image": true
+  },
+  {
+    "component": "Input Group",
+    "label": "사용자 지정 입력창",
+    "key": "5851-12482",
+    "story": "components-h-i-input-group--custom-input",
+    "width": 382,
+    "height": 110,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "Input OTP",
+    "key": "5843-4357",
+    "story": "components-h-i-input-otp--default",
+    "width": 296,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "비활성",
+    "key": "5851-12490",
+    "story": "components-h-i-input-otp--disabled",
+    "width": 256,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "외부 상태로 제어",
+    "key": "5851-12503",
+    "story": "components-h-i-input-otp--controlled",
+    "width": 216,
+    "height": 65,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "오류 상태",
+    "key": "5851-12517",
+    "story": "components-h-i-input-otp--invalid",
+    "width": 296,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "숫자 네 자리",
+    "key": "5851-12532",
+    "story": "components-h-i-input-otp--single-group",
+    "width": 144,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "영문 및 숫자",
+    "key": "5851-12540",
+    "story": "components-h-i-input-otp--alphanumeric",
+    "width": 256,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Input OTP",
+    "label": "폼",
+    "key": "5851-12553",
+    "story": "components-h-i-input-otp--form",
+    "width": 336,
+    "height": 333,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "Flex",
+    "key": "5843-4487",
+    "story": "components-h-i-item--default",
+    "width": 511,
+    "height": 247,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "크기",
+    "key": "5851-12576",
+    "story": "components-h-i-item--sizes",
+    "width": 448,
+    "height": 225,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "아이콘",
+    "key": "5851-12583",
+    "story": "components-h-i-item--icon",
+    "width": 512,
+    "height": 66,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "아바타",
+    "key": "5851-12605",
+    "story": "components-h-i-item--with-avatar",
+    "width": 512,
+    "height": 149,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "이미지",
+    "key": "5851-12611",
+    "story": "components-h-i-item--image-media",
+    "width": 448,
+    "height": 231,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "그룹",
+    "key": "5851-12618",
+    "story": "components-h-i-item--group",
+    "width": 384,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "헤더",
+    "key": "5851-12625",
+    "story": "components-h-i-item--header",
+    "width": 558,
+    "height": 247,
+    "image": true
+  },
+  {
+    "component": "Item",
+    "label": "링크",
+    "key": "5851-12632",
+    "story": "components-h-i-item--link",
+    "width": 448,
+    "height": 150,
+    "image": true
+  },
+  {
+    "component": "Kbd",
+    "label": "Kbd group",
+    "key": "5843-4638",
+    "story": "components-k-n-kbd--default",
+    "width": 308,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Kbd",
+    "label": "버튼",
+    "key": "5851-13730",
+    "story": "components-k-n-kbd--with-button",
+    "width": 92,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Kbd",
+    "label": "툴팁",
+    "key": "5851-13741",
+    "story": "components-k-n-kbd--with-tooltip",
+    "width": 105,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Kbd",
+    "label": "입력 그룹",
+    "key": "5851-13749",
+    "story": "components-k-n-kbd--with-input-group",
+    "width": 308,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Label",
+    "label": "Field set",
+    "key": "5843-4729",
+    "story": "components-k-n-label--default",
+    "width": 448,
+    "height": 647,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "Group",
+    "key": "5843-4807",
+    "story": "components-k-n-marker--default",
+    "width": 384,
+    "height": 135,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "상태",
+    "key": "5851-13782",
+    "story": "components-k-n-marker--status",
+    "width": 384,
+    "height": 74,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "반짝임 효과",
+    "key": "5851-13788",
+    "story": "components-k-n-marker--shimmer",
+    "width": 384,
+    "height": 74,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "구분선",
+    "key": "5851-13794",
+    "story": "components-k-n-marker--separator",
+    "width": 384,
+    "height": 127,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "테두리",
+    "key": "5851-13801",
+    "story": "components-k-n-marker--border",
+    "width": 384,
+    "height": 111,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "아이콘 포함",
+    "key": "5851-13808",
+    "story": "components-k-n-marker--with-icon",
+    "width": 384,
+    "height": 151,
+    "image": true
+  },
+  {
+    "component": "Marker",
+    "label": "링크와 버튼",
+    "key": "5851-13815",
+    "story": "components-k-n-marker--links-and-buttons",
+    "width": 384,
+    "height": 74,
+    "image": true
+  },
+  {
+    "component": "Menubar",
+    "label": "Menubar",
+    "key": "5843-4851",
+    "story": "components-k-n-menubar--open",
+    "width": 288,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Menubar",
+    "label": "라디오 버튼",
+    "key": "5851-13823",
+    "story": "components-k-n-menubar--radio",
+    "width": 288,
+    "height": 197,
+    "image": true
+  },
+  {
+    "component": "Menubar",
+    "label": "하위 메뉴",
+    "key": "5851-13834",
+    "story": "components-k-n-menubar--submenu",
+    "width": 288,
+    "height": 110,
+    "image": true
+  },
+  {
+    "component": "Menubar",
+    "label": "아이콘 포함",
+    "key": "5851-13845",
+    "story": "components-k-n-menubar--with-icons",
+    "width": 288,
+    "height": 139,
+    "image": true
+  },
+  {
+    "component": "Message",
+    "label": "Frame 25",
+    "key": "5843-4899",
+    "story": "components-k-n-message--default",
+    "width": 904,
+    "height": 372,
+    "image": true
+  },
+  {
+    "component": "Message",
+    "label": "그룹",
+    "key": "5851-13858",
+    "story": "components-k-n-message--group",
+    "width": 356,
+    "height": 111,
+    "image": true
+  },
+  {
+    "component": "Message",
+    "label": "헤더와 푸터",
+    "key": "5851-13866",
+    "story": "components-k-n-message--header-and-footer",
+    "width": 356,
+    "height": 189,
+    "image": true
+  },
+  {
+    "component": "Message",
+    "label": "동작 목록",
+    "key": "5851-13876",
+    "story": "components-k-n-message--actions",
+    "width": 356,
+    "height": 219,
+    "image": true
+  },
+  {
+    "component": "Message",
+    "label": "첨부 파일",
+    "key": "5851-13886",
+    "story": "components-k-n-message--with-attachment",
+    "width": 356,
+    "height": 427,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "Card",
+    "key": "5843-4952",
+    "story": "components-k-n-message-scroller--default",
+    "width": 384,
+    "height": 566,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 1",
+    "key": "5851-14258",
+    "story": "components-k-n-message-scroller--group-chat",
+    "width": 384,
+    "height": 535,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 2",
+    "key": "5851-14278",
+    "story": "components-k-n-message-scroller--keep-reading",
+    "width": 384,
+    "height": 592,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 3",
+    "key": "5851-14305",
+    "story": "components-k-n-message-scroller--streaming",
+    "width": 384,
+    "height": 573,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 4",
+    "key": "5851-14330",
+    "story": "components-k-n-message-scroller--open-position",
+    "width": 384,
+    "height": 485,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 5",
+    "key": "5851-14353",
+    "story": "components-k-n-message-scroller--load-history",
+    "width": 384,
+    "height": 505,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 6",
+    "key": "5851-14377",
+    "story": "components-k-n-message-scroller--animation",
+    "width": 384,
+    "height": 511,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 7",
+    "key": "5851-14406",
+    "story": "components-k-n-message-scroller--commands",
+    "width": 384,
+    "height": 428,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 8",
+    "key": "5851-14435",
+    "story": "components-k-n-message-scroller--table-of-contents",
+    "width": 428,
+    "height": 428,
+    "image": true
+  },
+  {
+    "component": "Message Scroller",
+    "label": "기본 예시 · 9",
+    "key": "5851-14470",
+    "story": "components-k-n-message-scroller--scroll-state",
+    "width": 384,
+    "height": 490,
+    "image": true
+  },
+  {
+    "component": "Native Select",
+    "label": "Native Select",
+    "key": "5843-5065",
+    "story": "components-k-n-native-select--default",
+    "width": 188,
+    "height": 438,
+    "image": true
+  },
+  {
+    "component": "Native Select",
+    "label": "비활성",
+    "key": "5851-14508",
+    "story": "components-k-n-native-select--disabled",
+    "width": 106,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Native Select",
+    "label": "오류 상태",
+    "key": "5851-14516",
+    "story": "components-k-n-native-select--invalid",
+    "width": 114,
+    "height": 168,
+    "image": true
+  },
+  {
+    "component": "Navigation Menu",
+    "label": "Navigation Menu · Focus 검토",
+    "key": "5843-5159",
+    "story": "components-k-n-navigation-menu--default",
+    "width": 148,
+    "height": 234,
+    "image": true
+  },
+  {
+    "component": "Navigation Menu",
+    "label": "기본 예시",
+    "key": "5851-14528",
+    "story": "components-k-n-navigation-menu--dropdown",
+    "width": 392,
+    "height": 228,
+    "image": false
+  },
+  {
+    "component": "Pagination",
+    "label": "Pagination content",
+    "key": "5843-5587",
+    "story": "components-p-r-pagination--default",
+    "width": 168,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Pagination",
+    "label": "아이콘만 표시",
+    "key": "5851-14952",
+    "story": "components-p-r-pagination--icons-only",
+    "width": 346,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Popover",
+    "label": "트리거에 붙는 선택 패널",
+    "key": "5843-5631",
+    "story": "components-p-r-popover--open",
+    "width": 904,
+    "height": 304,
+    "image": true
+  },
+  {
+    "component": "Popover",
+    "label": "기본 예시",
+    "key": "5851-14964",
+    "story": "components-p-r-popover--default",
+    "width": 288,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Popover",
+    "label": "정렬",
+    "key": "5851-14972",
+    "story": "components-p-r-popover--align",
+    "width": 512,
+    "height": 81,
+    "image": true
+  },
+  {
+    "component": "Product Display",
+    "label": "리스트형",
+    "key": "5843-5738",
+    "story": "components-p-r-product-display--default",
+    "width": 904,
+    "height": 224,
+    "image": true
+  },
+  {
+    "component": "Product Display",
+    "label": "유형 · 강조 카드",
+    "key": "5851-14987",
+    "story": "components-p-r-product-display--hero",
+    "width": 363,
+    "height": 281,
+    "image": true
+  },
+  {
+    "component": "Product Display",
+    "label": "유형 · 기본 그리드",
+    "key": "5851-15000",
+    "story": "components-p-r-product-display--grid",
+    "width": 167,
+    "height": 262,
+    "image": true
+  },
+  {
+    "component": "Progress",
+    "label": "Group",
+    "key": "5843-5791",
+    "story": "components-p-r-progress--default",
+    "width": 384,
+    "height": 45,
+    "image": true
+  },
+  {
+    "component": "Progress",
+    "label": "외부 상태로 제어",
+    "key": "5851-15015",
+    "story": "components-p-r-progress--controlled",
+    "width": 384,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Promotion",
+    "label": "이벤트 안내",
+    "key": "5843-5835",
+    "story": "components-p-r-promotion--default",
+    "width": 952,
+    "height": 202,
+    "image": true
+  },
+  {
+    "component": "Promotion",
+    "label": "상품 안내",
+    "key": "5843-5843",
+    "story": "components-p-r-promotion--product",
+    "width": 952,
+    "height": 527,
+    "image": true
+  },
+  {
+    "component": "Promotion",
+    "label": "고객지원 안내",
+    "key": "5843-5862",
+    "story": "components-p-r-promotion--support",
+    "width": 952,
+    "height": 270,
+    "image": true
+  },
+  {
+    "component": "Promotion",
+    "label": "제공 혜택",
+    "key": "5843-5882",
+    "story": "components-p-r-promotion--benefit",
+    "width": 952,
+    "height": 472,
+    "image": true
+  },
+  {
+    "component": "Promotion",
+    "label": "룰렛 이벤트",
+    "key": "5843-5896",
+    "story": "components-p-r-promotion--roulette",
+    "width": 952,
+    "height": 410,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "Questionnaire",
+    "key": "5843-5999",
+    "story": "components-p-r-questionnaire--default",
+    "width": 446,
+    "height": 317,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "자유 서술형 답변",
+    "key": "5851-15077",
+    "story": "components-p-r-questionnaire--freeform-answer",
+    "width": 446,
+    "height": 313,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "명시적 건너뛰기",
+    "key": "5851-15094",
+    "story": "components-p-r-questionnaire--explicit-skip",
+    "width": 446,
+    "height": 299,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "단축키",
+    "key": "5851-15112",
+    "story": "components-p-r-questionnaire--shortcuts",
+    "width": 446,
+    "height": 385,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "사용자 지정 검증",
+    "key": "5851-15130",
+    "story": "components-p-r-questionnaire--custom-validation",
+    "width": 448,
+    "height": 259,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "외부 상태로 제어",
+    "key": "5851-15150",
+    "story": "components-p-r-questionnaire--controlled",
+    "width": 446,
+    "height": 400,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "다시 시작",
+    "key": "5851-15171",
+    "story": "components-p-r-questionnaire--resume",
+    "width": 446,
+    "height": 299,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "조건부 항목",
+    "key": "5851-15192",
+    "story": "components-p-r-questionnaire--conditional-items",
+    "width": 446,
+    "height": 247,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "탐색 상태",
+    "key": "5851-15209",
+    "story": "components-p-r-questionnaire--navigation-state",
+    "width": 446,
+    "height": 299,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "사용자 지정 진행률",
+    "key": "5851-15227",
+    "story": "components-p-r-questionnaire--custom-progress",
+    "width": 448,
+    "height": 292,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "항목 애니메이션",
+    "key": "5851-15248",
+    "story": "components-p-r-questionnaire--animated-items",
+    "width": 446,
+    "height": 299,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "카드",
+    "key": "5851-15266",
+    "story": "components-p-r-questionnaire--card",
+    "width": 448,
+    "height": 311,
+    "image": true
+  },
+  {
+    "component": "Questionnaire",
+    "label": "다이얼로그",
+    "key": "5851-15287",
+    "story": "components-p-r-questionnaire--with-dialog",
+    "width": 384,
+    "height": 368,
+    "image": true
+  },
+  {
+    "component": "Radio Group",
+    "label": "RadioGroup",
+    "key": "5843-6138",
+    "story": "components-p-r-radio-group--default",
+    "width": 264,
+    "height": 148,
+    "image": true
+  },
+  {
+    "component": "Radio Group",
+    "label": "선택 카드",
+    "key": "5851-15311",
+    "story": "components-p-r-radio-group--choice-card",
+    "width": 382,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Radio Group",
+    "label": "입력 필드 묶음",
+    "key": "5851-15321",
+    "story": "components-p-r-radio-group--fieldset",
+    "width": 320,
+    "height": 151,
+    "image": true
+  },
+  {
+    "component": "Radio Group",
+    "label": "비활성",
+    "key": "5851-15334",
+    "story": "components-p-r-radio-group--disabled",
+    "width": 90,
+    "height": 87,
+    "image": true
+  },
+  {
+    "component": "Radio Group",
+    "label": "오류 상태",
+    "key": "5851-15341",
+    "story": "components-p-r-radio-group--invalid",
+    "width": 320,
+    "height": 172,
+    "image": true
+  },
+  {
+    "component": "Personalization",
+    "label": "홈 적용 예시 1",
+    "key": "6166-15115",
+    "story": "components-p-r-personalization--card-states",
+    "width": 872,
+    "height": 413,
+    "image": true
+  },
+  {
+    "component": "Personalization",
+    "label": "홈 적용 예시 2",
+    "key": "6166-15232",
+    "story": "components-p-r-personalization--journey-states",
+    "width": 872,
+    "height": 571,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "모바일 메인",
+    "key": "5843-6401",
+    "story": "components-s-sales-channel-header--default",
+    "width": 904,
+    "height": 142,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "PC 메인 · 실제 크기 · 좌측 일부",
+    "key": "5843-6416",
+    "story": "components-s-sales-channel-header--desktop",
+    "width": 904,
+    "height": 174,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "PC · 메인",
+    "key": "5851-15781",
+    "story": "components-s-sales-channel-header--desktop-main",
+    "width": 1919,
+    "height": 80,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "PC · 회원",
+    "key": "5851-15820",
+    "story": "components-s-sales-channel-header--desktop-member",
+    "width": 1919,
+    "height": 80,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "모바일 · 회원",
+    "key": "5851-15880",
+    "story": "components-s-sales-channel-header--member",
+    "width": 375,
+    "height": 48,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "모바일 · 하위 화면",
+    "key": "5851-15895",
+    "story": "components-s-sales-channel-header--sub",
+    "width": 375,
+    "height": 49,
+    "image": true
+  },
+  {
+    "component": "Sales Channel Header",
+    "label": "모바일 · 결제",
+    "key": "5851-15912",
+    "story": "components-s-sales-channel-header--checkout",
+    "width": 375,
+    "height": 49,
+    "image": true
+  },
+  {
+    "component": "Scroll Area",
+    "label": "Scroll area viewport",
+    "key": "5843-6515",
+    "story": "components-s-scroll-area--default",
+    "width": 382,
+    "height": 258,
+    "image": true
+  },
+  {
+    "component": "Select",
+    "label": "Field group",
+    "key": "5843-6579",
+    "story": "components-s-select--default",
+    "width": 320,
+    "height": 212,
+    "image": true
+  },
+  {
+    "component": "Select",
+    "label": "그룹 목록",
+    "key": "5851-15924",
+    "story": "components-s-select--groups",
+    "width": 192,
+    "height": 232,
+    "image": true
+  },
+  {
+    "component": "Select",
+    "label": "스크롤 가능",
+    "key": "5851-15930",
+    "story": "components-s-select--scrollable",
+    "width": 256,
+    "height": 252,
+    "image": true
+  },
+  {
+    "component": "Select",
+    "label": "비활성",
+    "key": "5851-15936",
+    "story": "components-s-select--disabled",
+    "width": 192,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Select",
+    "label": "오류 상태",
+    "key": "5851-15946",
+    "story": "components-s-select--invalid",
+    "width": 192,
+    "height": 92,
+    "image": true
+  },
+  {
+    "component": "Separator",
+    "label": "Seperator",
+    "key": "5843-6628",
+    "story": "components-s-separator--default",
+    "width": 168,
+    "height": 20,
+    "image": true
+  },
+  {
+    "component": "Separator",
+    "label": "메뉴",
+    "key": "5851-15957",
+    "story": "components-s-separator--menu",
+    "width": 365,
+    "height": 43,
+    "image": true
+  },
+  {
+    "component": "Separator",
+    "label": "목록",
+    "key": "5851-15978",
+    "story": "components-s-separator--list",
+    "width": 384,
+    "height": 97,
+    "image": true
+  },
+  {
+    "component": "Service Menu",
+    "label": "공항라운지",
+    "key": "5843-6675",
+    "story": "components-s-service-menu--lounge",
+    "width": 904,
+    "height": 176,
+    "image": true
+  },
+  {
+    "component": "Service Menu",
+    "label": "공항다이닝",
+    "key": "5843-6688",
+    "story": "components-s-service-menu--dining",
+    "width": 904,
+    "height": 176,
+    "image": true
+  },
+  {
+    "component": "Service Menu",
+    "label": "더라운지 eSIM",
+    "key": "5843-6696",
+    "story": "components-s-service-menu--esim",
+    "width": 904,
+    "height": 176,
+    "image": true
+  },
+  {
+    "component": "Service Menu",
+    "label": "서비스 메뉴 · 1페이지",
+    "key": "5851-16001",
+    "story": "components-s-service-menu--first-page",
+    "width": 375,
+    "height": 238,
+    "image": true
+  },
+  {
+    "component": "Service Menu",
+    "label": "서비스 메뉴 · 2페이지",
+    "key": "5851-16142",
+    "story": "components-s-service-menu--second-page",
+    "width": 375,
+    "height": 238,
+    "image": true
+  },
+  {
+    "component": "Sheet",
+    "label": "Sheet",
+    "key": "5843-6801",
+    "story": "components-s-sheet--opened",
+    "width": 384,
+    "height": 883,
+    "image": true
+  },
+  {
+    "component": "Sheet",
+    "label": "기본 예시",
+    "key": "5851-16434",
+    "story": "components-s-sheet--default",
+    "width": 1502,
+    "height": 421,
+    "image": true
+  },
+  {
+    "component": "Sheet",
+    "label": "닫기 버튼 없는 구성",
+    "key": "5851-16447",
+    "story": "components-s-sheet--no-close-button",
+    "width": 384,
+    "height": 818,
+    "image": true
+  },
+  {
+    "component": "Sidebar",
+    "label": "Sidebar",
+    "key": "5843-6851",
+    "story": "components-s-sidebar--both-states",
+    "width": 332,
+    "height": 608,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "Skeleton",
+    "key": "5843-6954",
+    "story": "components-s-skeleton--default",
+    "width": 206,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "카드",
+    "key": "5851-16455",
+    "story": "components-s-skeleton--card",
+    "width": 320,
+    "height": 278,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "텍스트",
+    "key": "5851-16464",
+    "story": "components-s-skeleton--text",
+    "width": 320,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "폼",
+    "key": "5851-16471",
+    "story": "components-s-skeleton--form",
+    "width": 320,
+    "height": 208,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "표 · 1",
+    "key": "5851-16482",
+    "story": "components-s-skeleton--table",
+    "width": 384,
+    "height": 112,
+    "image": true
+  },
+  {
+    "component": "Skeleton",
+    "label": "표 · 2",
+    "key": "5851-16506",
+    "story": "components-s-skeleton--table-row",
+    "width": 306,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Slider",
+    "label": "Slider",
+    "key": "5843-6999",
+    "story": "components-s-slider--default",
+    "width": 320,
+    "height": 12,
+    "image": true
+  },
+  {
+    "component": "Slider",
+    "label": "여러 조절점",
+    "key": "5851-16517",
+    "story": "components-s-slider--multiple-thumbs",
+    "width": 320,
+    "height": 12,
+    "image": true
+  },
+  {
+    "component": "Slider",
+    "label": "세로 배치",
+    "key": "5851-16526",
+    "story": "components-s-slider--vertical",
+    "width": 40,
+    "height": 160,
+    "image": true
+  },
+  {
+    "component": "Slider",
+    "label": "외부 상태로 제어",
+    "key": "5851-16538",
+    "story": "components-s-slider--controlled",
+    "width": 320,
+    "height": 45,
+    "image": true
+  },
+  {
+    "component": "Slider",
+    "label": "비활성",
+    "key": "5851-16550",
+    "story": "components-s-slider--disabled",
+    "width": 320,
+    "height": 12,
+    "image": true
+  },
+  {
+    "component": "Social Login Button",
+    "label": "제공자별 로그인",
+    "key": "5843-7042",
+    "story": "components-s-social-login-button--default",
+    "width": 904,
+    "height": 310,
+    "image": true
+  },
+  {
+    "component": "Social Login Button",
+    "label": "소셜 로그인 버튼 · 최근 로그인 검토",
+    "key": "5851-16559",
+    "story": "components-s-social-login-button--recent",
+    "width": 295,
+    "height": 216,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "Spinner",
+    "key": "5843-7134",
+    "story": "components-s-spinner--default",
+    "width": 12,
+    "height": 12,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "크기",
+    "key": "5851-16688",
+    "story": "components-s-spinner--sizes",
+    "width": 144,
+    "height": 24,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "버튼",
+    "key": "5851-16696",
+    "story": "components-s-spinner--in-button",
+    "width": 132,
+    "height": 140,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "배지",
+    "key": "5851-16703",
+    "story": "components-s-spinner--with-badge",
+    "width": 284,
+    "height": 22,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "입력 그룹 · 1",
+    "key": "5851-16710",
+    "story": "components-s-spinner--input-loading",
+    "width": 448,
+    "height": 40,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "입력 그룹 · 2",
+    "key": "5851-16730",
+    "story": "components-s-spinner--input-validation",
+    "width": 448,
+    "height": 102,
+    "image": true
+  },
+  {
+    "component": "Spinner",
+    "label": "빈 상태",
+    "key": "5851-16736",
+    "story": "components-s-spinner--empty-state",
+    "width": 384,
+    "height": 216,
+    "image": true
+  },
+  {
+    "component": "Switch",
+    "label": "Group",
+    "key": "5843-7215",
+    "story": "components-s-switch--default",
+    "width": 384,
+    "height": 65,
+    "image": true
+  },
+  {
+    "component": "Switch",
+    "label": "선택 카드",
+    "key": "5851-16750",
+    "story": "components-s-switch--choice-card",
+    "width": 404,
+    "height": 190,
+    "image": true
+  },
+  {
+    "component": "Switch",
+    "label": "비활성",
+    "key": "5851-16764",
+    "story": "components-s-switch--disabled",
+    "width": 96,
+    "height": 21,
+    "image": true
+  },
+  {
+    "component": "Switch",
+    "label": "오류 상태 · 1",
+    "key": "5851-16771",
+    "story": "components-s-switch--invalid",
+    "width": 384,
+    "height": 44,
+    "image": true
+  },
+  {
+    "component": "Switch",
+    "label": "오류 상태 · 2",
+    "key": "5851-16779",
+    "story": "components-s-switch--invalid-sizes",
+    "width": 86,
+    "height": 62,
+    "image": true
+  },
+  {
+    "component": "Table",
+    "label": "Table",
+    "key": "5843-7502",
+    "story": "components-t-table--default",
+    "width": 558,
+    "height": 224,
+    "image": true
+  },
+  {
+    "component": "Table",
+    "label": "동작 목록",
+    "key": "5851-16914",
+    "story": "components-t-table--actions",
+    "width": 558,
+    "height": 151,
+    "image": true
+  },
+  {
+    "component": "Tabs",
+    "label": "탭과 콘텐츠 영역",
+    "key": "5836-13256",
+    "story": "components-t-tabs--default",
+    "width": 904,
+    "height": 132,
+    "image": true
+  },
+  {
+    "component": "Tabs",
+    "label": "세로 배치",
+    "key": "5851-16936",
+    "story": "components-t-tabs--vertical",
+    "width": 105,
+    "height": 126,
+    "image": true
+  },
+  {
+    "component": "Tabs",
+    "label": "비활성",
+    "key": "5851-16943",
+    "story": "components-t-tabs--disabled",
+    "width": 140,
+    "height": 46,
+    "image": true
+  },
+  {
+    "component": "Tabs",
+    "label": "아이콘",
+    "key": "5851-16949",
+    "story": "components-t-tabs--icons",
+    "width": 176,
+    "height": 46,
+    "image": true
+  },
+  {
+    "component": "Textarea",
+    "label": "Group",
+    "key": "5843-7625",
+    "story": "components-textarea--default",
+    "width": 320,
+    "height": 122,
+    "image": true
+  },
+  {
+    "component": "Textarea",
+    "label": "비활성",
+    "key": "5851-16957",
+    "story": "components-textarea--disabled",
+    "width": 320,
+    "height": 93,
+    "image": true
+  },
+  {
+    "component": "Textarea",
+    "label": "오류 상태",
+    "key": "5851-16963",
+    "story": "components-textarea--invalid",
+    "width": 320,
+    "height": 122,
+    "image": true
+  },
+  {
+    "component": "Textarea",
+    "label": "버튼",
+    "key": "5851-16970",
+    "story": "components-textarea--with-button",
+    "width": 320,
+    "height": 112,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "Toast",
+    "key": "5843-7669",
+    "story": "components-t-toast--default",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "성공",
+    "key": "5851-16978",
+    "story": "components-t-toast--success",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "안내",
+    "key": "5851-16992",
+    "story": "components-t-toast--info",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "경고",
+    "key": "5851-17006",
+    "story": "components-t-toast--warning",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "오류",
+    "key": "5851-17020",
+    "story": "components-t-toast--error-status",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toast",
+    "label": "비동기 처리",
+    "key": "5851-17034",
+    "story": "components-t-toast--promise-result",
+    "width": 382,
+    "height": 64,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "단일 토글",
+    "key": "5843-7717",
+    "story": "components-t-toggle-toggle-group--default",
+    "width": 904,
+    "height": 126,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "옵션 묶음",
+    "key": "5843-7723",
+    "story": "components-t-toggle-toggle-group--grouped",
+    "width": 904,
+    "height": 126,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "텍스트 포함",
+    "key": "5851-17183",
+    "story": "components-t-toggle-toggle-group--with-text",
+    "width": 89,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "크기 · 1",
+    "key": "5851-17192",
+    "story": "components-t-toggle-toggle-group--sizes",
+    "width": 189,
+    "height": 36,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "비활성 · 1",
+    "key": "5851-17199",
+    "story": "components-t-toggle-toggle-group--disabled",
+    "width": 160,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "오른쪽 아이콘이 있는 토글",
+    "key": "5851-17205",
+    "story": "components-t-toggle-toggle-group--disabled-bookmark",
+    "width": 116,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "크기 · 2",
+    "key": "5851-17214",
+    "story": "components-t-toggle-toggle-group--group-sizes",
+    "width": 211,
+    "height": 76,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "간격",
+    "key": "5851-17228",
+    "story": "components-t-toggle-toggle-group--spacing",
+    "width": 216,
+    "height": 28,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "세로 배치",
+    "key": "5851-17236",
+    "story": "components-t-toggle-toggle-group--vertical",
+    "width": 32,
+    "height": 112,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "비활성 · 3",
+    "key": "5851-17243",
+    "story": "components-t-toggle-toggle-group--disabled-styles",
+    "width": 112,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Toggle & Toggle Group",
+    "label": "선택 전 옵션 3개",
+    "key": "5851-17250",
+    "story": "components-t-toggle-toggle-group--disabled-layout",
+    "width": 165,
+    "height": 32,
+    "image": true
+  },
+  {
+    "component": "Tooltip",
+    "label": "Tooltip",
+    "key": "5843-7826",
+    "story": "components-t-tooltip--placements",
+    "width": 631,
+    "height": 84,
+    "image": true
+  },
+  {
+    "component": "Tooltip",
+    "label": "키보드 단축키 포함",
+    "key": "5851-17259",
+    "story": "components-t-tooltip--with-keyboard-shortcut",
+    "width": 145,
+    "height": 84,
+    "image": true
+  },
+  {
+    "component": "Tooltip",
+    "label": "비활성 버튼",
+    "key": "5851-17265",
+    "story": "components-t-tooltip--disabled-button",
+    "width": 245,
+    "height": 84,
+    "image": true
+  }
+]

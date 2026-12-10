@@ -18,6 +18,7 @@ const buttonVariants = cva(
         link: "text-foreground focus-visible:border-ring",
       },
       size: {
+        compact: "h-(--button-height-compact) min-w-(--button-min-width-compact) rounded-lg px-(--button-padding-inline-compact) text-(length:--button-font-size-compact) leading-(--button-line-height) shadow-[0_1px_2px_rgb(0_0_0/0.1)]",
         default: "h-[var(--button-height-default)] text-(length:--button-font-size-default)",
         xs: "h-[var(--button-height-xs)] text-(length:--button-font-size-small) [&_svg:not([class*='size-'])]:size-(--button-icon-size-xs)",
         sm: "h-[var(--button-height-small)] text-(length:--button-font-size-small)",
@@ -34,10 +35,10 @@ const buttonVariants = cva(
         size: ["default", "xs", "sm", "lg"],
         class: "gap-(--button-gap) leading-(--button-line-height)",
       },
-      { size: "xs", class: "px-(--button-padding-inline-xs)" },
+      { size: "xs", class: "px-[calc(var(--button-padding-inline-xs)-1px)]" },
       {
         size: ["default", "sm", "lg"],
-        class: "px-(--button-padding-inline-default) [&_svg:not([class*='size-'])]:size-(--button-icon-size-default)",
+        class: "px-[calc(var(--button-padding-inline-default)-1px)] [&_svg:not([class*='size-'])]:size-(--button-icon-size-default)",
       },
       {
         size: ["icon", "icon-sm", "icon-lg"],
@@ -45,7 +46,7 @@ const buttonVariants = cva(
       },
       {
         variant: "default",
-        size: ["default", "xs", "sm", "lg"],
+        size: ["compact", "default", "xs", "sm", "lg"],
         class: "hover:bg-(--button-primary-hover-background)",
       },
       {

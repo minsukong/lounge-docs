@@ -1,0 +1,43 @@
+.lounge-menu-glyph {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.lounge-menu-glyph[data-icon] {
+  background: currentColor;
+  -webkit-mask: var(--menu-icon) center / contain no-repeat;
+  mask: var(--menu-icon) center / contain no-repeat;
+}
+.lounge-info-menu .lounge-menu-glyph[data-icon] {
+  -webkit-mask: none;
+  mask: none;
+  background: var(--menu-icon) center / contain no-repeat;
+}
+.dark .lounge-info-menu .lounge-menu-glyph[data-icon] { filter: invert(1); }
+.lounge-menu-glyph[data-icon="notice"] {
+  --menu-icon: url("./assets/info-notice.svg");
+}
+.lounge-menu-glyph[data-icon="partner"] {
+  --menu-icon: url("./assets/info-partner.svg");
+}
+.lounge-menu-glyph[data-icon="support"] {
+  --menu-icon: url("./assets/info-support.svg");
+}
+.lounge-menu-glyph[data-icon="guide"] {
+  --menu-icon: url("./assets/info-guide.svg");
+}
+.lounge-menu-glyph[data-icon="home"] {
+  --menu-icon: url("./assets/bottom-home.svg");
+}
+.lounge-menu-glyph[data-icon="locations"] {
+  --menu-icon: url("./assets/bottom-locations.svg");
+}
+.lounge-menu-glyph[data-icon="ticket"] {
+  --menu-icon: url("./assets/bottom-ticket.svg");
+}
+.lounge-menu-glyph[data-icon="account"] {
+  --menu-icon: url("./assets/bottom-account.svg");
+}
+.lounge-menu-glyph[data-icon="more"] {
+  --menu-icon: url("./assets/bottom-more.svg");
+}

@@ -1,6 +1,6 @@
 # 네트워크 지연 대응과 성능 핵심 규칙
 
-> 기준 원본: [성능 검증 가이드 초안](../guides/performance/draft.md), [Front-End 개발 가이드](../guides/frontend/index.html)
+> 기준 원본: [성능 검증 가이드](../guides/performance/index.html), [Front-End 개발 가이드](../guides/frontend/index.html)
 >
 > 이 문서는 AI 코딩용 요약입니다. 충돌하거나 세부 판단이 필요하면 기준 원본을 확인합니다.
 
@@ -87,4 +87,4 @@
 - 요청 함수, 응답 검증과 취소 신호: [API 요청 기반](../common-source/network.md)
 - API 지연과 오류 재현 도구 판단: [API Mock 도입 판단 기준](../common-source/api-mocking.md)
 - 사용자 상태 전환 테스트: [테스트 공통 소스](../common-source/test.md)
-- 전체 판단 기준과 리뷰 체크리스트: [네트워크 지연 대응 및 성능 검증 가이드](../guides/performance/draft.md)
+- 전체 판단 기준과 리뷰 체크리스트: [네트워크 지연 대응 및 성능 검증 가이드](../guides/performance/index.html)

@@ -36,7 +36,7 @@ node dist/runtime/server.js
 | --- | --- |
 | 실제 앱 라우트 | `src/app/`의 일반 `page.tsx`, `layout.tsx`, `route.ts` 등 |
 | 공통 UI·일반 앱 코드 | `../packages/ui/src/`의 공통 UI와 앱의 `src/features/`, `src/lib/`. 사용하는 모듈만 연결 |
-| 개발용 검수 화면 | `src/dev/`와 `src/app/preview/`. 개발 서버에서만 `*.dev.tsx` 라우트 인식 |
+| 개발용 검수 화면 | `src/app/preview/`의 `page.dev.tsx`. 개발 서버와 정적 검수 빌드에서 라우트 인식 |
 | Storybook | `../packages/ui/.storybook/`와 공통 UI·앱의 `*.stories.tsx`. 별도의 개발·검수 결과물 |
 | 테스트 | `*.test.tsx`, `src/test/`, Vitest 설정. 운영 검사·배포에서 제외 |
 | 문서·지침 | `docs/`, `AGENTS.md`, `README.md`, `LINT.md`, `BUILD.md`. 배포에서 제외 |
@@ -47,9 +47,9 @@ node dist/runtime/server.js
 
 ## 제외 방법
 
-- Next.js 설정의 개발 단계에서만 `dev.tsx` 확장자를 등록합니다. 운영 라우트에 notFound 조건만 붙여 숨기는 방식이 아니라 라우트 생성부터 제외합니다.
+- Next.js 설정은 개발 서버와 정적 검수 빌드에서 `dev.tsx` 확장자를 등록합니다. 운영 라우트에 notFound 조건만 붙여 숨기는 방식이 아니라 라우트 생성부터 제외합니다.
 - 운영 타입 검사는 `tsconfig.build.json`을 사용합니다. Story·테스트·개발 화면을 검사 입력에서 제외하며 타입 오류를 무시하지 않습니다.
-- 운영 Tailwind 검색에서도 개발 화면·Story·테스트를 제외합니다. 개발용 스타일은 `src/dev/preview.css`로 분리합니다.
+- 운영 Tailwind 검색에서도 개발 화면·Story·테스트를 제외합니다. 개발용 스타일은 `src/app/preview/preview.dev.css`에 두고 해당 프리뷰에서 가져옵니다.
 - 앱 코드가 개발 영역·Story·테스트·개발 도구를 정적으로 import하면 린트 오류로 처리합니다. 검수용 코드를 운영 앱에 직접 가져오지 않습니다.
 - standalone 파일 추적과 배포 패키징에서 문서·지침·개발 도구·테스트·환경변수 파일을 제외합니다. `public/`에는 실제 앱 정적 자산만 둡니다.
 - `../scripts/package-runtime.mjs`는 standalone 실행 파일과 `.next/static`, 필요한 `public` 자산만 배포 폴더에 복사합니다. 빌드 캐시는 복사하지 않습니다.
@@ -59,27 +59,12 @@ node dist/runtime/server.js
 
 ## 확인 결과
 
-웹 애플리케이션 통합(2026-10-23) 후 실행한 검사입니다. 과거 단계의 검증 기록은 각 작업 카드에 남아 있습니다.
+2026-12-08 기준으로 운영·개발 검수 빌드와 정적 Storybook을 확인했습니다. 운영 빌드에는 홈과 기본 404가 있으며 개발 검수 빌드에는 `/preview` 한 개가 추가됩니다. Storybook에는 Story 30개와 Docs 7개가 있습니다.
 
-- 전체 타입·린트 검사 통과(web, packages/ui).
-- 테스트: packages/ui의 폼 행동 테스트 2개 통과. `web/`에는 테스트 파일이 없어 `No test files found`로 성공 종료하며, 이는 테스트 검증 완료가 아닙니다.
-- 공통 Storybook 정적 빌드 통과 — 공통 UI와 앱의 `Screens/Foundation` Story 34개 수집 확인.
-- 운영 빌드 통과, 운영 라우트는 `/`와 기본 404만 생성. `dist/runtime/`에서 개발 문서·AGENTS·Story·테스트·Storybook 파일 0건.
-- `dist/runtime/` 단독 실행에서 홈·CSS 200, `/preview` 404 확인. `npm run build:preview`로 `/preview` 4개 화면 정적 생성 확인.
-- 후속 브라우저 부분 검수에서 preview의 모바일·데스크톱 너비, 입력 오류·다이얼로그·오류 상태 전환과 Storybook 대표 화면을 확인했습니다. 상세 결과는 [통합 카드](../../docs/workflow/tasks/phase-0-web-integration.md#codex-후속-검수와-보완)에 있습니다. 실기기와 인증·결제·Native 연동은 미검증입니다.
+검증 명령, 브라우저 확인 범위, 실기기 미검증 항목은 [공통 UI·앱 재구성 카드](../../docs/workflow/tasks/phase-0-lounge-ui.md)에 기록합니다. 과거 통합 검증은 [통합 카드](../../docs/workflow/tasks/phase-0-web-integration.md)에서 봅니다.
 
-## 임시 공유용 정적 preview
+## 정적 검수 빌드
 
-운영 서버 배포와 별도로 `npm run build:preview`를 실행하면 개발용 검수 라우트를 포함한 정적 결과물이 `dist/preview/`에 생성됩니다. 이 폴더만 임시 검수 저장소에 게시하며, 운영 배포에는 기존 `dist/runtime/`를 사용합니다.
+`npm run build:preview`를 실행하면 `dist/preview/`에 개발 검수 화면 `/preview`를 포함한 정적 결과물이 생성됩니다. 검수 환경이 하위 경로를 사용하면 빌드 전에 `LOUNGE_PREVIEW_BASE_PATH`를 해당 경로로 지정합니다.
 
-GitHub Pages의 하위 경로에 게시할 때는 빌드 전에 `LOUNGE_PREVIEW_BASE_PATH`를 `/buildTest/web`로 지정합니다. 이 값은 preview 빌드에만 적용되며 링크와 정적 자산 경로를 맞춥니다. 검수 화면 주소는 `https://minsukong.github.io/buildTest/web/preview/`입니다.
-
-```powershell
-$env:LOUNGE_PREVIEW_BASE_PATH = "/buildTest/web"
-npm run build:preview
-Remove-Item Env:LOUNGE_PREVIEW_BASE_PATH
-```
-
-Windows에서 Next.js 16.2.12가 생성한 중첩 RSC segment 경로는 브라우저 요청 파일명과 다를 수 있습니다. preview 빌드 스크립트가 원본을 보존하고 점 구분 파일명 alias를 추가하며, 충돌한 기존 파일은 덮어쓰지 않습니다. 이 후처리는 정적 검수 결과물에만 적용됩니다.
-
-공통 UI를 수정하면 앱과 Storybook을 각각 다시 빌드합니다. `buildTest`의 `main` 루트에서 앱 결과물은 `web/`, 공통 Storybook 결과물은 `storybook/`에 둡니다. 저장소 루트의 `.nojekyll`로 Next.js의 `_next/` 자산도 그대로 제공합니다. 원본 소스·환경 파일·운영 런타임·개발 문서는 복사하지 않습니다.
+Windows에서 Next.js 16.2.12가 생성한 중첩 RSC segment 경로는 브라우저 요청 파일명과 다를 수 있습니다. preview 빌드 스크립트가 원본을 보존하고 점 구분 파일명 alias를 추가하며, 충돌한 기존 파일은 덮어쓰지 않습니다.

@@ -19,7 +19,7 @@
 
 | 작업 | 브랜치·상태 | 다음 행동 |
 | --- | --- | --- |
-| [TASK-P0-LOUNGE-UI-001: lounge 공통 UI·앱 소스 재구성](tasks/phase-0-lounge-ui.md) | Review · Ready-UI. 정적 Storybook·개발 프리뷰·운영 빌드 및 브라우저 검수 통과 | 검수 결과 확인, 후속 토큰 8개 Figma 반영, 인계된 서비스 화면의 UI 카드 선정 |
+| [TASK-P0-LOUNGE-UI-001: lounge 공통 UI·앱 소스 재구성](tasks/phase-0-lounge-ui.md) | Review · Ready-UI. 정적 Storybook·개발 프리뷰·운영 빌드 및 브라우저 검수 통과 | Figma 컬렉션 저장·재조회와 레이어 연결 확인, 인계된 서비스 화면의 UI 카드 선정 |
 | [TASK-P0-SHADCN-001: base-nova 기본 컴포넌트와 neutral 토큰](tasks/phase-0-shadcn-defaults.md) | Done · 공식 기본값·토큰·Storybook·운영 빌드·부분 브라우저 검수 | 초기 기반 검증 이력입니다. 현재 공통 토큰은 [lounge 기준](../ai/design-tokens.md)을 적용하며, 실기기 검증은 별도입니다. |
 | [TASK-P0-FOUNDATION-001: 실행 기반과 공통 UI 초안](tasks/phase-0-foundation.md) | Review · 초기 카드의 최종 리뷰 미완료. `phase-0-foundation`은 초기 브랜치 이력 | 후속 카드의 완료·검증 기록을 반영해 초기 범위의 리뷰·완료 조건 정리 |
 | [TASK-P0-COLOR-001: Figma 색상 export와 공통 CSS 연결](tasks/phase-0-color-tokens.md) | Superseded · 공식 shadcn 기본값 전환으로 대체 | TASK-P0-SHADCN-001 참조 |

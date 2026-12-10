@@ -1,6 +1,7 @@
 "use client";
 
 import { Button } from "../components/button";
+import { Drawer, DrawerBody, DrawerClose, DrawerDescription, DrawerGrip, DrawerPanel, DrawerSwipeArea, DrawerTitle, DrawerTrigger } from "../components/drawer";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "../components/dialog";
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "../components/sheet";
 
@@ -31,5 +32,28 @@ export function OverlayExamples() {
         </SheetContent>
       </Sheet>
     </div>
+  );
+}
+
+export function DrawerExample() {
+  return (
+    <Drawer>
+      <div className="flex flex-wrap items-center gap-3">
+        <DrawerTrigger render={<Button variant="secondary" />}>드로어 열기</DrawerTrigger>
+        <DrawerSwipeArea className="flex min-h-11 cursor-grab items-center rounded-sm border border-border px-4 text-sm active:cursor-grabbing">
+          위로 끌어 열기
+        </DrawerSwipeArea>
+      </div>
+      <DrawerPanel className="mx-auto w-full max-w-md rounded-t-[1.25rem]">
+        <DrawerGrip className="mx-auto" />
+        <DrawerBody className="flex flex-col gap-3 px-5 pb-5">
+          <DrawerTitle className="text-lg font-bold">하단 드로어</DrawerTitle>
+          <DrawerDescription className="text-sm text-muted-foreground">
+            상단 손잡이를 아래로 끌거나 닫기 버튼으로 닫을 수 있습니다.
+          </DrawerDescription>
+          <DrawerClose render={<Button className="mt-3" />}>닫기</DrawerClose>
+        </DrawerBody>
+      </DrawerPanel>
+    </Drawer>
   );
 }

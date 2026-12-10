@@ -50,6 +50,8 @@ Figma의 `components/button/height/default`, Tokens Studio의 `components.button
 
 ## 5. 현재 적용과 후속 변경
 
-Button·Icon Button·Input은 Figma 원본의 치수와 상태를 사용합니다. Dark `background`는 Figma의 실제 `mode/background` 연결인 `neutral/900`을 기준으로 합니다. Header·화면 여백과 소셜 로그인은 해당 컴포넌트를 작업할 때 사용처를 확인하고 채택합니다.
+Button·Icon Button·Input과 Badge·Checkbox·Textarea는 Figma에서 확인한 치수와 상태를 코드에 반영했습니다. Dark `background`는 Figma의 실제 `mode/background` 연결인 `neutral/900`을 기준으로 합니다. Header·화면 여백과 소셜 로그인은 해당 컴포넌트를 작업할 때 사용처를 확인하고 채택합니다.
 
-Button과 Icon Button은 코드의 `default`를 Figma Primary, `secondary`를 Secondary, `outline`을 Third에 연결합니다. Primary Hover는 텍스트 버튼의 배경색과 아이콘 버튼의 불투명도를 각각 관리합니다. Tokens Studio와 Figma 원본을 연결할 때 세트와 모드 적용을 확인합니다.
+Button과 Icon Button은 코드의 `default`를 Figma Primary, `secondary`를 Secondary, `outline`을 Third에 연결합니다. Primary Hover는 텍스트 버튼의 배경색과 아이콘 버튼의 불투명도를 각각 관리합니다. Tokens Studio에서 내보낸 뒤 새 세션에서 컬렉션과 값을 재조회하고, 실제 컴포넌트 레이어의 변수 연결을 확인합니다.
+
+Figma 변수의 저장·연결 상태와 검수 범위는 [공통 UI·앱 재구성 카드](../workflow/tasks/phase-0-lounge-ui.md)에 기록합니다.

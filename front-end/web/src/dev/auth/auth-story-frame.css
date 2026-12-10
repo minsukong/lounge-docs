@@ -1,0 +1,8 @@
+.auth-story-home-indicator,
+body:has([data-auth-review]) [data-slot="drawer-panel"]::after {
+  content: "";
+  display: block;
+  flex: 0 0 34px;
+  background: linear-gradient(var(--color-foreground) 0 0) center bottom 8px / 134px 5px no-repeat;
+  clip-path: inset(0 round 3px);
+}

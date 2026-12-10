@@ -1,0 +1,28 @@
+import { ArrowUpRight } from "lucide-react";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { LoungeIcon } from "./icon";
+import { IconButton } from "./icon-button";
+
+const meta = {
+  title: "Components/H–I/Icon Button",
+  tags: ["autodocs"],
+  parameters: { docs: { description: { component: "닫기, 검색, 더보기처럼 의미를 쉽게 알아볼 수 있는 아이콘 동작에 사용합니다." } } },
+} satisfies Meta;
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = { render: () => <IconButton label="추가"><LoungeIcon name="circle-fading-plus" aria-hidden /></IconButton> };
+export const Sizes: Story = { render: () => <div className="flex flex-wrap items-center gap-3">{(["xs", "sm", "default", "lg"] as const).map((size, index) => <div key={size} className="grid justify-items-center gap-2"><IconButton label="바로가기" size={size}><ArrowUpRight aria-hidden /></IconButton><small>{["가장 작게", "작은 크기", "기본", "큰 크기"][index]}</small></div>)}</div> };
+export const Variants: Story = { render: () => <div className="flex items-center gap-3">{(["default", "secondary", "outline", "ghost", "destructive"] as const).map(variant => <IconButton key={variant} variant={variant} round label="추가"><LoungeIcon name="circle-fading-plus" aria-hidden /></IconButton>)}</div> };
+
+export const Icon: StoryObj<typeof meta> = {
+  render: () => (
+    <IconButton variant="secondary" label="추가"><LoungeIcon name="circle-fading-plus" /></IconButton>
+  ),
+};
+
+export const Rounded: StoryObj<typeof meta> = {
+  render: () => (
+    <IconButton variant="secondary" label="위로"><LoungeIcon name="arrow-up" /></IconButton>
+  ),
+};

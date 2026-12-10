@@ -1,7 +1,7 @@
 "use client";
 
 import { useId } from "react";
-import { Plus } from "lucide-react";
+import { LoungeIcon } from "../components/icon";
 import { Badge } from "../components/badge";
 import { Button } from "../components/button";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/card";
@@ -29,7 +29,7 @@ export function ComponentPreview() {
               <Button variant="secondary">Secondary</Button>
               <Button variant="outline">Third</Button>
               <Button variant="destructive">Destructive</Button>
-              <Button size="icon-sm" variant="ghost" aria-label="추가"><Plus aria-hidden="true" /></Button>
+              <Button size="icon-sm" variant="ghost" aria-label="추가"><LoungeIcon name="plus" aria-hidden="true" /></Button>
               <Button disabled>Disabled</Button>
             </div>
             <div className="flex flex-wrap gap-2">

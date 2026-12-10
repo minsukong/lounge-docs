@@ -1,0 +1,39 @@
+.lounge-social-button {
+  position: relative;
+  width: 100%;
+  padding-inline: 3rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.lounge-social-button[data-provider="kakao"] {
+  background: #fee500;
+  color: rgb(0 0 0 / 85%);
+  border-color: transparent;
+}
+.lounge-social-button[data-provider="naver"] {
+  background: #03a94d;
+  color: white;
+  border-color: transparent;
+}
+.lounge-social-button:is([data-provider="apple"], [data-provider="google"]) {
+  background: white;
+  border-color: #747775;
+  color: #1f1f1f;
+}
+.lounge-social-button:hover {
+  filter: brightness(0.96);
+  opacity: 1;
+}
+.lounge-social-mark {
+  position: absolute;
+  inset-inline-start: 1.1875rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1rem;
+  height: 1rem;
+}
+[data-provider="apple"] > .lounge-social-mark {
+  inset-inline-start: 0.842rem;
+  width: 1.632rem;
+  height: 2.316rem;
+}

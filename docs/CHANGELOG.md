@@ -13,6 +13,11 @@
 
 ## 2026-12-08
 
+### 확정 가이드와 로컬 검수 안내 정리
+
+- 정식 HTML과 내용이 겹치는 브라우저 지원·Storybook·성능·보안 초안 4개를 정리했습니다. AI 성능 안내는 [정식 성능 가이드](guides/performance/index.html)를 참조합니다.
+- 예전 공개 검수 경로 안내를 [로컬 빌드 절차](../front-end/web/BUILD.md#정적-검수-빌드)로 정리하고, Figma 변수 상태를 [공통 UI 카드](workflow/tasks/phase-0-lounge-ui.md)에 모았습니다.
+
 ### IA·WBS 원본 링크와 작업 현황 갱신
 
 - [IA·WBS 기준](workflow/ia-baseline.md)에 현행 Google Drive 링크와 교체 절차를 모았습니다. 로컬 검토 백업에 의존하던 링크와 검사 경로를 정리했습니다.
@@ -380,7 +385,7 @@
 - 현대 브라우저의 자동 업데이트가 최소 버전 기준의 현실성을 높이지만, 기업 관리 정책, 장기 미재시작과 구형 OS에서는 업데이트가 지연될 수 있으므로 실제 운영 사용자 버전을 확인하도록 했습니다.
 - 반응형 화면을 물리 해상도가 아닌 CSS viewport 기준으로 Mobile 320–767px, Tablet 768–1023px, PC 1024px 이상으로 구분하고 Tailwind CSS의 `md` 768px, `lg` 1024px 경계와 대표 검증 너비를 추가했습니다.
 - 화면 구간은 기존 가이드와 같은 Mermaid 구조로 시각화하고 767·768px 및 1023·1024px 경계값, 세로·가로 전환, 확대와 넓은 화면 검증 항목을 정리했습니다.
-- [`반응형 웹 브라우저 지원 가이드`](guides/browser-support/index.html)와 초안 [`draft.md`](guides/browser-support/draft.md)를 추가하고 Root README에서 연결했습니다.
+- [`반응형 웹 브라우저 지원 가이드`](guides/browser-support/index.html)와 당시 검토 초안을 추가하고 Root README에서 연결했습니다.
 
 #### 전체 가이드 검색
 
@@ -421,7 +426,7 @@
 
 #### 주요 문서
 
-- [`Storybook 운영 가이드`](guides/storybook/index.html) · [`초안`](guides/storybook/draft.md)
+- [`Storybook 운영 가이드`](guides/storybook/index.html)
 - [`React Code Exports 가이드`](guides/ui/react_code_exports.html)
 - [`Front-End 개발 가이드`](guides/frontend/index.html)
 - [`Storybook AI 요약`](ai/storybook.md) · [`HTML`](ai/storybook.html)
@@ -443,7 +448,7 @@
 - Core Web Vitals, LCP·CLS·INP, Bundle·Chunk·Main Thread, Lighthouse, 성능 회귀와 성능 Budget의 의미와 측정 목적을 보강했습니다.
 - 이 저장소는 Front-end 가이드이며 Front-end가 독립적으로 결정할 수 있는 구현·검증 원칙만 현재 기준으로 확정합니다. 기획, 업무 규칙, API·인증·데이터 계약, Backend 제공 환경, Native App 책임과 배포·운영처럼 다른 담당 영역이 필요한 내용은 승인 전까지 미확정으로 유지합니다.
 - 보안 문서에 적힌 Backend·Native App·배포 책임은 Front-end가 확인해야 할 외부 조건이며, 현재 프로젝트에서 구현이나 제공이 확정됐다는 의미가 아님을 명시했습니다.
-- [`성능 가이드 초안`](guides/performance/draft.md)과 [`성능 가이드`](guides/performance/index.html)에 느린 네트워크, API 응답 지연, Timeout, Offline과 연결 복구 시 Front-end 처리 기준을 추가했습니다.
+- [`성능 가이드`](guides/performance/index.html)에 느린 네트워크, API 응답 지연, Timeout, Offline과 연결 복구 시 Front-end 처리 기준을 추가했습니다.
 - 최초 로딩과 기존 데이터 갱신을 구분하고 Skeleton, Spinner, Progress와 Toast는 설치된 shadcn/ui 및 프로젝트 컴포넌트를 우선 사용하도록 했습니다.
 - Chrome 개발자 도구의 `Network`, `Disable cache`, 저속 Profile과 `Offline` 전환을 이용한 단계별 검증 절차를 추가했습니다.
 - Chrome Network Throttling은 Bundle·이미지·폰트·API를 포함한 저속 전송 환경 확인에 사용합니다.
@@ -464,7 +469,7 @@
 
 #### 주요 문서
 
-- [`성능 가이드 초안`](guides/performance/draft.md) · [`성능 가이드`](guides/performance/index.html)
+- [`성능 가이드`](guides/performance/index.html)
 - [`performance.md`](ai/performance.md)
 - [`api-mocking.md`](common-source/api-mocking.md) · [`api-mocking.html`](common-source/api-mocking.html)
 - [`network.md`](common-source/network.md) · [`network.html`](common-source/network.html)
@@ -496,7 +501,7 @@
 - “신뢰하지 않는다”는 값의 사용 금지가 아니라 저장·전달 당시의 상태를 단정하지 않고 위험도에 맞게 확인한다는 뜻으로 정의했으며, Storage는 UI 설정과 권한·사용자 데이터의 검증 수준을 구분했습니다.
 - 보안 용어를 삭제하거나 지나치게 단순화하지 않고, XSS, Sanitizer, Tag·Attribute, URL Scheme, CSRF, CORS, Origin, CSP, Client Bundle, Source Map과 공급망 보안이 처음 나오는 위치에 한글 의미와 원어 설명을 추가했습니다.
 - 아직 정하지 않은 Sanitizer 도구와 HTML 허용 범위는 승인된 것처럼 표현하지 않고 미정 상태로 바로잡았습니다.
-- [`보안 가이드`](guides/security/index.html)와 [`보안 가이드 초안`](guides/security/draft.md)을 추가했습니다.
+- [`보안 가이드`](guides/security/index.html)와 당시 검토 초안을 추가했습니다.
 - Client 신뢰 경계, XSS, URL·Redirect, 인증·권한, Cookie·CSRF·CORS, Secret, 저장소, 개인정보·로그, CSP, WebView Bridge와 공급망 기준을 정리했습니다.
 - AI용 요약인 [`security.md`](ai/security.md)와 [`security.html`](ai/security.html)을 추가했습니다.
 - 성장 과정에 [`13-frontend-security-and-privacy.html`](guides/learning/ai-frontend-growth/13-frontend-security-and-privacy.html)을 연결했습니다.

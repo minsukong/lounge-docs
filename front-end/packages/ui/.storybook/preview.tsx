@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import type { Preview } from "@storybook/nextjs-vite";
 import "../src/styles.css";
 import "./preview.css";
@@ -11,10 +11,36 @@ function ThemeRoot({ theme, children }: { theme: string; children: React.ReactNo
   return <div className={theme === "dark" ? "dark" : ""}>{children}</div>;
 }
 
-const preview: Preview = {
+function OpenStateExample({ docs, children }: { docs: boolean; children: React.ReactNode }) {
+  const [requested, setRequested] = useState(false);
+  if (requested) return <>{children}</>;
+  return <div className="grid justify-items-start gap-2 text-sm">
+    <p>열린 상태로 시작하는 구성도 있습니다.</p>
+    {docs ? <span className="text-muted-foreground">개별 스토리에서 열린 상태를 확인할 수 있습니다.</span> :
+      <button type="button" className="rounded-sm border px-3 py-1.5" onClick={() => setRequested(true)}>열린 상태 예시 보기</button>}
+  </div>;
+}
+
+type StoryOrder = (first: { title: string }, second: { title: string }) => number;
+
+const preview: Preview & { parameters: { options: { storySort: StoryOrder } } } = {
   parameters: {
     nextjs: { appDirectory: true },
     layout: "padded",
+    options: {
+      // The Storybook index generator evaluates this function as JavaScript.
+      storySort: (first, second) => {
+        const firstComponent = first.title.startsWith("Components/");
+        const secondComponent = second.title.startsWith("Components/");
+        if (firstComponent !== secondComponent) return firstComponent ? -1 : 1;
+        if (firstComponent) return first.title.localeCompare(second.title, "en", { numeric: true });
+        const authPrefix = "Screens/로그인·회원가입/";
+        const firstIsAuth = first.title.startsWith(authPrefix);
+        const secondIsAuth = second.title.startsWith(authPrefix);
+        if (firstIsAuth !== secondIsAuth) return Number(firstIsAuth) - Number(secondIsAuth);
+        return firstIsAuth ? first.title.localeCompare(second.title, "ko", { numeric: true }) : 0;
+      },
+    },
     viewport: {
       options: {
         mobile: { name: "모바일 390", styles: { width: "390px", height: "844px" } },
@@ -32,7 +58,7 @@ const preview: Preview = {
   initialGlobals: { theme: "light" },
   decorators: [(Story, context) => (
     <ThemeRoot theme={context.globals.theme === "dark" ? "dark" : "light"}>
-      <Story />
+      {context.tags.includes("open-state") ? <OpenStateExample key={context.id} docs={context.viewMode === "docs"}><Story /></OpenStateExample> : <Story />}
     </ThemeRoot>
   )],
 };

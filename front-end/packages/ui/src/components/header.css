@@ -1,0 +1,7 @@
+.lounge-header-brand {
+  width: 9.375rem;
+  height: 1.875rem;
+  background: currentColor;
+  -webkit-mask: url("./assets/sales-wordmark.svg") left center / contain no-repeat;
+  mask: url("./assets/sales-wordmark.svg") left center / contain no-repeat;
+}

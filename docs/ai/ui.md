@@ -45,6 +45,9 @@
 - 디자인도 프로젝트의 shadcn/ui `base-nova` 컴포넌트와 의미 토큰을 기준으로 시작합니다. Figma와 코드는 컴포넌트명·variant·size·의미 토큰명을 공유하고, 기존 구성을 조합해 화면을 만듭니다. 필요한 공통 확장은 디자인·개발이 함께 정하며, 디자인을 별도 체계로 만든 뒤 개발에서 전부 맞추는 방식을 기본으로 삼지 않습니다.
 - `base`는 Base UI 동작 기반, `nova`는 시각 스타일입니다. 현재 프로젝트에서 조정한 조작 영역·호환성을 포함한 컴포넌트와 Storybook을 공식 예제보다 우선합니다.
 - 공통 토큰은 Figma Components에서 사용처를 확인하고 lounge 토큰에 연결합니다. 부품이 책임지는 값은 `components/button/height/default`처럼 역할을 드러내고, 공통 색상 역할은 여러 부품이 같은 이름으로 사용합니다.
+- 공통 컴포넌트 구현 전 TLDS Components의 원본 레이어와 실제 사용 예시를 함께 확인합니다. 크기·상태·변형, 사진의 비율, 아이콘과 문구의 배치를 공개 Props 또는 하위 컴포넌트로 표현합니다. 제품 화면과 Story는 같은 구현을 사용하고, 예시 상품·금액·이미지는 Story에서 전달합니다.
+- Storybook에서 검수자가 읽는 제목·질문·선택지·버튼·도움말·상태 문구는 자연스러운 한글로 작성합니다. 브랜드명, 파일명, 코드, 키보드 단축키는 원래 표기를 유지합니다. 컴포넌트는 사용처에서 전달한 문자열을 그대로 표시합니다.
+- 검수할 때 Figma 노드와 같은 상태·폭을 Storybook에 재현해 나란히 비교합니다. 실측 치수, 글꼴, 자산 로딩, 긴 문구, 키보드 조작과 열림·닫힘을 확인합니다. 웹과 Storybook은 공통 스타일에 포함한 Pretendard Variable을 사용합니다.
 - 디자인팀과의 공통 기준은 [lounge 디자인 가이드](lounge-design-guide.md)을 따릅니다.
 
 - 토큰의 종류와 연결 방식은 `docs/ai/design-tokens.md`를 함께 확인합니다.
@@ -52,6 +55,8 @@
 - 색상, 배경, 테두리와 상태는 의미 기반 토큰을 우선합니다.
 - Figma의 원시 색상값을 JSX에 그대로 복사하지 않습니다.
 - Tailwind 임의 값은 프로젝트 토큰으로 표현하기 어려운 실제 요구가 있을 때만 사용합니다.
+- Figma에 연결된 변수와 컴포넌트를 우선 재사용합니다. 같은 패턴의 시안이 서로 다르면 먼저 상태·화면 크기에 따른 의도된 차이인지 확인합니다. 차이의 근거가 불분명하면 해당 패턴에서 가장 많이 쓰인 변수를 공통 기준으로 삼고, 별도로 합의한 값이 있으면 그 값을 우선합니다.
+- 로그인·가입 방법 화면의 ‘다른 방법 로그인’ 구분선과 ‘일반 (아이디) 로그인’ 버튼 사이에는 공통으로 `gap-4`를 사용합니다. 구분선 내부에서 선과 문구 사이의 가로 간격은 `gap-2`입니다.
 - shadcn/ui는 수정 가능한 프로젝트 소유 코드로 취급하되 모든 기능 UI를 불필요한 공통 wrapper로 감싸지 않습니다.
 - 반복과 변경 가능성이 확인되기 전에 variant 계층을 미리 만들지 않습니다.
 - 공통 컴포넌트, 독립 검수 가치가 있는 Feature 또는 사용자에게 노출되는 Screen을 만들거나 공개 Props, 주요 상태와 화면 구조를 변경하면 `storybook.md`를 확인해 Story를 같은 변경에서 작성하거나 갱신합니다.
@@ -71,11 +76,33 @@
 
 - Figma의 Frame과 Group 수를 React 컴포넌트 수로 옮기지 않습니다.
 - 의미에 맞는 HTML 요소를 사용하고 클릭 가능한 비대화형 요소를 만들지 않습니다.
+- 모바일 화면을 PC의 Storybook이나 브라우저에서 검수할 때도 활성 버튼·링크·탭과 선택 컨트롤은 공통 UI의 손 모양 커서(`cursor: pointer`)로 표시합니다. 비활성 컨트롤과 텍스트 입력에는 각 상태와 입력 방식에 맞는 기본 커서를 유지합니다.
 - 입력에는 label, 이미지에는 필요한 대체 텍스트, 아이콘 버튼에는 접근 가능한 이름을 제공합니다.
+- 라벨·오류 안내·ARIA 참조에 쓰는 HTML `id`는 페이지 전체에서 고유하게 부여하고, 연결하는 `htmlFor`·`aria-describedby`·`aria-labelledby`에도 같은 값을 씁니다. 순서가 고정된 목록은 `page-checkbox-0`, `page-checkbox-1`처럼 0부터 붙이고, 그룹은 `page-checkbox-0-0`, `page-checkbox-0-1`, `page-checkbox-1-0`, `page-checkbox-1-1`처럼 그룹 번호와 항목 번호를 붙입니다.
+- 같은 컴포넌트나 Story가 한 페이지에서 반복되면 `useId()`로 렌더링마다 고유한 접두어를 만들고 그 안에 그룹·항목 번호를 붙입니다. 추가·삭제·재정렬되는 목록에는 순번 대신 항목에 고유하게 유지되는 키를 사용합니다. 검수에서는 각 라벨을 눌러 연결된 컨트롤 하나만 반응하는지 확인합니다.
 - shadcn/ui가 제공하는 키보드, 포커스와 ARIA 구조를 깨뜨리지 않습니다.
+- 아코디언처럼 행 전체를 누르는 UI는 평소부터 글자와 양끝 아이콘에 좌우 여백을 둡니다. 키보드로 이동할 때 포커스 테두리가 내용에 붙거나 부모 테두리에 잘리지 않는지, 포커스 전후로 내용이 움직이지 않는지 좁은 화면에서도 확인합니다.
 - Figma에 정의되지 않은 반응형 동작이나 상호작용을 추측해서 확대하지 않습니다.
 - `field-sizing`, `@starting-style`, `text-wrap: balance/pretty`, 최신 `:has()`·container query·mask 등에 핵심 UI를 의존시키지 않습니다.
 - 접근성 세부 기준(색상 대비, 키보드, 스크린 리더, 폼, Dialog, 모션, 터치)은 `docs/ai/accessibility.md`와 [UI 접근성 준수 가이드](../guides/ui/accessibility.html)를 확인합니다.
+
+## 화면 하단과 드로어 핸들
+
+- 기기 홈 인디케이터처럼 시안에 임의로 그려진 검은 하단 바는 제품 화면과 Storybook 예제에서 뺍니다. 하단 버튼의 동작과 실제 기기 Safe Area 여백은 유지합니다.
+- 드로어 손잡이는 [공통 Drawer](../../front-end/packages/ui/src/components/drawer.tsx)의 `DrawerGrip`을 사용합니다. 드로어의 기준 방향에 맞춰 손잡이를 배치하고, 하단 드로어는 손잡이를 아래로 끌어 닫습니다. 닫힌 상태에서 끌어 열려면 해당 화면의 제스처 시작 영역에 `DrawerSwipeArea`를 연결합니다.
+- 드로어 본문은 `DrawerBody` 안에 두어 읽기·스크롤 동작과 손잡이 제스처를 분리합니다. 열기·닫기 버튼과 Escape 경로를 함께 제공하고, 터치·마우스·키보드에서 확인합니다.
+
+## 공통 UI의 기본 모션
+
+- 화면과 공통 컴포넌트를 구현할 때 [TLDS Components](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55)에서 시작·종료 상태, 트리거와 방향을 확인합니다. 별도 모션 명세가 없으면 `components.json`에 지정된 shadcn/ui `base-nova`의 같은 부품을 기준으로 기본 전환을 함께 구현합니다. 화면에서 공통 부품을 조합하면 해당 부품의 모션을 그대로 사용합니다.
+- Accordion·Collapsible은 본문 높이를 펼치고 접습니다. 패널 내부에 여백을 두어 닫힘 끝에 빈 공간이 남지 않게 하고 Accordion 화살표는 펼침 상태와 함께 회전시킵니다. Menu·Popover·Hover Card·Tooltip 계열은 트리거 쪽을 원점으로 짧게 나타나고 사라집니다. [shadcn Accordion](https://ui.shadcn.com/r/styles/base-nova/accordion.json) · [shadcn Popover](https://ui.shadcn.com/r/styles/base-nova/popover.json)
+- Carousel은 슬라이드 이동, Sidebar는 접힘 너비, Switch와 Tabs는 선택 위치, Toast는 표시와 해제를 실제 상태와 연결합니다. Storybook에서 열기와 닫기, 빠른 재조작, 키보드로 조작했을 때의 포커스, 동작 줄이기 설정에서의 최종 상태를 확인합니다.
+
+### 모달·시트·드로어
+
+- 중앙 모달, 배경 오버레이와 가장자리 시트는 shadcn/ui의 접근성 동작을 유지하고 [공통 모션 스타일](../../front-end/packages/ui/src/motion.css)을 사용합니다. 중앙 모달은 페이드와 작은 확대, 배경은 페이드, 시트와 드로어는 열린 방향에 맞춰 가장자리에서 들어오고 나갑니다.
+- 새 UI에는 `data-motion="fade"`, `"scale"`, `"slide"` 중 동작에 맞는 효과를 적용합니다. 슬라이드의 기준 가장자리는 `data-side`로 지정합니다. 전환 상태에는 Base UI의 `data-starting-style`·`data-ending-style`을 사용하고 조정은 `--ui-motion-enter-duration`, `--ui-motion-exit-duration`, `--ui-motion-distance` 같은 공통 변수로 합니다.
+- 닫을 때는 `open`을 변경하고 모션이 끝날 때까지 콘텐츠를 유지합니다. 닫힘 이후 실행할 동작은 `onOpenChangeComplete`에 연결합니다. 기본 모션에는 opacity와 transform을 사용하고, `prefers-reduced-motion`에서는 이동과 확대를 생략합니다. Storybook과 PC 브라우저에서 열림·닫힘 및 포커스 복귀를 확인합니다.
 
 ## 비동기 UI
 

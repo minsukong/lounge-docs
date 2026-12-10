@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 94">
+<path d="M0 10C0 4.47716 4.47715 0 10 0H90C95.5228 0 100 4.47715 100 10V90C100 95.5228 95.5228 100 90 100H10C4.47716 100 0 95.5228 0 90V10Z" fill="#E7EBEE"/>
+<path id="Rectangle 3466528" d="M65.25 39.5V32C65.25 28.6863 62.5637 26 59.25 26H40.75C37.4363 26 34.75 28.6863 34.75 32V68C34.75 71.3137 37.4363 74 40.75 74H59.25C62.5637 74 65.25 71.3137 65.25 68V63" stroke-width="3" stroke-linecap="round" stroke="#030712"/>
+<circle id="Ellipse 1305" cx="59" cy="46.5" r="3.5" fill="#030712"/>
+<path id="Ellipse 1306" d="M65.5 56.5769C65.5 58.4555 62.5899 58.4978 59 58.4978C55.4101 58.4978 52.5 58.6423 52.5 56.5769C52.5 52.6684 55.4101 49.5 59 49.5C62.5899 49.5 65.5 52.6684 65.5 56.5769Z" fill="#030712"/>
+</g>
+</svg>

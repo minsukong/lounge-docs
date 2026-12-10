@@ -18,15 +18,14 @@ Node.js 22.12 이상에서 의존성 설치는 `front-end/`의 `npm ci`로 수�
 
 - `/`: 앱 기본 진입 화면
 - `/preview`: 개발 전용 공통 UI 검수 화면. 버튼, 배지, 입력, 체크박스, 팝업을 확인합니다.
-- 공통 헤더·하단 탐색, 본문 바로가기, 404, 라우트 오류 경계, 로딩 화면
-- viewport·Safe Area 기본 스타일, 실제 브라우저 online/offline 이벤트에 따른 안내
-- Components·Features·Screens Story와 폼 행동 테스트 소스
+- 공통 레이아웃, 로딩·라우트 오류·전역 오류·404 화면과 viewport·Safe Area 기본 스타일
+- Storybook의 `Foundations/Preview`와 `Foundations/Tokens`에서 공통 UI와 변수를 확인하고, `App/Routes`에서 운영 기본 화면을 확인합니다.
 
-이 화면의 메뉴와 폼은 기반 검수용이며 확정된 서비스 메뉴나 회원가입 정책이 아닙니다. 폼은 입력 형식만 확인하고 전송하지 않습니다. 화면 상태 선택은 지역 UI 미리보기이며 API Mock이 아닙니다. 인증·세션·토큰 저장, 실제 API, Native Bridge, 업무 데이터와 보호 라우트는 미구현입니다.
+인계된 서비스 화면의 메뉴·폼 흐름과 인증·API·Native Bridge는 관련 화면과 계약의 작업 카드에서 진행합니다.
 
 공통 스타일은 `../packages/ui/src/styles.css`에 있으며 [lounge 토큰 JSON](../../tokens/lounge/tokens.json)과 공통 컴포넌트를 사용합니다. 앱 최소 지원 범위는 `app_webview_guide.html` 4·5번 섹션과 `react_code_exports.html`의 프로젝트 기준을 따릅니다. 최신 CSS 표현은 기본 스타일로 대체했지만 iOS 15 WKWebView·Android System WebView 호환 결과는 미검증입니다.
 
-## 추후 검증 명령
+## 검증 명령
 
 ```bash
 npm run typecheck
@@ -36,7 +35,7 @@ npm run build-storybook --prefix ..
 npm run build
 ```
 
-공통 UI 이전 후 전체 타입·린트·폼 테스트 2개·공통 Storybook 정적 빌드·운영 빌드와 배포 결과물 단독 실행을 확인했습니다. 운영의 `/preview`는 404로 제외되며 홈페이지 preview의 모바일·데스크톱 배치를 확인했습니다. 실제 서비스 연동과 실기기는 검증하지 않았으며 이번 초안 완료 조건에서 실기기 검증은 제외합니다.
+최신 검증은 [공통 UI·앱 재구성 카드](../../docs/workflow/tasks/phase-0-lounge-ui.md)에서 확인합니다. 운영의 `/preview`는 404로 응답하며, 공통 UI 동작 테스트는 팝업을 닫은 뒤 포커스가 돌아오는지 확인합니다.
 
 작업 범위와 재개 기록은 [공통 UI 이전 작업 카드](../../docs/workflow/tasks/common-ui-workspaces.md)와 [웹 애플리케이션 통합 작업 카드](../../docs/workflow/tasks/phase-0-web-integration.md)에 있습니다. 앱과 Storybook은 `docs/`를 제품 자산으로 복사하지 않습니다.
 
@@ -48,8 +47,7 @@ web/
 ├── README.md
 └── src/
     ├── app/
-    ├── dev/
-    ├── lib/
+    ├── dev/  # 앱 화면 Story
     └── test/
 ```
 ## 작업 시작과 검증

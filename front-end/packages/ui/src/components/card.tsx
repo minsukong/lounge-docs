@@ -4,14 +4,16 @@ import { cn } from "../lib/utils"
 function Card({
   className,
   size = "default",
+  orientation = "vertical",
   ...props
-}: React.ComponentProps<"div"> & { size?: "default" | "sm" }) {
+}: React.ComponentProps<"div"> & { size?: "default" | "sm"; orientation?: "vertical" | "horizontal" }) {
   return (
     <div
       data-slot="card"
       data-size={size}
+      data-orientation={orientation}
       className={cn(
-        "group/card flex flex-col gap-2.5 overflow-hidden rounded-xl border border-border bg-card py-(--card-spacing) text-sm text-card-foreground [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:gap-(--card-spacing) data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl",
+        "group/card flex flex-col gap-2.5 overflow-hidden rounded-xl border border-border bg-card py-(--card-spacing) text-sm text-card-foreground [--card-spacing:--spacing(4)] has-data-[slot=card-footer]:pb-0 has-[>img:first-child]:pt-0 data-[size=sm]:gap-(--card-spacing) data-[size=sm]:[--card-spacing:--spacing(3)] data-[size=sm]:has-data-[slot=card-footer]:pb-0 *:[img:first-child]:rounded-t-xl *:[img:last-child]:rounded-b-xl data-[orientation=horizontal]:flex-row data-[orientation=horizontal]:items-center data-[orientation=horizontal]:gap-2.5 data-[orientation=horizontal]:px-6",
         className
       )}
       {...props}
@@ -100,3 +102,5 @@ export {
   CardDescription,
   CardContent,
 }
+
+export { ThumbnailCard } from "./thumbnail-card"
