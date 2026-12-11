@@ -79,7 +79,8 @@
     "./tabs": "./src/components/tabs.tsx",
     "./toast": "./src/components/toast.tsx",
     "./toggle-group": "./src/components/toggle-group.tsx",
-    "./tooltip": "./src/components/tooltip.tsx"
+    "./tooltip": "./src/components/tooltip.tsx",
+    "./swiper": "./src/components/swiper.tsx"
   },
   "sideEffects": [
     "**/*.css"
@@ -95,6 +96,8 @@
     "@base-ui/react": "1.9.0",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
+    "embla-carousel-autoplay": "8.6.0",
+    "embla-carousel-react": "8.6.0",
     "lucide-react": "1.55.0",
     "shadcn": "4.21.4",
     "tailwind-merge": "3.7.0",

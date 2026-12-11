@@ -1,12 +1,27 @@
-import type { ComponentProps, ReactNode } from "react";
+"use client";
+
+import Autoplay from "embla-carousel-autoplay";
+import {
+  Children,
+  createContext,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+  useSyncExternalStore,
+  type ComponentProps,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import { cn } from "../lib/utils";
+import { Indicator } from "./indicator";
+import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
 
 type BannerProps = ComponentProps<"aside"> & {
   variant?: "actions" | "info";
   heading?: ReactNode;
   artwork?: ReactNode;
   actions?: ReactNode;
-  indicator?: ReactNode;
 };
 
 export function Banner({
@@ -14,7 +29,6 @@ export function Banner({
   heading,
   artwork,
   actions,
-  indicator,
   children,
   className,
   ...props
@@ -50,9 +64,6 @@ export function Banner({
       {actions && (
         <div className="mt-2 flex w-full gap-2 [&>*]:flex-1">{actions}</div>
       )}
-      {indicator && (
-        <div className="absolute right-2 bottom-2">{indicator}</div>
-      )}
     </aside>
   );
 }
@@ -72,4 +83,185 @@ export function BannerArtwork({
       style={{ backgroundImage: `url("${images[kind]}")` }}
     />
   );
+}
+
+/* ------------------------------------------------------------------ */
+/* 넘기는 배너(BannerSwiper): 히어로 배너와 광고 배너                     */
+/* ------------------------------------------------------------------ */
+
+/** Figma 히어로 배너(Banner_hero)에 쓰인 배경색 예시입니다. 배너마다 운영에서 정하는 콘텐츠 색입니다. */
+export const bannerHeroBackgrounds = ["#DDD9ED", "#E4D3D1", "#D8E4F3", "#D2DECA", "#DCE0E4"] as const;
+
+type BannerSwiperType = "hero" | "ad" | "info";
+const BannerSwiperContext = createContext<BannerSwiperType>("hero");
+
+type BannerSwiperProps = Omit<ComponentProps<"div">, "children"> & {
+  /** hero: 메인 상단 히어로 배너(Figma Banner_hero). ad: 오퍼월 등 광고 배너(Figma Banner_ad). info: 안내 배너(Figma Info Banner, 슬라이드는 <Banner variant="info">). */
+  type?: BannerSwiperType;
+  /** BannerSlide 목록 */
+  children: ReactNode;
+  /** 자동 넘김과 정지 버튼. 기본값은 hero·info는 켜짐, ad는 꺼짐(Figma에 정지 버튼이 없음). */
+  autoplay?: boolean;
+  /** 자동 넘김 간격(ms). 기획 확정 전 기본값 4초. */
+  autoplayDelay?: number;
+};
+
+const reducedMotionQuery = "(prefers-reduced-motion: reduce)";
+function subscribeReducedMotion(onChange: () => void) {
+  const query = window.matchMedia(reducedMotionQuery);
+  query.addEventListener("change", onChange);
+  return () => query.removeEventListener("change", onChange);
+}
+function usePrefersReducedMotion() {
+  return useSyncExternalStore(subscribeReducedMotion, () => window.matchMedia(reducedMotionQuery).matches, () => false);
+}
+
+/**
+ * 좌우로 넘기는 배너. shadcn Carousel과 같은 Embla 기반 Swiper를 씁니다.
+ * - hero: 꽉 찬 폭, 높이 160px, 오른쪽 아래 번호 + 정지 버튼
+ * - ad: 둥근 모서리, 336:180 비율, 오른쪽 위 AD 표시 + 오른쪽 아래 번호
+ * - info: 안내 배너(Banner variant="info")를 넘김, 오른쪽 아래 작은 번호(20px) + 정지 버튼
+ */
+export function BannerSwiper({ type = "hero", children, autoplay = type !== "ad", autoplayDelay = 4000, className, ...props }: BannerSwiperProps) {
+  const reducedMotion = usePrefersReducedMotion();
+  const count = Children.count(children);
+  const plugins = useMemo(
+    () => (autoplay && count > 1 ? [Autoplay({ delay: autoplayDelay, playOnInit: !reducedMotion, stopOnInteraction: false })] : []),
+    [autoplay, autoplayDelay, count, reducedMotion],
+  );
+  return (
+    <BannerSwiperContext.Provider value={type}>
+      <Swiper
+        {...props}
+        aria-label={props["aria-label"] ?? (type === "ad" ? "광고" : "배너")}
+        opts={{ loop: count > 1, duration: reducedMotion ? 1 : 25 }}
+        plugins={plugins}
+        className={cn("w-full overflow-hidden", type !== "hero" && "rounded-md", className)}
+      >
+        <SwiperContent className="ml-0">
+          {Children.map(children, (child, index) => (
+            <SwiperSlide className="pl-0" aria-label={`${index + 1} / ${count}`}>
+              {child}
+            </SwiperSlide>
+          ))}
+        </SwiperContent>
+        {type === "ad" && (
+          <span
+            aria-hidden
+            className="pointer-events-none absolute top-3 right-3 inline-flex h-[0.9375rem] items-center rounded-sm border border-muted-foreground bg-white px-[0.1875rem] pb-px text-[0.625rem] leading-none font-bold text-muted-foreground"
+          >
+            AD
+          </span>
+        )}
+        {count > 1 && <BannerSwiperControls type={type} showToggle={autoplay} />}
+      </Swiper>
+    </BannerSwiperContext.Provider>
+  );
+}
+
+function BannerSwiperControls({ type, showToggle }: { type: BannerSwiperType; showToggle: boolean }) {
+  const { api, selectedIndex, slideCount } = useSwiper();
+  // 버튼은 사용자가 고른 재생/정지 상태를 보여 줍니다. 끌어서 넘기는 동안 잠깐 멈추는 것은 반영하지 않습니다.
+  const [paused, setPaused] = useState<boolean | null>(null);
+  const autoplay = api?.plugins().autoplay;
+  const playing = paused === null ? Boolean(autoplay?.options.playOnInit) : !paused;
+  useEffect(() => {
+    if (!api || !autoplay) return;
+    // 끌기를 마치면 플러그인이 자동 넘김을 다시 켜므로, 사용자가 정지했다면 다시 멈춥니다.
+    const keepPaused = () => {
+      if (!playing) autoplay.stop();
+    };
+    api.on("pointerUp", keepPaused);
+    return () => {
+      api.off("pointerUp", keepPaused);
+    };
+  }, [api, autoplay, playing]);
+  const toggle = () => {
+    if (!autoplay) return;
+    if (playing) autoplay.stop();
+    else autoplay.play();
+    setPaused(playing);
+  };
+  const position = { hero: "right-3 bottom-3", ad: "right-[0.6875rem] bottom-3", info: "right-2 bottom-2" }[type];
+  return (
+    <Indicator
+      className={cn("absolute", position)}
+      size={type === "info" ? "sm" : "md"}
+      current={selectedIndex + 1}
+      total={slideCount || 1}
+      playing={playing}
+      onTogglePlayback={showToggle && autoplay ? toggle : undefined}
+    />
+  );
+}
+
+type BannerSlideBase = { href?: string; className?: string };
+
+type BannerCodeSlide = BannerSlideBase & {
+  variant?: "code";
+  /** 배경색(운영 콘텐츠 값). bannerHeroBackgrounds 예시 또는 임의 색. */
+  background: string;
+  /** 제목(Pretendard). 굵게는 <b>, 강조색은 BannerHighlight로 감쌉니다. */
+  title: ReactNode;
+  /** 오른쪽 그림 이미지 주소 */
+  artwork?: string;
+  /** 강조 글자색(운영 콘텐츠 값). 없으면 primary 토큰. */
+  accent?: string;
+  /** 기본 글자색(운영 콘텐츠 값). 배경이 밝은 콘텐츠 색이라 다크 모드에서도 바뀌지 않습니다. */
+  foreground?: string;
+};
+
+type BannerImageSlide = BannerSlideBase & {
+  variant: "image";
+  /** 배너 전체 이미지(글자 포함). 디자인 글꼴(Gmarket Sans 등)이 필요한 배너는 이 방식으로 넣습니다. */
+  src: string;
+  /** 이미지 속 문구를 그대로 옮긴 대체 텍스트. 광고 배너에서는 "광고," 접두어가 붙어 읽힙니다. */
+  alt: string;
+  /** 이미지 바깥(넓은 화면 등)을 채울 색. 이미지 배경색과 맞춥니다. */
+  background?: string;
+};
+
+export type BannerSlideProps = BannerCodeSlide | BannerImageSlide;
+
+/** BannerSwiper 안의 슬라이드: 코드형(배경색+글자+그림) 또는 이미지형(배너 전체 이미지). */
+export function BannerSlide(props: BannerSlideProps) {
+  const type = useContext(BannerSwiperContext);
+  const frame = type === "ad" ? "aspect-[336/180]" : "h-40";
+  const body =
+    props.variant === "image" ? (
+      <span
+        role="img"
+        aria-label={type === "ad" ? `광고, ${props.alt}` : props.alt}
+        className={cn("block w-full bg-center bg-no-repeat", frame, type === "ad" ? "bg-cover" : "bg-contain", props.className)}
+        style={{ backgroundImage: `url("${props.src}")`, backgroundColor: props.background }}
+      />
+    ) : (
+      <div
+        className={cn("relative w-full overflow-hidden", frame, props.className)}
+        style={{ backgroundColor: props.background, color: props.foreground ?? "#131920", "--banner-accent": props.accent } as CSSProperties}
+      >
+        <p className="absolute top-1/2 left-5 z-10 -translate-y-1/2 text-[1.375rem] leading-[1.2] tracking-[-0.02em] [&_b]:font-bold">
+          {props.title}
+        </p>
+        {props.artwork && (
+          <span
+            aria-hidden
+            className="absolute top-[0.3125rem] right-1 aspect-[150/140] w-[min(9.375rem,calc(100%-13.5rem))] bg-contain bg-center bg-no-repeat"
+            style={{ backgroundImage: `url("${props.artwork}")` }}
+          />
+        )}
+      </div>
+    );
+  return props.href ? (
+    <a href={props.href} draggable={false} className="block outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset">
+      {body}
+    </a>
+  ) : (
+    body
+  );
+}
+
+/** 코드형 슬라이드 제목 안의 강조 글자(굵게 + 강조색). */
+export function BannerHighlight({ className, ...props }: ComponentProps<"b">) {
+  return <b {...props} className={cn("font-bold text-[var(--banner-accent,var(--primary))]", className)} />;
 }
