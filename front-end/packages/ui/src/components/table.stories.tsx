@@ -2,6 +2,7 @@ import { Ellipsis } from "lucide-react";
 import { DropdownMenu } from "./dropdown-menu";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Table } from "./table";
+import { figmaDesign } from "../dev/figma-design";
 
 const rows = [
   ["INV001", "Paid", "Credit Card", "$250.00"],
@@ -31,3 +32,7 @@ export const Actions: StoryObj<typeof meta> = {
     <Table><thead><tr><th>상품</th><th>가격</th><th>동작 목록</th></tr></thead><tbody>{[["무선 마우스","$29.99"],["기계식 키보드","$129.99"],["USB-C 허브","$49.99"]].map(([product,price]) => <tr key={product}><td>{product}</td><td>{price}</td><td><DropdownMenu label={product + " 동작 목록"} trigger={<span className="grid size-8 place-items-center rounded-md hover:bg-muted"><Ellipsis aria-hidden className="size-4" /></span>} actions={[{label:"편집"},{label:"삭제",destructive:true}]} /></td></tr>)}</tbody></Table>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7502", "Table"]) };
+Actions.parameters = { ...Actions.parameters, design: figmaDesign(["5851-16914", "동작 목록"]) };

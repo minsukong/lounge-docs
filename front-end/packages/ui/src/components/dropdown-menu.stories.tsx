@@ -7,6 +7,7 @@ import { Avatar as UserAvatar } from "./avatar";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn, userEvent, within } from "storybook/test";
 import { DropdownMenu, type DropdownAction } from "./dropdown-menu";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Dropdown Menu",
@@ -111,3 +112,16 @@ export const RadioIcons: StoryObj<typeof meta> = { tags: ["open-state"],
     return <DropdownMenu defaultOpen label="결제 수단" actions={[{label:"결제 수단",groupLabel:"결제 수단 선택",radioGroup:{value,onChange:setValue,options:[{ label: "신용카드", icon: <CreditCard size={16} /> }, { label: "PayPal", icon: <Wallet size={16} /> }, { label: "계좌 이체", icon: <Building2 size={16} /> }]}}]} />;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Open.parameters = { ...Open.parameters, design: figmaDesign(["5843-3111", "Frame 30"]) };
+Submenu.parameters = { ...Submenu.parameters, design: figmaDesign(["5851-10103", "하위 메뉴"]) };
+Shortcuts.parameters = { ...Shortcuts.parameters, design: figmaDesign(["5851-10116", "단축키"]) };
+Icons.parameters = { ...Icons.parameters, design: figmaDesign(["5851-10127", "아이콘"]) };
+Destructive.parameters = { ...Destructive.parameters, design: figmaDesign(["5851-10169", "위험 동작"]) };
+Avatar.parameters = { ...Avatar.parameters, design: figmaDesign(["5851-10179", "아바타"]) };
+Complex.parameters = { ...Complex.parameters, design: figmaDesign(["5851-10189", "복합 구성 · 1"]) };
+Checkboxes.parameters = { ...Checkboxes.parameters, design: figmaDesign(["5851-10137", "체크박스"]) };
+CheckboxIcons.parameters = { ...CheckboxIcons.parameters, design: figmaDesign(["5851-10145", "아이콘이 있는 체크박스"]) };
+RadioGroup.parameters = { ...RadioGroup.parameters, design: figmaDesign(["5851-10153", "라디오 그룹"]) };
+RadioIcons.parameters = { ...RadioIcons.parameters, design: figmaDesign(["5851-10161", "아이콘이 있는 라디오 버튼"]) };

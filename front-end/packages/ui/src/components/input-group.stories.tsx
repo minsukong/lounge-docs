@@ -6,6 +6,7 @@ import { LoungeIcon } from "./icon";
 import { InputGroup, InputGroupAddon } from "./input-group";
 import { Kbd } from "./kbd";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Input Group",
@@ -149,3 +150,19 @@ export const CustomInput: Story = {
     </form>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4313", "Group"]) };
+InlineEnd.parameters = { ...InlineEnd.parameters, design: figmaDesign(["5851-12362", "인라인 끝"]) };
+BlockStart.parameters = { ...BlockStart.parameters, design: figmaDesign(["5851-12369", "블록 시작 · 1"]) };
+BlockStartTextarea.parameters = { ...BlockStartTextarea.parameters, design: figmaDesign(["5851-12378", "블록 시작 · 2"]) };
+BlockEnd.parameters = { ...BlockEnd.parameters, design: figmaDesign(["5851-12387", "블록 끝 · 1"]) };
+BlockEndTextarea.parameters = { ...BlockEndTextarea.parameters, design: figmaDesign(["5851-12396", "블록 끝 · 2"]) };
+Icon.parameters = { ...Icon.parameters, design: figmaDesign(["5851-12405", "아이콘"]) };
+Text.parameters = { ...Text.parameters, design: figmaDesign(["5851-12413", "텍스트"]) };
+ButtonAddon.parameters = { ...ButtonAddon.parameters, design: figmaDesign(["5851-12423", "버튼"]) };
+KeyboardShortcut.parameters = { ...KeyboardShortcut.parameters, design: figmaDesign(["5851-12430", "키보드 단축키"]) };
+Dropdown.parameters = { ...Dropdown.parameters, design: figmaDesign(["5851-12461", "드롭다운"]) };
+WithSpinner.parameters = { ...WithSpinner.parameters, design: figmaDesign(["5851-12467", "스피너"]) };
+Textarea.parameters = { ...Textarea.parameters, design: figmaDesign(["5851-12475", "여러 줄 입력창"]) };
+CustomInput.parameters = { ...CustomInput.parameters, design: figmaDesign(["5851-12482", "사용자 지정 입력창"]) };

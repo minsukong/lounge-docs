@@ -5,6 +5,7 @@ import { InputGroup, InputGroupAddon } from "./input-group";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Spinner } from "./spinner";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 
 const meta = {
@@ -42,3 +43,12 @@ export const EmptyState: StoryObj<typeof meta> = {
     <Empty><EmptyHeader title="요청 처리 중" icon={<Spinner />}>요청을 처리하고 있습니다. 페이지를 새로고침하지 마세요.</EmptyHeader><Button variant="secondary">취소</Button></Empty>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7134", "Spinner"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-16688", "크기"]) };
+InButton.parameters = { ...InButton.parameters, design: figmaDesign(["5851-16696", "버튼"]) };
+WithBadge.parameters = { ...WithBadge.parameters, design: figmaDesign(["5851-16703", "배지"]) };
+InputLoading.parameters = { ...InputLoading.parameters, design: figmaDesign(["5851-16710", "입력 그룹 · 1"]) };
+InputValidation.parameters = { ...InputValidation.parameters, design: figmaDesign(["5851-16730", "입력 그룹 · 2"]) };
+EmptyState.parameters = { ...EmptyState.parameters, design: figmaDesign(["5851-16736", "빈 상태"]) };

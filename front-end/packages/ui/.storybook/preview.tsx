@@ -11,6 +11,17 @@ function ThemeRoot({ theme, children }: { theme: string; children: React.ReactNo
   return <div className={theme === "dark" ? "dark" : ""}>{children}</div>;
 }
 
+/** 모바일 뷰포트로 볼 때는 Storybook 기본 여백(sb-main-padded)을 없애 기기 화면처럼 꽉 차게 봅니다. */
+const mobileViewports = new Set(["mobile", "narrow"]);
+function ViewportRoot({ viewport, children }: { viewport: string | undefined; children: React.ReactNode }) {
+  const mobile = viewport !== undefined && mobileViewports.has(viewport);
+  useEffect(() => {
+    document.body.toggleAttribute("data-storybook-mobile-viewport", mobile);
+    return () => document.body.removeAttribute("data-storybook-mobile-viewport");
+  }, [mobile]);
+  return <>{children}</>;
+}
+
 function OpenStateExample({ docs, children }: { docs: boolean; children: React.ReactNode }) {
   const [requested, setRequested] = useState(false);
   if (requested) return <>{children}</>;
@@ -57,9 +68,11 @@ const preview: Preview & { parameters: { options: { storySort: StoryOrder } } } 
   },
   initialGlobals: { theme: "light" },
   decorators: [(Story, context) => (
-    <ThemeRoot theme={context.globals.theme === "dark" ? "dark" : "light"}>
-      {context.tags.includes("open-state") ? <OpenStateExample key={context.id} docs={context.viewMode === "docs"}><Story /></OpenStateExample> : <Story />}
-    </ThemeRoot>
+    <ViewportRoot viewport={(context.globals.viewport as { value?: string } | undefined)?.value}>
+      <ThemeRoot theme={context.globals.theme === "dark" ? "dark" : "light"}>
+        {context.tags.includes("open-state") ? <OpenStateExample key={context.id} docs={context.viewMode === "docs"}><Story /></OpenStateExample> : <Story />}
+      </ThemeRoot>
+    </ViewportRoot>
   )],
 };
 

@@ -119,6 +119,18 @@ export const themeTokens = [
     "variable": "--ring",
     "light": "#8B95A1",
     "dark": "#8B95A1"
+  },
+  {
+    "name": "sidebar",
+    "variable": "--sidebar",
+    "light": "#F4F5F7",
+    "dark": "#131920"
+  },
+  {
+    "name": "bottom-menu-foreground",
+    "variable": "--bottom-menu-foreground",
+    "light": "#4E5968",
+    "dark": "#B0B8C1"
   }
 ] as const;
 export const radiusTokens = [
@@ -328,6 +340,21 @@ export const componentTokens = [
     "name": "components.icon-button.primary.hover-opacity",
     "variable": "--icon-button-primary-hover-opacity",
     "value": 0.8
+  },
+  {
+    "name": "components.floating-button.height",
+    "variable": "--floating-button-height",
+    "value": "2.25rem"
+  },
+  {
+    "name": "components.floating-button.width",
+    "variable": "--floating-button-width",
+    "value": "5.6875rem"
+  },
+  {
+    "name": "components.floating-button.icon-only-size",
+    "variable": "--floating-button-icon-only-size",
+    "value": "2.5rem"
   },
   {
     "name": "components.sales-header.cart-count-size",

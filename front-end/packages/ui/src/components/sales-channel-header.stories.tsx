@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { SalesChannelAccountActions, SalesChannelCartButton, SalesChannelHeader } from "./sales-channel-header";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 const back = (
   <Button variant="ghost" size="icon-sm" aria-label="뒤로">
@@ -87,3 +88,12 @@ export const DesktopMain: Story = { args: { surface: "desktop", action: <Desktop
 export const DesktopMember: Story = {
   args: { surface: "desktop", variant: "member", action: <DesktopActions member /> },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6401", "모바일 메인"]) };
+Member.parameters = { ...Member.parameters, design: figmaDesign(["5851-15880", "모바일 · 회원"]) };
+Sub.parameters = { ...Sub.parameters, design: figmaDesign(["5851-15895", "모바일 · 하위 화면"]) };
+Checkout.parameters = { ...Checkout.parameters, design: figmaDesign(["5851-15912", "모바일 · 결제"]) };
+Desktop.parameters = { ...Desktop.parameters, design: figmaDesign(["5843-6416", "PC 메인 · 실제 크기 · 좌측 일부"]) };
+DesktopMain.parameters = { ...DesktopMain.parameters, design: figmaDesign(["5851-15781", "PC · 메인"]) };
+DesktopMember.parameters = { ...DesktopMember.parameters, design: figmaDesign(["5851-15820", "PC · 회원"]) };

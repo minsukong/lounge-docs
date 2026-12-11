@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { NativeSelect } from "./native-select";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Native Select",
@@ -25,3 +26,8 @@ export const Invalid: StoryObj<typeof meta> = {
     <NativeSelect aria-label="과일" aria-invalid defaultValue=""><option value="">오류 상태</option>{["Apple","바나나","블루베리"].map(label=><option key={label}>{label}</option>)}</NativeSelect>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5065", "Native Select"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-14508", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-14516", "오류 상태"]) };

@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { SocialLoginButton } from "./social-login-button";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/S/Social Login Button",
@@ -35,3 +36,7 @@ export const Recent: Story = {
     ))}
   </div>,
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7042", "제공자별 로그인"]) };
+Recent.parameters = { ...Recent.parameters, design: figmaDesign(["5851-16559", "소셜 로그인 버튼 · 최근 로그인 검토"]) };

@@ -5,6 +5,7 @@ import { ArrowRight, Download } from "lucide-react";
 import { Button } from "./button";
 import { LoungeIcon } from "./icon";
 import { Personalization } from "./personalization";
+import { figmaDesign } from "../dev/figma-design";
 
 const cards = [
   {
@@ -111,3 +112,7 @@ export const JourneyStates: Story = {
     <HomeState {...args} {...EsimRegistered.args} title="eSIM 등록 후" />
   </div>,
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+CardStates.parameters = { ...CardStates.parameters, design: figmaDesign(["6166-15115", "홈 적용 예시 1"]) };
+JourneyStates.parameters = { ...JourneyStates.parameters, design: figmaDesign(["6166-15232", "홈 적용 예시 2"]) };

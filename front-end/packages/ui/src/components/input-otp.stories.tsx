@@ -3,6 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { Button } from "./button";
 import { InputOTP } from "./input-otp";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Input OTP",
@@ -48,3 +49,12 @@ export const Form: Story = {
     </form>;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4357", "Input OTP"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-12490", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-12517", "오류 상태"]) };
+SingleGroup.parameters = { ...SingleGroup.parameters, design: figmaDesign(["5851-12532", "숫자 네 자리"]) };
+Controlled.parameters = { ...Controlled.parameters, design: figmaDesign(["5851-12503", "외부 상태로 제어"]) };
+Alphanumeric.parameters = { ...Alphanumeric.parameters, design: figmaDesign(["5851-12540", "영문 및 숫자"]) };
+Form.parameters = { ...Form.parameters, design: figmaDesign(["5851-12553", "폼"]) };

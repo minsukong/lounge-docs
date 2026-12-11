@@ -2,6 +2,7 @@ import { Globe } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn, userEvent, within } from "storybook/test";
 import { Combobox } from "./combobox";
+import { figmaDesign } from "../dev/figma-design";
 
 const frameworks = ["Next.js", "SvelteKit", "Nuxt.js", "Remix", "Astro"];
 const meta = {
@@ -49,3 +50,15 @@ export const InputGroup: StoryObj<typeof meta> = { tags: ["open-state"],
     <Combobox {...Grouped.args} label="시간대 선택" items={Grouped.args?.items ?? []} leadingIcon={<Globe size={16} />} defaultOpen />
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-2279", "Combobox"]) };
+Multiple.parameters = { ...Multiple.parameters, design: figmaDesign(["5851-7574", "여러 항목"]) };
+Grouped.parameters = { ...Grouped.parameters, design: figmaDesign(["5851-7589", "그룹 목록"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-7601", "오류 상태"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-7607", "비활성"]) };
+Clearable.parameters = { ...Clearable.parameters, design: figmaDesign(["5851-7583", "초기화 버튼"]) };
+AutoHighlight.parameters = { ...AutoHighlight.parameters, design: figmaDesign(["5851-7627", "자동 강조"]) };
+CustomItems.parameters = { ...CustomItems.parameters, design: figmaDesign(["5851-7595", "사용자 지정 항목"]) };
+Popup.parameters = { ...Popup.parameters, design: figmaDesign(["5851-7633", "팝업"]) };
+InputGroup.parameters = { ...InputGroup.parameters, design: figmaDesign(["5851-7639", "입력 그룹"]) };

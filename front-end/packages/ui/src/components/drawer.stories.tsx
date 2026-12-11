@@ -5,6 +5,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Drawer, DrawerBody, DrawerClose, DrawerDescription, DrawerPanel, DrawerTitle, DrawerTrigger } from "./drawer";
 import { DrawerExample } from "../dev/overlay-examples";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/D–F/Drawer", component: Drawer, tags: ["autodocs"], args: { swipeDirection: "right", children: <>
   <DrawerTrigger render={<Button variant="outline" />}>Move Goal</DrawerTrigger>
   <DrawerPanel className="w-96 max-w-[90vw] rounded-s-xl border-s shadow-lg">
@@ -51,3 +52,10 @@ function subscribeToWidth(notify: () => void) {
   query.addEventListener("change", notify);
   return () => query.removeEventListener("change", notify);
 }
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-3059", "Sheet"]) };
+Top.parameters = { ...Top.parameters, design: figmaDesign(["5851-10032", "위쪽"]) };
+BottomGoal.parameters = { ...BottomGoal.parameters, design: figmaDesign(["5851-10043", "아래쪽 · 1"]) };
+SideDirections.parameters = { ...SideDirections.parameters, design: figmaDesign(["5851-10056", "아래쪽 · 2"]) };
+ResponsiveDialog.parameters = { ...ResponsiveDialog.parameters, design: figmaDesign(["5851-10088", "화면 크기에 따른 다이얼로그"]) };

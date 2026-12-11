@@ -7,6 +7,7 @@ import { DropdownMenu } from "./dropdown-menu";
 import { Marker } from "./marker";
 import { MessageScroller } from "./message-scroller";
 import { Select } from "./select";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Message Scroller",
@@ -181,3 +182,15 @@ export const Animation: Story = { render: () => <ScrollerExample mode="Animation
 export const Commands: Story = { tags: ["open-state"], render: () => <ScrollerExample mode="Commands" /> };
 export const TableOfContents: Story = { render: () => <ScrollerExample mode="TableOfContents" /> };
 export const ScrollState: Story = { render: () => <ScrollerExample mode="ScrollState" /> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4952", "Card"]) };
+GroupChat.parameters = { ...GroupChat.parameters, design: figmaDesign(["5851-14258", "기본 예시 · 1"]) };
+KeepReading.parameters = { ...KeepReading.parameters, design: figmaDesign(["5851-14278", "기본 예시 · 2"]) };
+Streaming.parameters = { ...Streaming.parameters, design: figmaDesign(["5851-14305", "기본 예시 · 3"]) };
+OpenPosition.parameters = { ...OpenPosition.parameters, design: figmaDesign(["5851-14330", "기본 예시 · 4"]) };
+LoadHistory.parameters = { ...LoadHistory.parameters, design: figmaDesign(["5851-14353", "기본 예시 · 5"]) };
+Animation.parameters = { ...Animation.parameters, design: figmaDesign(["5851-14377", "기본 예시 · 6"]) };
+Commands.parameters = { ...Commands.parameters, design: figmaDesign(["5851-14406", "기본 예시 · 7"]) };
+TableOfContents.parameters = { ...TableOfContents.parameters, design: figmaDesign(["5851-14435", "기본 예시 · 8"]) };
+ScrollState.parameters = { ...ScrollState.parameters, design: figmaDesign(["5851-14470", "기본 예시 · 9"]) };

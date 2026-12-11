@@ -40,6 +40,7 @@ Storybook은 실제 Routing, Backend 연동과 권한, Native App 기능, 배포
 - Figma에는 연결되는 Story 이름 또는 접근 가능한 Storybook URL을 기록할 수 있습니다.
 - 실제 export, Props, 기능 상태와 화면 구조를 기준으로 작성하며 존재하지 않는 상태를 추측하지 않습니다.
 - Component는 실제 variant와 소유 상태를, Feature와 Screen은 기본 상태, 주요 예외 상태와 지원 Viewport를 표현합니다.
+- 부품을 조합한 기능 블록은 상태별 예시(예: 등록 전·1개·여러 개)를 블록의 Story 한곳에 모읍니다. 배치 기준은 [UI 구현 핵심 규칙](ui.md)의 '공통 부품과 기능 블록 배치'를 따릅니다.
 - Args, Decorator, Fixture와 Mock은 같은 상태를 반복 재현하는 최소 범위로 사용합니다.
 - API Fixture와 Mock은 승인된 계약 이후에만 작성하며 실제 Backend, 인증, Cookie, CORS와 데이터 정합성 검증을 대신하지 않습니다.
 - Storybook만을 위한 제품 Props, variant, Wrapper와 Mock 전용 구조를 추가하지 않습니다.

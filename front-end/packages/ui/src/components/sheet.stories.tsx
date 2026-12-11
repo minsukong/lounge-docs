@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "./sheet";
+import { figmaDesign } from "../dev/figma-design";
 
 const details = [
   "프로필 사진과 이름은 다른 회원에게 표시돼요. 원하는 사진을 고른 뒤 화면에 표시할 이름을 입력해 주세요.",
@@ -38,3 +39,8 @@ export const NoCloseButton: StoryObj<typeof meta> = { tags: ["open-state"],
     <Sheet defaultOpen><SheetTrigger render={<Button />}>닫기 버튼 없는 구성</SheetTrigger><SheetContent showCloseButton={false}><SheetHeader><SheetTitle>닫기 버튼 없는 구성</SheetTitle><SheetDescription>오른쪽 위에 닫기 버튼이 없는 시트입니다. 바깥 영역을 눌러 닫을 수 있습니다.</SheetDescription></SheetHeader></SheetContent></Sheet>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5851-16434", "기본 예시"]) };
+Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-6801", "Sheet"]) };
+NoCloseButton.parameters = { ...NoCloseButton.parameters, design: figmaDesign(["5851-16447", "닫기 버튼 없는 구성"]) };

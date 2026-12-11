@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { BottomMenu } from "./bottom-menu";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/B/Bottom Menu",
@@ -47,3 +48,10 @@ export const Default: StoryObj<typeof meta> = {
     );
   },
 };
+
+/** 메뉴를 누른 위치에서 원이 퍼졌다가 사라집니다(Figma: 메뉴 탭 했을 때, Ripple Effect). 직접 눌러 확인합니다. */
+export const Ripple: StoryObj<typeof meta> = { ...Default, name: "탭 Ripple" };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-1169", "Bottom Menu"], ["5851-4754", "하단 메뉴 · 적용 예시"]) };
+Ripple.parameters = { ...Ripple.parameters, design: figmaDesign(["6467-33918", "메뉴 탭 Ripple Effect"]) };

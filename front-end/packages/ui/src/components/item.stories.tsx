@@ -5,6 +5,7 @@ import { ShieldAlert, ChevronRight, ExternalLink } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Item, ItemContent } from "./item";
+import { figmaDesign } from "../dev/figma-design";
 
 const avatars = [
   new URL("../dev/assets/forms/avatar.svg", import.meta.url).href,
@@ -70,3 +71,13 @@ export const Link: StoryObj<typeof meta> = {
     <div className="grid max-w-md gap-2"><a href="#docs"><Item><ItemContent title="문서 보기">컴포넌트 사용을 시작하는 방법을 알아보세요.</ItemContent><ChevronRight aria-hidden className="size-5 self-center" /></Item></a><a href="https://ui.shadcn.com/" target="_blank" rel="noopener noreferrer"><Item><ItemContent title="외부 리소스">보안 속성을 적용해 새 탭에서 엽니다.</ItemContent><ExternalLink aria-hidden className="size-5 self-center" /></Item></a></div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4487", "Flex"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-12576", "크기"]) };
+Icon.parameters = { ...Icon.parameters, design: figmaDesign(["5851-12583", "아이콘"]) };
+WithAvatar.parameters = { ...WithAvatar.parameters, design: figmaDesign(["5851-12605", "아바타"]) };
+ImageMedia.parameters = { ...ImageMedia.parameters, design: figmaDesign(["5851-12611", "이미지"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-12618", "그룹"]) };
+Header.parameters = { ...Header.parameters, design: figmaDesign(["5851-12625", "헤더"]) };
+Link.parameters = { ...Link.parameters, design: figmaDesign(["5851-12632", "링크"]) };

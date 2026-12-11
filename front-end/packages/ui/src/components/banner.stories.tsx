@@ -3,6 +3,7 @@ import { Banner, BannerArtwork } from "./banner";
 import { useState } from "react";
 import { Indicator } from "./indicator";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/B/Banner",
@@ -84,3 +85,7 @@ export const InfoExamples: Story = {
     </section>;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5851-4735", "버튼이 있는 배너"]) };
+InfoExamples.parameters = { ...InfoExamples.parameters, design: figmaDesign(["5851-4743", "안내 배너"]) };

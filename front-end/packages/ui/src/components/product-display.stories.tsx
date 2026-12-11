@@ -2,6 +2,7 @@ import Image from "next/image";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { ProductDisplay } from "./product-display";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 const photo = new URL("../dev/assets/lounge-product.jpg", import.meta.url).href;
 const meta = {
@@ -37,3 +38,8 @@ export const Grid: Story = {
 export const WithAction: Story = {
   args: { action: <Button>구매하기</Button> },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5738", "리스트형"]) };
+Hero.parameters = { ...Hero.parameters, design: figmaDesign(["5851-14987", "유형 · 강조 카드"]) };
+Grid.parameters = { ...Grid.parameters, design: figmaDesign(["5851-15000", "유형 · 기본 그리드"]) };

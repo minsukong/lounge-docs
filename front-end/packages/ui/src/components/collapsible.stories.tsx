@@ -7,6 +7,7 @@ import { cn } from "../lib/utils";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Collapsible } from "./collapsible";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/C/Collapsible", component: Collapsible, args: { label: "Product details", children: <><p>This panel can be expanded or collapsed to reveal additional content.</p><Button className="w-fit" size="xs">Learn More</Button></> }, tags: ["autodocs"] } satisfies Meta<typeof Collapsible>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
@@ -61,3 +62,8 @@ export const FileTree: StoryObj<typeof meta> = {
     </Tabs.Root>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Expanded.parameters = { ...Expanded.parameters, design: figmaDesign(["5843-2227", "Basic"]) };
+SettingsPanel.parameters = { ...SettingsPanel.parameters, design: figmaDesign(["5851-7529", "설정 패널"]) };
+FileTree.parameters = { ...FileTree.parameters, design: figmaDesign(["5851-7551", "파일 구조"]) };

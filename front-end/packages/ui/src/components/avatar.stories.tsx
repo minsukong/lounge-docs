@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Menu } from "@base-ui/react/menu";
 import { Plus } from "lucide-react";
 import { Avatar, AvatarGroup } from "./avatar";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/A/Avatar", component: Avatar, tags: ["autodocs"], args: { name: "사용자", imageClassName: "grayscale", src: new URL("../dev/assets/forms/avatar.svg", import.meta.url).href } } satisfies Meta<typeof Avatar>;
 export default meta;
 type Story = StoryObj<typeof meta>;
@@ -32,3 +33,13 @@ export const GroupWithIcon: Story = { render: () => <AvatarGroup label="참여�
 export const Dropdown: Story = { tags: ["open-state"], render: (args) => <Menu.Root defaultOpen><Menu.Trigger aria-label="계정 메뉴"><Avatar {...args} size="group" /></Menu.Trigger>
   <Menu.Portal><Menu.Positioner sideOffset={4}><Menu.Popup className="tlds-popup">{["프로필", "청구", "설정", "로그아웃"].map(label => <Menu.Item key={label} className="tlds-option">{label}</Menu.Item>)}</Menu.Popup></Menu.Positioner></Menu.Portal>
 </Menu.Root> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-838", "Avatar"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-4418", "크기"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-4387", "아바타 그룹 인원수"]) };
+StatusBadge.parameters = { ...StatusBadge.parameters, design: figmaDesign(["5851-4358", "배지"]) };
+BadgeWithIcon.parameters = { ...BadgeWithIcon.parameters, design: figmaDesign(["5851-4365", "아이콘이 있는 배지"]) };
+AvatarGroupOnly.parameters = { ...AvatarGroupOnly.parameters, design: figmaDesign(["5851-4373", "아바타 그룹"]) };
+GroupWithIcon.parameters = { ...GroupWithIcon.parameters, design: figmaDesign(["5851-4402", "아이콘이 있는 아바타 그룹"]) };
+Dropdown.parameters = { ...Dropdown.parameters, design: figmaDesign(["5851-4425", "드롭다운"]) };

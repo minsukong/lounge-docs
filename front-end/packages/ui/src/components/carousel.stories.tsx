@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Carousel } from "./carousel";
+import { figmaDesign } from "../dev/figma-design";
 const meta = {
   title: "Components/C/Carousel",
   component: Carousel,
@@ -33,3 +34,9 @@ export const Api: StoryObj<typeof meta> = {
     <Carousel showPosition slides={[1,2,3,4,5]} />
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-1792", "Carousel"]) };
+Spacing.parameters = { ...Spacing.parameters, design: figmaDesign(["5851-6293", "간격"]) };
+Orientation.parameters = { ...Orientation.parameters, design: figmaDesign(["5851-6310", "방향"]) };
+Api.parameters = { ...Api.parameters, design: figmaDesign(["5851-6324", "API"]) };

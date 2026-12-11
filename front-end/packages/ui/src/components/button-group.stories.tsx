@@ -9,6 +9,7 @@ import { LoungeIcon } from "./icon";
 import { useState } from "react";
 import { Button } from "./button";
 import { ButtonGroup } from "./button-group";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/B/Button Group", component: ButtonGroup, tags: ["autodocs"], args: { orientation: "vertical" } } satisfies Meta<typeof ButtonGroup>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {
@@ -78,3 +79,15 @@ export const WithPopover: StoryObj<typeof meta> = { tags: ["open-state"],
     <ButtonGroup><Button variant="outline"><LoungeIcon name="bot" />Copilot</Button><Popover defaultOpen label="더보기" icon={<ChevronDown />} title="Copilot으로 새 작업 시작" description="자연어로 작업을 설명해 주세요."><textarea aria-label="작업" placeholder="다음 작업이 필요해요…" /><p>Copilot이 검토할 수 있도록 풀 리퀘스트를 엽니다.</p></Popover></ButtonGroup>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-1530", "Frame 29"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-5243", "크기"]) };
+Nested.parameters = { ...Nested.parameters, design: figmaDesign(["5851-5262", "중첩 구성"]) };
+Separator.parameters = { ...Separator.parameters, design: figmaDesign(["5851-5268", "구분선"]) };
+Split.parameters = { ...Split.parameters, design: figmaDesign(["5851-5275", "분할"]) };
+WithInput.parameters = { ...WithInput.parameters, design: figmaDesign(["5851-5282", "입력창"]) };
+WithInputGroup.parameters = { ...WithInputGroup.parameters, design: figmaDesign(["5851-5288", "입력 그룹"]) };
+Dropdown.parameters = { ...Dropdown.parameters, design: figmaDesign(["5851-5294", "드롭다운 메뉴"]) };
+Select.parameters = { ...Select.parameters, design: figmaDesign(["5851-5312", "선택창"]) };
+WithPopover.parameters = { ...WithPopover.parameters, design: figmaDesign(["5851-5320", "팝오버"]) };

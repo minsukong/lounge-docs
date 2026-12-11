@@ -3,6 +3,7 @@ import { ClipboardPaste, Copy, Pencil, Scissors, Share, Trash } from "lucide-rea
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { ContextMenu } from "./context-menu";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/C/Context Menu", component: ContextMenu, tags: ["autodocs"], args: { label: "오른쪽 클릭 또는 Shift + F10", actions: [{ label: "Back", run: fn() }, { label: "Forward", run: fn(), disabled: true }, { label: "Reload", run: fn() }] } } satisfies Meta<typeof ContextMenu>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
@@ -52,3 +53,13 @@ export const Radio: StoryObj<typeof meta> = {
     return <ContextMenu label="오른쪽 클릭 또는 Shift + F10" actions={[{label:"사람",groupLabel:"사람",radioGroup:{value,onChange:setValue,options:[{ label: "Pedro Duarte" }, { label: "Colm Tuite" }]}},{label:"테마",groupLabel:"테마",separatorBefore:true,radioGroup:{value:theme,onChange:setTheme,options:["라이트","다크","시스템"].map(label=>({label}))}}]} />;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-2371", "Context menu"]) };
+Submenu.parameters = { ...Submenu.parameters, design: figmaDesign(["5851-9328", "하위 메뉴"]) };
+Shortcuts.parameters = { ...Shortcuts.parameters, design: figmaDesign(["5851-9336", "단축키"]) };
+Groups.parameters = { ...Groups.parameters, design: figmaDesign(["5851-9348", "그룹 목록"]) };
+Icons.parameters = { ...Icons.parameters, design: figmaDesign(["5851-9370", "아이콘"]) };
+Destructive.parameters = { ...Destructive.parameters, design: figmaDesign(["5851-9403", "위험 동작"]) };
+Checkboxes.parameters = { ...Checkboxes.parameters, design: figmaDesign(["5851-9381", "체크박스"]) };
+Radio.parameters = { ...Radio.parameters, design: figmaDesign(["5851-9389", "라디오 버튼"]) };

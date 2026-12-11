@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Alert } from "./alert";
 import { Button } from "./button";
 import { LoungeIcon } from "./icon";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/A/Alert",
@@ -63,3 +64,9 @@ export const Examples: Story = {
     </div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-546", "Alert"]) };
+Destructive.parameters = { ...Destructive.parameters, design: figmaDesign(["5851-3964", "위험 동작"]) };
+WithAction.parameters = { ...WithAction.parameters, design: figmaDesign(["5851-3979", "동작"]) };
+CustomColors.parameters = { ...CustomColors.parameters, design: figmaDesign(["5851-3996", "사용자 지정 색상"]) };

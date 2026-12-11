@@ -3,6 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useId } from "react";
 import { Textarea } from "./textarea";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   id: "components-textarea", title: "Components/T/Textarea",
@@ -31,3 +32,9 @@ export const WithButton: StoryObj<typeof meta> = {
     <form onSubmit={event => event.preventDefault()} className="grid max-w-sm gap-2"><Textarea aria-label="메시지" placeholder="메시지를 입력해 주세요." /><Button className="justify-self-end" type="submit">메시지 보내기</Button></form>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7625", "Group"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-16963", "오류 상태"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-16957", "비활성"]) };
+WithButton.parameters = { ...WithButton.parameters, design: figmaDesign(["5851-16970", "버튼"]) };

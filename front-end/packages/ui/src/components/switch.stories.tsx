@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Switch } from "./switch";
+import { figmaDesign } from "../dev/figma-design";
 
 function Example(props: Partial<React.ComponentProps<typeof Switch>>) {
   return <div className="w-full max-w-96"><Switch label="Share across devices" description="Focus is shared across devices, and turns off when you leave the app." {...props} /></div>;
@@ -28,3 +29,10 @@ export const InvalidSizes: StoryObj<typeof meta> = {
     <div className="grid max-w-xs gap-2"><Switch invalid size="small" label="작은 크기" /><Switch invalid label="기본" /></div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7215", "Group"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-16764", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-16771", "오류 상태 · 1"]) };
+ChoiceCard.parameters = { ...ChoiceCard.parameters, design: figmaDesign(["5851-16750", "선택 카드"]) };
+InvalidSizes.parameters = { ...InvalidSizes.parameters, design: figmaDesign(["5851-16779", "오류 상태 · 2"]) };

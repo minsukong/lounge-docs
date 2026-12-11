@@ -3,5 +3,9 @@
 @source "../src/**/*.stories.tsx";
 @source "../src/dev";
 @source "../../../web/src/app";
+@source "../../../web/src/components";
 @source "../../../web/src/dev";
 @source "../../../web/src/features";
+
+/* 모바일 뷰포트에서는 기본 여백 없이 기기 화면처럼 봅니다(preview.tsx ViewportRoot). */
+body.sb-main-padded[data-storybook-mobile-viewport] { padding: 0; }

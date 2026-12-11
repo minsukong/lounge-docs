@@ -5,6 +5,7 @@ import { Copy, Download, FileText, RefreshCw, ThumbsDown, ThumbsUp } from "lucid
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Message } from "./message";
 import "../dev/message-avatars.css";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Message",
@@ -62,3 +63,10 @@ export const WithAttachment: StoryObj<typeof meta> = {
     </div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4899", "Frame 25"]) };
+HeaderAndFooter.parameters = { ...HeaderAndFooter.parameters, design: figmaDesign(["5851-13866", "헤더와 푸터"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-13858", "그룹"]) };
+Actions.parameters = { ...Actions.parameters, design: figmaDesign(["5851-13876", "동작 목록"]) };
+WithAttachment.parameters = { ...WithAttachment.parameters, design: figmaDesign(["5851-13886", "첨부 파일"]) };

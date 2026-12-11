@@ -2,6 +2,7 @@ import { ChartPie, Frame, Terminal } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Sidebar } from "./sidebar";
+import { figmaDesign } from "../dev/figma-design";
 
 const items = [
   { label: "Playground", href: "#playground", group: "Platform", icon: <Terminal />, children: [
@@ -41,3 +42,6 @@ type Story = StoryObj<typeof meta>;
 export const Default: Story = { render: () => <Example /> };
 export const BothStates: Story = { render: () => <div className="flex flex-wrap items-start gap-7"><Example defaultExpanded={false} /><Example /></div> };
 export const Collapsed: Story = { render: () => <Example defaultExpanded={false} /> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+BothStates.parameters = { ...BothStates.parameters, design: figmaDesign(["5843-6851", "Sidebar"]) };

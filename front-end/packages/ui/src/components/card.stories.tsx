@@ -11,6 +11,7 @@ import {
   ThumbnailCard,
 } from "./card";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 const samples = [
   {
@@ -138,3 +139,6 @@ export const Horizontal: Story = {
     </div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-1742", "썸네일 카드 유형"]) };

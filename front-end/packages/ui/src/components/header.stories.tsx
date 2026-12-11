@@ -2,6 +2,7 @@ import type * as React from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Header, HeaderAction } from "./header";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Header",
@@ -30,3 +31,7 @@ export const Sub: Story = { name: "Type=Sub", render: () => frame(sub) };
 export const Sub2Depth: Story = { name: "Type=Sub 2Depth", render: () => frame(sub2Depth) };
 export const Login: Story = { name: "Type=Login", render: () => frame(login) };
 export const GuestOrderLookup: Story = { name: "Type=Guest Order Lookup", render: () => frame(guest) };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-3813", "Header"]) };
+Types.parameters = { ...Types.parameters, design: figmaDesign(["5851-11876", "헤더 · 사용 예시"]) };

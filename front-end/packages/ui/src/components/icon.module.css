@@ -32,6 +32,14 @@
 .member-foreign { background-image: url("./assets/member-foreign.svg"); }
 .notice { background-image: url("./assets/info-notice.svg"); }
 .partner { background-image: url("./assets/info-partner.svg"); }
+.quick-airport { background-image: url("./assets/quick-airport.svg"); }
+.quick-flight { background-image: url("./assets/quick-flight.svg"); }
+.quick-inquiry { background-image: url("./assets/quick-inquiry.svg"); }
+.quick-ticket-box { background-image: url("./assets/quick-ticket-box.svg"); }
+.sns-blog { background-image: url("./assets/sns-blog.svg"); }
+.sns-instagram { background-image: url("./assets/sns-instagram.svg"); }
+.sns-kakao { background-image: url("./assets/sns-kakao.svg"); }
+.sns-youtube { background-image: url("./assets/sns-youtube.svg"); }
 .service-airport-coffee { background-image: url("./assets/service-airport-coffee.png"); }
 .service-brunch { background-image: url("./assets/service-brunch.png"); }
 .service-dining { background-image: url("./assets/service-dining.png"); }
@@ -46,10 +54,15 @@
 .service-valet { background-image: url("./assets/service-valet.png"); }
 .support { background-image: url("./assets/info-support.svg"); }
 .account { --glyph: url("./assets/bottom-account.svg"); }
+.account-active { --glyph: url("./assets/bottom-account-active.svg"); }
 .bell { --glyph: url("./assets/header/IconBell.svg"); }
 .home { --glyph: url("./assets/bottom-home.svg"); }
+.home-active { --glyph: url("./assets/bottom-home-active.svg"); }
 .locations { --glyph: url("./assets/bottom-locations.svg"); }
+.locations-active { --glyph: url("./assets/bottom-locations-active.svg"); }
 .more { --glyph: url("./assets/bottom-more.svg"); }
+.more-active { --glyph: url("./assets/bottom-more-active.svg"); }
 .search { --glyph: url("./assets/header/IconSearch.svg"); }
 .ticket { --glyph: url("./assets/bottom-ticket.svg"); }
+.ticket-active { --glyph: url("./assets/bottom-ticket-active.svg"); }
 :global(.dark) .notice, :global(.dark) .partner, :global(.dark) .support, :global(.dark) .guide { filter: invert(1); }

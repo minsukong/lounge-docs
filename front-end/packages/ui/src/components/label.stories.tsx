@@ -6,6 +6,7 @@ import { Checkbox } from "./checkbox";
 import { Button } from "./button";
 import { NativeSelect } from "./native-select";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Label",
@@ -28,3 +29,6 @@ function PaymentForm() {
   </form>;
 }
 export const Default: Story = { render: () => <PaymentForm /> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4729", "Field set"]) };

@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { ScrollArea } from "./scroll-area";
+import { figmaDesign } from "../dev/figma-design";
 
 const photos = [
   ["Ornella Binni", new URL("../dev/assets/selection/ornella-binni.png", import.meta.url).href],
@@ -31,3 +32,6 @@ export const Vertical: Story = { render: () => (
     {Array.from({ length: 30 }, (_, index) => <p className="border-b py-1 text-sm" key={index}>탑승구 {index + 1}</p>)}
   </ScrollArea>
 )};
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6515", "Scroll area viewport"]) };

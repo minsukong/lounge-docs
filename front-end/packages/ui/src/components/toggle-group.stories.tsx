@@ -2,6 +2,7 @@ import { Bold, Italic, Underline } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Toggle, ToggleOptions } from "./toggle-group";
+import { figmaDesign } from "../dev/figma-design";
 
 
 const meta = {
@@ -61,3 +62,16 @@ export const DisabledLayout: StoryObj<typeof meta> = {
     <ToggleOptions disabled label="보기" options={["카드","그리드","목록"]} />
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7717", "단일 토글"]) };
+Grouped.parameters = { ...Grouped.parameters, design: figmaDesign(["5843-7723", "옵션 묶음"]) };
+Vertical.parameters = { ...Vertical.parameters, design: figmaDesign(["5851-17236", "세로 배치"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-17192", "크기 · 1"]) };
+WithText.parameters = { ...WithText.parameters, design: figmaDesign(["5851-17183", "텍스트 포함"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-17199", "비활성 · 1"]) };
+DisabledBookmark.parameters = { ...DisabledBookmark.parameters, design: figmaDesign(["5851-17205", "오른쪽 아이콘이 있는 토글"]) };
+GroupSizes.parameters = { ...GroupSizes.parameters, design: figmaDesign(["5851-17214", "크기 · 2"]) };
+Spacing.parameters = { ...Spacing.parameters, design: figmaDesign(["5851-17228", "간격"]) };
+DisabledStyles.parameters = { ...DisabledStyles.parameters, design: figmaDesign(["5851-17243", "비활성 · 3"]) };
+DisabledLayout.parameters = { ...DisabledLayout.parameters, design: figmaDesign(["5851-17250", "선택 전 옵션 3개"]) };

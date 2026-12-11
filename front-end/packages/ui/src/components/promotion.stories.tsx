@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Promotion, PromotionWheel } from "./promotion";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/P–R/Promotion",
@@ -84,3 +85,10 @@ export const Roulette: Story = {
     />
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5835", "이벤트 안내"]) };
+Product.parameters = { ...Product.parameters, design: figmaDesign(["5843-5843", "상품 안내"]) };
+Benefit.parameters = { ...Benefit.parameters, design: figmaDesign(["5843-5882", "제공 혜택"]) };
+Support.parameters = { ...Support.parameters, design: figmaDesign(["5843-5862", "고객지원 안내"]) };
+Roulette.parameters = { ...Roulette.parameters, design: figmaDesign(["5843-5896", "룰렛 이벤트"]) };

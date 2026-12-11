@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Separator } from "./separator";
+import { figmaDesign } from "../dev/figma-design";
 
 
 const meta = {
@@ -26,3 +27,8 @@ export const List: StoryObj<typeof meta> = {
     <dl className="grid max-w-sm gap-2">{[1,2,3].map(i => <div key={i}>{i > 1 && <Separator />}<div className="flex justify-between"><dt>항목 {i}</dt><dd>값 {i}</dd></div></div>)}</dl>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6628", "Seperator"]) };
+Menu.parameters = { ...Menu.parameters, design: figmaDesign(["5851-15957", "메뉴"]) };
+List.parameters = { ...List.parameters, design: figmaDesign(["5851-15978", "목록"]) };

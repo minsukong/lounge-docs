@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { userEvent, within } from "storybook/test";
 import { ServiceMenu } from "./service-menu";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/S/Service Menu",
@@ -64,3 +65,10 @@ export const SecondPage: StoryObj<typeof meta> = {
     await userEvent.click(canvas.getByRole("button", { name: "서비스 2페이지" }));
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Lounge.parameters = { ...Lounge.parameters, design: figmaDesign(["5843-6675", "공항라운지"]) };
+Dining.parameters = { ...Dining.parameters, design: figmaDesign(["5843-6688", "공항다이닝"]) };
+Esim.parameters = { ...Esim.parameters, design: figmaDesign(["5843-6696", "더라운지 eSIM"]) };
+FirstPage.parameters = { ...FirstPage.parameters, design: figmaDesign(["5851-16001", "서비스 메뉴 · 1페이지"]) };
+SecondPage.parameters = { ...SecondPage.parameters, design: figmaDesign(["5851-16142", "서비스 메뉴 · 2페이지"]) };

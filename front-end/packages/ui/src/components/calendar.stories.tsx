@@ -5,6 +5,7 @@ import { Button } from "./button";
 import { Calendar } from "./calendar";
 import { InputGroup } from "./input-group";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/C/Calendar",
@@ -97,3 +98,13 @@ export const WeekNumbers: Story = {
     return <Calendar today={today} value={value} onChange={setValue} weekNumbers minimumWeeks={4} />;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5851-5764", "기본"]) };
+Range.parameters = { ...Range.parameters, design: figmaDesign(["5851-5826", "날짜 범위 달력"]) };
+MonthAndYear.parameters = { ...MonthAndYear.parameters, design: figmaDesign(["5851-5941", "월과 연도 선택"]) };
+Presets.parameters = { ...Presets.parameters, design: figmaDesign(["5851-6003", "사전 설정"]) };
+DateAndTime.parameters = { ...DateAndTime.parameters, design: figmaDesign(["5851-6065", "날짜와 시간 선택"]) };
+Booked.parameters = { ...Booked.parameters, design: figmaDesign(["5851-6121", "예약된 날짜"]) };
+CustomCellSize.parameters = { ...CustomCellSize.parameters, design: figmaDesign(["5851-6168", "사용자 지정 셀 크기"]) };
+WeekNumbers.parameters = { ...WeekNumbers.parameters, design: figmaDesign(["5851-6221", "주차 표시"]) };

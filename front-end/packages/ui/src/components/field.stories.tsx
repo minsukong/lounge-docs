@@ -8,6 +8,7 @@ import { Switch } from "./switch";
 import { Button } from "./button";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Field } from "./field";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Field",
@@ -95,3 +96,16 @@ export const ResponsiveLayout: StoryObj<typeof meta> = {
     <form onSubmit={event => event.preventDefault()} className="grid gap-4 sm:grid-cols-2"><header><h3>프로필</h3><p>프로필 정보를 입력해 주세요.</p></header><Field label="사용자 이름" defaultValue="Evil Rabbit" description="계정에 사용할 고유한 사용자 이름을 입력해 주세요." /><div className="flex gap-2"><Button type="submit">제출</Button><Button type="reset" variant="secondary">취소</Button></div></form>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-3209", "Field group"]) };
+WithTextarea.parameters = { ...WithTextarea.parameters, design: figmaDesign(["5851-11406", "여러 줄 입력창"]) };
+WithSelect.parameters = { ...WithSelect.parameters, design: figmaDesign(["5851-11413", "선택창"]) };
+WithSlider.parameters = { ...WithSlider.parameters, design: figmaDesign(["5851-11420", "슬라이더"]) };
+Fieldset.parameters = { ...Fieldset.parameters, design: figmaDesign(["5851-11430", "입력 필드 묶음"]) };
+WithCheckbox.parameters = { ...WithCheckbox.parameters, design: figmaDesign(["5851-11448", "체크박스"]) };
+WithRadio.parameters = { ...WithRadio.parameters, design: figmaDesign(["5851-11464", "라디오 버튼"]) };
+WithSwitch.parameters = { ...WithSwitch.parameters, design: figmaDesign(["5851-11475", "스위치"]) };
+ChoiceCard.parameters = { ...ChoiceCard.parameters, design: figmaDesign(["5851-11481", "선택 카드"]) };
+FieldGroup.parameters = { ...FieldGroup.parameters, design: figmaDesign(["5851-11499", "입력 필드 그룹"]) };
+ResponsiveLayout.parameters = { ...ResponsiveLayout.parameters, design: figmaDesign(["5851-11517", "반응형 레이아웃"]) };

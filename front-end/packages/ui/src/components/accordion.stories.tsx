@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Accordion } from "./accordion";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/A/Accordion",
@@ -24,3 +25,10 @@ export const Card: Story = { render: () => <section className="grid w-full max-w
   <header><h3 className="font-semibold">구독 및 청구</h3><p className="text-sm text-muted-foreground">계정, 요금제, 결제 및 해지에 관한 자주 묻는 질문입니다.</p></header>
   <Accordion items={[{"title":"어떤 구독 요금제가 있나요?","content":"입문형, 전문가형, 기업형 요금제가 있습니다. 요금제에 따라 저장공간, API 접근, 우선 지원 및 협업 기능이 달라집니다."},{"title":"요금은 어떻게 청구되나요?","content":"월간 및 연간 요금제를 제공합니다. 요금은 결제 주기 시작일에 청구되며 언제든 해지할 수 있습니다. 모든 요금제에 자동 백업과 연중무휴 지원, 무제한 팀원이 포함됩니다."},{"title":"구독을 어떻게 해지하나요?","content":"구독 설정에서 확인할 수 있습니다."}]} defaultValue={["어떤 구독 요금제가 있나요?"]} />
 </section> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-451", "Accordion"]) };
+Multiple.parameters = { ...Multiple.parameters, design: figmaDesign(["5851-3932", "여러 항목"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-3939", "비활성"]) };
+Bordered.parameters = { ...Bordered.parameters, design: figmaDesign(["5851-3946", "테두리"]) };
+Card.parameters = { ...Card.parameters, design: figmaDesign(["5851-3953", "카드"]) };

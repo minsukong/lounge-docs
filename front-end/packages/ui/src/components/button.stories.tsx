@@ -4,6 +4,7 @@ import { ArrowUpRight, GitBranch } from "lucide-react";
 import { Spinner } from "./spinner";
 import { ButtonGroup } from "./button-group";
 import { Button } from "./button";
+import { figmaDesign } from "../dev/figma-design";
 
 const variants = [
   ["default", "기본"],
@@ -51,3 +52,19 @@ export const Group: Story = { render: () => <div className="flex items-center ga
 export const AsChild: Story = { render: () => <Button render={<a href="#login" />} nativeButton={false}>로그인</Button> };
 
 export const Icon: Story = { render: () => <Button size="icon" variant="secondary" aria-label="추가"><LoungeIcon name="circle-fading-plus" /></Button> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5836-12812", "Dialog 하단 버튼"]) };
+Outline.parameters = { ...Outline.parameters, design: figmaDesign(["5851-5143", "테두리형"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-5119", "크기"]) };
+Icon.parameters = { ...Icon.parameters, design: figmaDesign(["5851-5188", "아이콘"]) };
+Primary.parameters = { ...Primary.parameters, design: figmaDesign(["5851-5134", "기본"]) };
+Secondary.parameters = { ...Secondary.parameters, design: figmaDesign(["5851-5152", "보조"]) };
+Ghost.parameters = { ...Ghost.parameters, design: figmaDesign(["5851-5161", "고스트 버튼"]) };
+Destructive.parameters = { ...Destructive.parameters, design: figmaDesign(["5851-5170", "위험 동작"]) };
+Link.parameters = { ...Link.parameters, design: figmaDesign(["5851-5179", "링크"]) };
+WithIcon.parameters = { ...WithIcon.parameters, design: figmaDesign(["5851-5194", "아이콘 포함"]) };
+Rounded.parameters = { ...Rounded.parameters, design: figmaDesign(["5851-5209", "둥근 모서리"]) };
+WithSpinner.parameters = { ...WithSpinner.parameters, design: figmaDesign(["5851-5215", "스피너"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-5221", "버튼 그룹"]) };
+AsChild.parameters = { ...AsChild.parameters, design: figmaDesign(["5851-5232", "자식 요소에 스타일 적용"]) };

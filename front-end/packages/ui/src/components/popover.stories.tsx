@@ -3,6 +3,7 @@ import { useId } from "react";
 import { Popover } from "./popover";
 import { Input } from "./input";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/P–R/Popover",
@@ -29,3 +30,8 @@ export const Align: StoryObj<typeof meta> = { tags: ["open-state"],
     <div className="flex h-28 w-[512px] max-w-full items-start justify-between">{([["start","시작"],["center","가운데"],["end","끝"]] as const).map(([align,label]) => <Popover defaultOpen showClose={false} popupClassName="w-40" key={align} label={label} align={align}><p>{label} 정렬</p></Popover>)}</div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5851-14964", "기본 예시"]) };
+Open.parameters = { ...Open.parameters, design: figmaDesign(["5843-5631", "트리거에 붙는 선택 패널"]) };
+Align.parameters = { ...Align.parameters, design: figmaDesign(["5851-14972", "정렬"]) };

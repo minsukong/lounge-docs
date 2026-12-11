@@ -1,6 +1,7 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Progress } from "./progress";
+import { figmaDesign } from "../dev/figma-design";
 
 function Example({ value }: { value: number }) {
   return <div className="grid w-full max-w-96 gap-3">
@@ -25,3 +26,7 @@ export const Controlled: StoryObj<typeof meta> = {
     return <div className="grid max-w-96 gap-4"><Example value={value} /><input type="range" aria-label="진행률" value={value} onChange={event => setValue(Number(event.target.value))} /></div>;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5791", "Group"]) };
+Controlled.parameters = { ...Controlled.parameters, design: figmaDesign(["5851-15015", "외부 상태로 제어"]) };

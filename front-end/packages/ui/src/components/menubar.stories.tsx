@@ -3,6 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { fn } from "storybook/test";
 import { Menubar } from "./menubar";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Menubar",
@@ -45,3 +46,9 @@ export const WithIcons: StoryObj<typeof meta> = { tags: ["open-state"],
     <Menubar menus={[{label:"파일",defaultOpen:true,actions:[{label:"새 파일",icon:<File size={16} />,shortcut:"⌘N"},{label:"폴더 열기",icon:<FolderOpen size={16} />},{label:"저장",icon:<Save size={16} />,shortcut:"⌘S"}]},{label:"더 보기",actions:[{label:"설정"}]}]} />
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Open.parameters = { ...Open.parameters, design: figmaDesign(["5843-4851", "Menubar"]) };
+Radio.parameters = { ...Radio.parameters, design: figmaDesign(["5851-13823", "라디오 버튼"]) };
+Submenu.parameters = { ...Submenu.parameters, design: figmaDesign(["5851-13834", "하위 메뉴"]) };
+WithIcons.parameters = { ...WithIcons.parameters, design: figmaDesign(["5851-13845", "아이콘 포함"]) };

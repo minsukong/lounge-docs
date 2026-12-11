@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { HoverCard } from "./hover-card";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Hover Card",
@@ -22,3 +23,7 @@ export const Sides: StoryObj<typeof meta> = { tags: ["open-state"],
     <div className="relative h-[310px] w-[660px] max-w-full">{([["left","왼쪽"],["top","위쪽"],["bottom","아래쪽"],["right","오른쪽"]] as const).map(([side,label]) => <div key={side} className="absolute" style={({left:{left:260,top:17},top:{left:458,top:74},bottom:{left:99,top:158},right:{left:353,top:175}})[side]}><HoverCard defaultOpen href={"#"+side} label={label} side={side} triggerClassName="border border-primary bg-background text-primary" popupClassName="w-64"><strong>호버 카드</strong><p>툴팁 카드가 트리거 {side === "top" ? "위" : side === "bottom" ? "아래" : label}에 표시됩니다.</p></HoverCard></div>)}</div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Open.parameters = { ...Open.parameters, design: figmaDesign(["5843-3910", "Hover card"]) };
+Sides.parameters = { ...Sides.parameters, design: figmaDesign(["5851-11888", "열리는 방향"]) };

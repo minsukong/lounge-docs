@@ -5,6 +5,7 @@ import { InputGroup } from "./input-group";
 import { LoungeIcon } from "./icon";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Kbd } from "./kbd";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Kbd",
@@ -33,3 +34,9 @@ export const WithInputGroup: StoryObj<typeof meta> = {
     <InputGroup className="max-w-sm"><LoungeIcon name="search" /><input aria-label="검색" placeholder="검색…" /><Kbd>⌘ K</Kbd><Info aria-hidden className="text-muted-foreground" /></InputGroup>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4638", "Kbd group"]) };
+WithButton.parameters = { ...WithButton.parameters, design: figmaDesign(["5851-13730", "버튼"]) };
+WithTooltip.parameters = { ...WithTooltip.parameters, design: figmaDesign(["5851-13741", "툴팁"]) };
+WithInputGroup.parameters = { ...WithInputGroup.parameters, design: figmaDesign(["5851-13749", "입력 그룹"]) };

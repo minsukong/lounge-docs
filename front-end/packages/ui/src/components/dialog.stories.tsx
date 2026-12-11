@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Input } from "./input";
 import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, DialogClose, DialogHeader, DialogFooter } from "./dialog";
+import { figmaDesign } from "../dev/figma-design";
 const meta = { title: "Components/D–F/Dialog", component: Dialog, tags: ["autodocs"], args: { children: <>
   <DialogTrigger render={<Button variant="outline" />}>Share link</DialogTrigger>
   <DialogContent className="w-[28rem] max-w-[calc(100%-2rem)] sm:max-w-[28rem]">
@@ -40,3 +41,9 @@ export const ScrollableContent: StoryObj<typeof meta> = { tags: ["open-state"],
       </DialogContent></Dialog>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-3014", "Dialog"]) };
+NoCloseButton.parameters = { ...NoCloseButton.parameters, design: figmaDesign(["5851-9974", "닫기 버튼 없는 구성"]) };
+StickyFooter.parameters = { ...StickyFooter.parameters, design: figmaDesign(["5851-9979", "고정 푸터"]) };
+ScrollableContent.parameters = { ...ScrollableContent.parameters, design: figmaDesign(["5851-10005", "스크롤 가능한 콘텐츠"]) };

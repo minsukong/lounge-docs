@@ -48,6 +48,14 @@ Figma의 `components/button/height/default`, Tokens Studio의 `components.button
 
 [Tokens Studio Figma 변수 가져오기](https://docs.tokens.studio/figma/import/variables/) · [Tokens Studio Figma 내보내기](https://docs.tokens.studio/figma/export/)
 
+## 다크 모드 지원 범위
+
+다크 모드는 현재 필수 대상이 아니며 추후 별도로 제대로 정비합니다. 지금은 지원 수준으로만 대응합니다.
+
+- 새 색 역할을 추가할 때 Dark 값은 Figma 변수에 있으면 연결하고, 없으면 기존 역할 중 가까운 값을 둡니다. Dark 값 확정을 위해 작업을 멈추지 않습니다.
+- Dark 모드에서는 글자·아이콘이 배경과 구분되어 읽을 수 있는지 정도만 확인하고, 시안 수준의 세부 일치는 검수 완료 조건에서 제외합니다.
+- 화면 전용 색은 Light 기준으로 기존 토큰 중 가까운 것을 우선 사용합니다.
+
 ## 5. 현재 적용과 후속 변경
 
 Button·Icon Button·Input과 Badge·Checkbox·Textarea는 Figma에서 확인한 치수와 상태를 코드에 반영했습니다. Dark `background`는 Figma의 실제 `mode/background` 연결인 `neutral/900`을 기준으로 합니다. Header·화면 여백과 소셜 로그인은 해당 컴포넌트를 작업할 때 사용처를 확인하고 채택합니다.

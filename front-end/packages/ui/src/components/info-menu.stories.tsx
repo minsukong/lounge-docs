@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { InfoMenu } from "./info-menu";
+import { figmaDesign } from "../dev/figma-design";
 const meta = {
   title: "Components/H–I/Info Menu",
   component: InfoMenu,
@@ -22,3 +23,6 @@ const meta = {
 } satisfies Meta<typeof InfoMenu>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4144", "Info Menu"], ["5851-11935", "정보 메뉴 · 적용 예시"]) };

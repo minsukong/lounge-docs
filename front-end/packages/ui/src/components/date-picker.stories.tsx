@@ -9,6 +9,7 @@ import { cn } from "../lib/utils";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { DatePicker } from "./date-picker";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Date Picker", component: DatePicker, tags: ["autodocs"],
@@ -82,3 +83,11 @@ export const NaturalLanguagePicker: StoryObj<typeof meta> = { tags: ["open-state
       icon={<CalendarDays aria-hidden />} iconLabel="달력에서 선택" hint={<>게시물이 {formatKo(date)}에 공개됩니다.</>} />;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-2926", "Group"]) };
+Range.parameters = { ...Range.parameters, design: figmaDesign(["5851-9618", "범위 선택"]) };
+DateAndTime.parameters = { ...DateAndTime.parameters, design: figmaDesign(["5851-9833", "시간 선택"]) };
+Birthday.parameters = { ...Birthday.parameters, design: figmaDesign(["5851-9723", "생년월일"]) };
+InputDate.parameters = { ...InputDate.parameters, design: figmaDesign(["5851-9774", "입력창"]) };
+NaturalLanguagePicker.parameters = { ...NaturalLanguagePicker.parameters, design: figmaDesign(["5851-9904", "자연어 날짜 입력"]) };

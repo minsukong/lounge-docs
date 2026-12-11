@@ -3,6 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useId } from "react";
 import { Checkbox } from "./checkbox";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   id: "components-checkbox", title: "Components/C/Checkbox",
@@ -44,3 +45,10 @@ export const WithTable: StoryObj<typeof meta> = {
     <Table><thead><tr><th aria-label="선택" /><th>이름</th><th>이메일</th><th>역할</th></tr></thead><tbody>{[["Sarah Chen","sarah.chen@example.com","관리자"],["Marcus Rodriguez","marcus.rodriguez@example.com","사용자"],["Priya Patel","priya.patel@example.com","사용자"],["David Kim","david.kim@example.com","편집기"]].map(([name,email,role]) => <tr key={email}><td><Checkbox aria-label={name+" 선택"} /></td><td>{name}</td><td>{email}</td><td>{role}</td></tr>)}</tbody></Table>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-2099", "Checkbox"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-6358", "비활성"]) };
+Description.parameters = { ...Description.parameters, design: figmaDesign(["5851-6340", "설명"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-6373", "그룹"]) };
+WithTable.parameters = { ...WithTable.parameters, design: figmaDesign(["5851-6385", "표"]) };

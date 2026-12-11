@@ -27,6 +27,6 @@ export function HeaderAction({ icon, label, count, unread, ...props }: Omit<Reac
   return <button type="button" {...props} aria-label={label} className={cn("relative grid size-6 place-items-center rounded-sm focus-visible:ring-2", props.className)}>
     <LoungeIcon name={icon} />
     {count !== undefined && count > 0 ? <span aria-hidden className="absolute -right-0.5 top-0 grid min-w-3.5 place-items-center rounded-full border border-background bg-destructive px-0.5 text-[0.625rem] leading-3 text-white">{count}</span>
-      : unread && <span aria-hidden className="absolute right-0 top-0 size-1.5 rounded-full border border-background bg-destructive" />}
+      : unread && <span aria-hidden className="absolute right-0 top-0 size-1 rounded-full bg-destructive" />}
   </button>;
 }

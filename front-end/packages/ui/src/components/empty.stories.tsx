@@ -5,6 +5,7 @@ import { LoungeIcon } from "./icon";
 import { Bell, Info, RefreshCw } from "lucide-react";
 import { Button } from "./button";
 import { Empty, EmptyHeader } from "./empty";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Empty",
@@ -46,3 +47,10 @@ export const WithInputGroup: StoryObj<typeof meta> = {
     <Empty variant="default" className="max-w-[40rem]"><EmptyHeader title="404 · 페이지를 찾을 수 없음">찾고 있는 페이지가 없습니다. 아래에서 필요한 항목을 검색해 주세요.</EmptyHeader><InputGroup className="max-w-72"><LoungeIcon name="search" aria-hidden /><input aria-label="검색" placeholder="입력란" /><Info aria-hidden className="text-muted-foreground" /></InputGroup><small className="text-sm text-muted-foreground">도움이 필요하신가요? 고객지원에 문의하세요.</small></Empty>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-3160", "Outline"]) };
+Background.parameters = { ...Background.parameters, design: figmaDesign(["5851-11355", "배경"]) };
+WithAvatar.parameters = { ...WithAvatar.parameters, design: figmaDesign(["5851-11367", "아바타"]) };
+WithAvatarGroup.parameters = { ...WithAvatarGroup.parameters, design: figmaDesign(["5851-11379", "아바타 그룹"]) };
+WithInputGroup.parameters = { ...WithInputGroup.parameters, design: figmaDesign(["5851-11391", "입력 그룹"]) };

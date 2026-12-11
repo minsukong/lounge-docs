@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { RadioGroup } from "./radio-group";
+import { figmaDesign } from "../dev/figma-design";
 
 const options = [
   { value: "default", label: "Default", description: "Standard spacing for most use cases." },
@@ -32,3 +33,10 @@ export const Fieldset: StoryObj<typeof meta> = {
     <fieldset><legend>구독 요금제</legend><p>연간 및 평생 요금제를 이용하면 비용을 줄일 수 있습니다.</p><RadioGroup hideLabel label="구독 요금제" options={["월간($9.99/월)","연간($99.99/년)","평생 이용권($299.99)"]} /></fieldset>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6138", "RadioGroup"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-15334", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-15341", "오류 상태"]) };
+ChoiceCard.parameters = { ...ChoiceCard.parameters, design: figmaDesign(["5851-15311", "선택 카드"]) };
+Fieldset.parameters = { ...Fieldset.parameters, design: figmaDesign(["5851-15321", "입력 필드 묶음"]) };

@@ -9,6 +9,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useId, useState, type ComponentProps } from "react";
 import { Input } from "./input";
 import { Label } from "./label";
+import { figmaDesign } from "../dev/figma-design";
 
 function InputExample({ error, ...args }: ComponentProps<typeof Input> & { error?: string }) {
   const id = "page-input-" + useId() + "-0";
@@ -115,3 +116,18 @@ export const Form: StoryObj<typeof meta> = {
     <form onSubmit={event => event.preventDefault()} className="grid max-w-sm gap-4"><Field label="이름" defaultValue="Evil Rabbit" /><Field label="이메일" type="email" defaultValue="john@example.com" description="이메일 주소를 다른 사람과 공유하지 않습니다." /><Field label="휴대폰 번호" type="tel" placeholder="+1 (555) 123-4567" /><label>국가<NativeSelect defaultValue="미국"><option>미국</option></NativeSelect></label><Field label="주소" defaultValue="123 Main st" /><div className="flex gap-2"><Button type="reset" variant="secondary">취소</Button><Button type="submit">제출</Button></div></form>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5836-13052", "Field에 배치"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-12272", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-12279", "오류 상태"]) };
+Basic.parameters = { ...Basic.parameters, design: figmaDesign(["5851-12248", "기본"]) };
+FieldGroup.parameters = { ...FieldGroup.parameters, design: figmaDesign(["5851-12258", "입력 필드 그룹"]) };
+File.parameters = { ...File.parameters, design: figmaDesign(["5851-12286", "파일"]) };
+Inline.parameters = { ...Inline.parameters, design: figmaDesign(["5851-12293", "인라인 배치"]) };
+Grid.parameters = { ...Grid.parameters, design: figmaDesign(["5851-12299", "그리드"]) };
+Required.parameters = { ...Required.parameters, design: figmaDesign(["5851-12309", "필수"]) };
+WithBadge.parameters = { ...WithBadge.parameters, design: figmaDesign(["5851-12316", "배지"]) };
+WithInputGroup.parameters = { ...WithInputGroup.parameters, design: figmaDesign(["5851-12322", "입력 그룹"]) };
+WithButtonGroup.parameters = { ...WithButtonGroup.parameters, design: figmaDesign(["5851-12328", "버튼 그룹"]) };
+Form.parameters = { ...Form.parameters, design: figmaDesign(["5851-12336", "폼"]) };

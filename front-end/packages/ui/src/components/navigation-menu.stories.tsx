@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { NavigationMenu } from "./navigation-menu";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Navigation Menu",
@@ -21,3 +22,7 @@ export const Dropdown: Story = { tags: ["open-state"],
     { label: "컴포넌트", href: "#components" }, { label: "문서", href: "#docs" },
   ]} />,
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5159", "Navigation Menu · Focus 검토"]) };
+Dropdown.parameters = { ...Dropdown.parameters, design: figmaDesign(["5851-14528", "기본 예시"]) };

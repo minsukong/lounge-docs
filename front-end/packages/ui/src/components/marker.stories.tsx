@@ -3,6 +3,7 @@ import { GitBranch, Search, FileText, BookOpenCheck, RotateCcw } from "lucide-re
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Marker } from "./marker";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Marker",
@@ -44,3 +45,12 @@ export const LinksAndButtons: StoryObj<typeof meta> = {
     <div className="grid justify-items-start gap-2"><Marker><a className="flex items-center gap-2" href="#pull-request"><GitBranch size={16} />풀 리퀘스트 보기</a></Marker><Marker><Button size="xs" variant="ghost"><RotateCcw />이 변경 되돌리기</Button></Marker></div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4807", "Group"]) };
+Status.parameters = { ...Status.parameters, design: figmaDesign(["5851-13782", "상태"]) };
+Shimmer.parameters = { ...Shimmer.parameters, design: figmaDesign(["5851-13788", "반짝임 효과"]) };
+Separator.parameters = { ...Separator.parameters, design: figmaDesign(["5851-13794", "구분선"]) };
+Border.parameters = { ...Border.parameters, design: figmaDesign(["5851-13801", "테두리"]) };
+WithIcon.parameters = { ...WithIcon.parameters, design: figmaDesign(["5851-13808", "아이콘 포함"]) };
+LinksAndButtons.parameters = { ...LinksAndButtons.parameters, design: figmaDesign(["5851-13815", "링크와 버튼"]) };

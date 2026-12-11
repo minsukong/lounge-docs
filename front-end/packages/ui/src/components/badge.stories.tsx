@@ -3,6 +3,7 @@ import { LoungeIcon } from "./icon";
 import { ArrowUpRight } from "lucide-react";
 import { Spinner } from "./spinner";
 import { Badge } from "./badge";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = { id: "components-badge", title: "Components/B/Badge", component: Badge, tags: ["autodocs"], args: { children: "안내" } } satisfies Meta<typeof Badge>;
 export default meta;
@@ -23,3 +24,9 @@ export const CustomColors: Story = {
     <Badge className="bg-[#faf5ff] text-[#7e22ce]">보라</Badge>
     <Badge className="bg-[#fdefec] text-[#8a240f]">빨강</Badge></div>,
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-980", "With icon"]) };
+WithSpinner.parameters = { ...WithSpinner.parameters, design: figmaDesign(["5851-4709", "스피너 포함"]) };
+Link.parameters = { ...Link.parameters, design: figmaDesign(["5851-4715", "링크"]) };
+CustomColors.parameters = { ...CustomColors.parameters, design: figmaDesign(["5851-4724", "사용자 지정 색상"]) };

@@ -5,6 +5,7 @@ import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, D
 import { NativeSelect } from "./native-select";
 import { Questionnaire } from "./questionnaire";
 import { userEvent, within } from "storybook/test";
+import { figmaDesign } from "../dev/figma-design";
 
 function Example() {
   const [answer, setAnswer] = useState("");
@@ -124,3 +125,18 @@ export const CustomProgress: Story = { render: () => <SurveyExample mode="Custom
 export const AnimatedItems: Story = { render: () => <SurveyExample mode="AnimatedItems" /> };
 export const Card: Story = { render: () => <SurveyExample mode="Card" /> };
 export const WithDialog: Story = { tags: ["open-state"], render: () => <SurveyExample mode="Dialog" /> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-5999", "Questionnaire"]) };
+FreeformAnswer.parameters = { ...FreeformAnswer.parameters, design: figmaDesign(["5851-15077", "자유 서술형 답변"]) };
+ExplicitSkip.parameters = { ...ExplicitSkip.parameters, design: figmaDesign(["5851-15094", "명시적 건너뛰기"]) };
+Shortcuts.parameters = { ...Shortcuts.parameters, design: figmaDesign(["5851-15112", "단축키"]) };
+CustomValidation.parameters = { ...CustomValidation.parameters, design: figmaDesign(["5851-15130", "사용자 지정 검증"]) };
+Controlled.parameters = { ...Controlled.parameters, design: figmaDesign(["5851-15150", "외부 상태로 제어"]) };
+Resume.parameters = { ...Resume.parameters, design: figmaDesign(["5851-15171", "다시 시작"]) };
+ConditionalItems.parameters = { ...ConditionalItems.parameters, design: figmaDesign(["5851-15192", "조건부 항목"]) };
+NavigationState.parameters = { ...NavigationState.parameters, design: figmaDesign(["5851-15209", "탐색 상태"]) };
+CustomProgress.parameters = { ...CustomProgress.parameters, design: figmaDesign(["5851-15227", "사용자 지정 진행률"]) };
+AnimatedItems.parameters = { ...AnimatedItems.parameters, design: figmaDesign(["5851-15248", "항목 애니메이션"]) };
+Card.parameters = { ...Card.parameters, design: figmaDesign(["5851-15266", "카드"]) };
+WithDialog.parameters = { ...WithDialog.parameters, design: figmaDesign(["5851-15287", "다이얼로그"]) };

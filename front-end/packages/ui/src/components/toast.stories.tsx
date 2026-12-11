@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useCallback, useState } from "react";
 import { Button } from "./button";
 import { Toast } from "./toast";
+import { figmaDesign } from "../dev/figma-design";
 
 function Example({status}: {status?: "success" | "error" | "info" | "warning"}) {
   const text = status ? { success: "이벤트가 생성됐습니다.", info: "행사 시작 10분 전까지 도착해 주세요.", warning: "이벤트 시작 시간은 오전 8시 이후로 설정해 주세요.", error: "이벤트를 만들지 못했습니다." }[status] : "Event has been created";
@@ -39,3 +40,11 @@ export const PromiseResult: Story = {
     <Toast status={status ?? undefined} message={status === "pending" ? "이벤트 생성 중…" : status === "success" ? "이벤트가 생성됐습니다." : ""} onDismiss={close} /></>;
   },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7669", "Toast"]) };
+Success.parameters = { ...Success.parameters, design: figmaDesign(["5851-16978", "성공"]) };
+ErrorStatus.parameters = { ...ErrorStatus.parameters, design: figmaDesign(["5851-17020", "오류"]) };
+Info.parameters = { ...Info.parameters, design: figmaDesign(["5851-16992", "안내"]) };
+Warning.parameters = { ...Warning.parameters, design: figmaDesign(["5851-17006", "경고"]) };
+PromiseResult.parameters = { ...PromiseResult.parameters, design: figmaDesign(["5851-17034", "비동기 처리"]) };

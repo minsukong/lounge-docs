@@ -5,6 +5,7 @@ import {
 } from "lucide-react";
 import { fn } from "storybook/test";
 import { Command } from "./command";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = { title: "Components/C/Command", component: Command, tags: ["autodocs"], args: { placeholder: "Type a command or search...", groupLabel: "Suggestions", actions: ["Calendar", "Search Emoji", "Calculator"].map(label => ({ label, run: fn() })) } } satisfies Meta<typeof Command>;
 export default meta;
@@ -37,3 +38,9 @@ export const Scrollable: Story = {
     item("도구", "계산기", Calculator), item("도구", "달력", Calendar), item("도구", "이미지 편집기", Image), item("도구", "코드 편집기", Code),
   ] },
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-2322", "Dialog"]) };
+Shortcuts.parameters = { ...Shortcuts.parameters, design: figmaDesign(["5851-7647", "단축키"]) };
+Groups.parameters = { ...Groups.parameters, design: figmaDesign(["5851-7659", "그룹 목록"]) };
+Scrollable.parameters = { ...Scrollable.parameters, design: figmaDesign(["5851-7678", "스크롤 가능"]) };

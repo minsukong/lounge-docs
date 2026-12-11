@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { AppWindow, Code } from "lucide-react";
 import { Tabs } from "./tabs";
+import { figmaDesign } from "../dev/figma-design";
 
 const items = [{ label: "Overview" }, { label: "Analytics" }, { label: "Reports" }];
 const meta = {
@@ -19,3 +20,9 @@ export const WithContent: Story = { render: () => <Tabs label="라운지 정보"
 
 export const Disabled: Story = { render: () => <Tabs label="메뉴" items={[{ label: "홈" }, { label: "비활성", disabled: true }]} /> };
 export const Icons: Story = { render: () => <Tabs label="보기" items={[{ label: "미리보기", icon: <AppWindow size={16} /> }, { label: "코드", icon: <Code size={16} /> }]} /> };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5836-13256", "탭과 콘텐츠 영역"]) };
+Vertical.parameters = { ...Vertical.parameters, design: figmaDesign(["5851-16936", "세로 배치"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-16943", "비활성"]) };
+Icons.parameters = { ...Icons.parameters, design: figmaDesign(["5851-16949", "아이콘"]) };

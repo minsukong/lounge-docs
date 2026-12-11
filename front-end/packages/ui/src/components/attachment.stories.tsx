@@ -5,6 +5,7 @@ import { Check, CircleFadingPlus, Clock, Copy, FileCode, FileSearch, FileText, L
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Attachment } from "./attachment";
+import { figmaDesign } from "../dev/figma-design";
 
 const files = [
   ["workspace.png", "PNG · 820 KB", new URL("../dev/assets/forms/workspace.png", import.meta.url).href],
@@ -68,3 +69,10 @@ export const Trigger: StoryObj<typeof meta> = {
     </Dialog>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-755", "Attachment group"]) };
+States.parameters = { ...States.parameters, design: figmaDesign(["5851-4310", "상태"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-4319", "크기"]) };
+Group.parameters = { ...Group.parameters, design: figmaDesign(["5851-4326", "그룹"]) };
+Trigger.parameters = { ...Trigger.parameters, design: figmaDesign(["5851-4334", "트리거"]) };

@@ -21,6 +21,8 @@
   --border: #DCE0E4;
   --input: #DCE0E4;
   --ring: #8B95A1;
+  --sidebar: #F4F5F7;
+  --bottom-menu-foreground: #4E5968;
   --lounge-radius-sm: 0.25rem;
   --lounge-radius-md: 0.5rem;
   --lounge-radius-lg: 0.625rem;
@@ -62,6 +64,9 @@
   --icon-button-icon-size-xs: 0.75rem;
   --icon-button-icon-size-default: 1rem;
   --icon-button-primary-hover-opacity: 0.8;
+  --floating-button-height: 2.25rem;
+  --floating-button-width: 5.6875rem;
+  --floating-button-icon-only-size: 2.5rem;
   --sales-header-cart-count-size: 1.0625rem;
   --sales-header-cart-count-offset: 1.125rem;
   --sales-header-cart-count-background: #FF3636;
@@ -105,6 +110,8 @@
   --border: #4E5968;
   --input: #131920;
   --ring: #8B95A1;
+  --sidebar: #131920;
+  --bottom-menu-foreground: #B0B8C1;
 }
 @theme inline {
   --color-background: var(--background);
@@ -127,6 +134,8 @@
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-bottom-menu-foreground: var(--bottom-menu-foreground);
   --radius-sm: var(--lounge-radius-sm);
   --radius-md: var(--lounge-radius-md);
   --radius-lg: var(--lounge-radius-lg);

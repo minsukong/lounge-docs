@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Skeleton } from "./skeleton";
+import { figmaDesign } from "../dev/figma-design";
 
 
 const meta = {
@@ -40,3 +41,11 @@ export const TableRow: StoryObj<typeof meta> = {
     <div className="flex h-10 w-[306px] max-w-full items-center gap-3"><Skeleton shape="avatar" className="size-8" /><Skeleton shape="text" className="flex-1" /><Skeleton shape="text" className="w-16" /></div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6954", "Skeleton"]) };
+Card.parameters = { ...Card.parameters, design: figmaDesign(["5851-16455", "카드"]) };
+Text.parameters = { ...Text.parameters, design: figmaDesign(["5851-16464", "텍스트"]) };
+Form.parameters = { ...Form.parameters, design: figmaDesign(["5851-16471", "폼"]) };
+Table.parameters = { ...Table.parameters, design: figmaDesign(["5851-16482", "표 · 1"]) };
+TableRow.parameters = { ...TableRow.parameters, design: figmaDesign(["5851-16506", "표 · 2"]) };

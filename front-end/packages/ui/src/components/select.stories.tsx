@@ -2,6 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { Select } from "./select";
 import { Switch } from "./switch";
+import { figmaDesign } from "../dev/figma-design";
 
 function Example(props: { defaultOpen?: boolean; disabled?: boolean; invalid?: boolean }) {
   const [align, setAlign] = useState(false);
@@ -34,3 +35,10 @@ export const Scrollable: StoryObj<typeof meta> = { tags: ["open-state"],
     <div className="max-w-xs [&_[role=listbox]]:max-h-60"><Select defaultOpen label="시간대" defaultValue="동부 표준시" options={[{label:"북아메리카",items:["동부 표준시","중부 표준시","산악 표준시","태평양 표준시","알래스카 표준시"]},{label:"유럽 및 아프리카",items:["그리니치 표준시","중앙유럽 표준시","동유럽 표준시","서유럽 서머타임","중앙아프리카 표준시","모스크바 시간"]},{label:"아시아",items:["인도 표준시","중국 표준시","일본 표준시","한국 표준시"]}]} /></div>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6579", "Field group"]) };
+Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-15936", "비활성"]) };
+Invalid.parameters = { ...Invalid.parameters, design: figmaDesign(["5851-15946", "오류 상태"]) };
+Groups.parameters = { ...Groups.parameters, design: figmaDesign(["5851-15924", "그룹 목록"]) };
+Scrollable.parameters = { ...Scrollable.parameters, design: figmaDesign(["5851-15930", "스크롤 가능"]) };

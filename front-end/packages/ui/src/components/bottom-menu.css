@@ -1,0 +1,22 @@
+.lounge-bottom-ripple {
+  position: absolute;
+  border-radius: 9999px;
+  background: var(--foreground);
+  opacity: 0.12;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0);
+  animation: lounge-bottom-ripple 650ms ease-out forwards;
+}
+
+@keyframes lounge-bottom-ripple {
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lounge-bottom-ripple {
+    display: none;
+  }
+}

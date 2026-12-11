@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { IconButton } from "./icon-button";
+import { figmaDesign } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Icon Button",
@@ -26,3 +27,9 @@ export const Rounded: StoryObj<typeof meta> = {
     <IconButton variant="secondary" label="위로"><LoungeIcon name="arrow-up" /></IconButton>
   ),
 };
+
+// Figma 원본 프레임 연결(Storybook Design 탭)
+Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-3999", "Icon Button"]) };
+Sizes.parameters = { ...Sizes.parameters, design: figmaDesign(["5851-11906", "크기"]) };
+Icon.parameters = { ...Icon.parameters, design: figmaDesign(["5851-11921", "아이콘"]) };
+Rounded.parameters = { ...Rounded.parameters, design: figmaDesign(["5851-11927", "둥근 모서리"]) };
