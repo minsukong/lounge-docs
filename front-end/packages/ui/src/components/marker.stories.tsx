@@ -3,12 +3,13 @@ import { GitBranch, Search, FileText, BookOpenCheck, RotateCcw } from "lucide-re
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Marker } from "./marker";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Marker",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "특정 텍스트나 영역에 짧은 표식으로 주목할 지점을 표시합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4783", "Marker · 컴포넌트 가이드"), docs: { description: { component: "특정 텍스트나 영역에 짧은 표식으로 주목할 지점을 표시합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

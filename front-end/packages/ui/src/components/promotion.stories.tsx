@@ -1,19 +1,15 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Promotion, PromotionWheel } from "./promotion";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/P–R/Promotion",
   component: Promotion,
   tags: ["autodocs"],
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 335 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-5814", "Promotion · 컴포넌트 가이드"), contentWidth: 335 },
   args: {
     heading: "하나카드 온라인 공항 플랫폼 프로모션",
     description: "2026.08.03 ~ 2026.12.31",

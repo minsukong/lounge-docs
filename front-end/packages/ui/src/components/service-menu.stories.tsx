@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { userEvent, within } from "storybook/test";
 import { ServiceMenu } from "./service-menu";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/S/Service Menu",
@@ -28,13 +28,9 @@ const meta = {
       { label: "다락휴 호텔", href: "#hotel", service: "hotel" },
     ],
   },
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 375 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6653", "Service Menu · 컴포넌트 가이드"), contentWidth: 375 },
 } satisfies Meta<typeof ServiceMenu>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};

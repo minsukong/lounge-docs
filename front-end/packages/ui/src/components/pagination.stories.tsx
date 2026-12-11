@@ -2,12 +2,13 @@ import { NativeSelect } from "./native-select";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Pagination } from "./pagination";
 import { useState } from "react";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/P–R/Pagination",
   tags: ["autodocs"],
-  parameters: {
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-5563", "Pagination · 컴포넌트 가이드"),
     docs: {
       description: {
         component:

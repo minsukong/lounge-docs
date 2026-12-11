@@ -9,11 +9,13 @@ import { cn } from "../lib/utils";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { DatePicker } from "./date-picker";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Date Picker", component: DatePicker, tags: ["autodocs"],
   args: { label: "날짜", placeholder: "날짜 선택", defaultMonth: "2026-02-10", locale: "ko-KR" },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-2902", "Date Picker · 컴포넌트 가이드") },
 } satisfies Meta<typeof DatePicker>;
 export default meta;
 type Story = StoryObj<typeof meta>;

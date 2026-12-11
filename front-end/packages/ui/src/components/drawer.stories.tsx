@@ -5,7 +5,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Drawer, DrawerBody, DrawerClose, DrawerDescription, DrawerPanel, DrawerTitle, DrawerTrigger } from "./drawer";
 import { DrawerExample } from "../dev/overlay-examples";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 const meta = { title: "Components/D–F/Drawer", component: Drawer, tags: ["autodocs"], args: { swipeDirection: "right", children: <>
   <DrawerTrigger render={<Button variant="outline" />}>Move Goal</DrawerTrigger>
   <DrawerPanel className="w-96 max-w-[90vw] rounded-s-xl border-s shadow-lg">
@@ -15,7 +15,10 @@ const meta = { title: "Components/D–F/Drawer", component: Drawer, tags: ["auto
     </DrawerBody>
     <footer className="grid gap-2 p-4"><DrawerClose render={<Button />}>Submit</DrawerClose><DrawerClose render={<Button variant="secondary" />}>Cancel</DrawerClose></footer>
   </DrawerPanel>
-</> } } satisfies Meta<typeof Drawer>;
+</> },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3035", "Drawer · 컴포넌트 가이드") },
+} satisfies Meta<typeof Drawer>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
 export const Opened: StoryObj<typeof meta> = { tags: ["open-state"], args: { defaultOpen: true } };

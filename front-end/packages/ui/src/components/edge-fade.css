@@ -1,0 +1,26 @@
+/*
+ * 가로로 잘리는 콘텐츠의 공통 끝 흐림(그라데이션).
+ * 오른쪽에 더 볼 내용이 남아 있을 때만 보이고, 끝에 닿으면 사라집니다.
+ * - ScrollAreaHorizontal: Base UI의 data-has-overflow-x + data-overflow-x-end
+ * - Swiper(fade), Carousel(가로형): data-edge-fade-end
+ * 바탕색이 배경(background)과 다르면 --scroll-fade 변수로 맞춥니다.
+ */
+.lounge-edge-fade::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  right: 0;
+  z-index: 1;
+  width: 2.5rem;
+  pointer-events: none;
+  background: linear-gradient(to left, var(--scroll-fade, var(--background)), transparent);
+  opacity: 0;
+  transition: opacity 150ms ease-out;
+}
+.lounge-edge-fade:is([data-edge-fade-end], [data-has-overflow-x][data-overflow-x-end])::after {
+  /* 콘텐츠를 다 가리지 않도록 연하게 둡니다(kong 요청). */
+  opacity: 0.6;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lounge-edge-fade::after { transition: none; }
+}

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { InfoMenu } from "./info-menu";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 const meta = {
   title: "Components/H–I/Info Menu",
   component: InfoMenu,
@@ -13,13 +13,9 @@ const meta = {
       { label: "이용안내", href: "#guide", kind: "guide" },
     ],
   },
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 335 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4120", "Info Menu · 컴포넌트 가이드"), contentWidth: 335 },
 } satisfies Meta<typeof InfoMenu>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};

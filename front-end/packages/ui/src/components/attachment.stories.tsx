@@ -4,8 +4,8 @@ import { Dialog, DialogContent, DialogTitle, DialogDescription, DialogTrigger } 
 import { Check, CircleFadingPlus, Clock, Copy, FileCode, FileSearch, FileText, LoaderCircle, RefreshCw, Table, X } from "lucide-react";
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { Attachment } from "./attachment";
-import { figmaDesign } from "../dev/figma-design";
+import { Attachment, AttachmentGroup } from "./attachment";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const files = [
   ["workspace.png", "PNG · 820 KB", new URL("../dev/assets/forms/workspace.png", import.meta.url).href],
@@ -17,7 +17,10 @@ const addAction = (name: string) => <Button variant="outline" size="icon-sm" ari
 
 const removeAction = (name: string, onClick: () => void = () => {}) => <Button variant="ghost" size="icon-xs" aria-label={name + " 삭제"} onClick={onClick}><X className="size-4" /></Button>;
 
-const meta = { title: "Components/A/Attachment", component: Attachment, tags: ["autodocs"], args: { name: files[0][0] } } satisfies Meta<typeof Attachment>;
+const meta = { title: "Components/A/Attachment", component: Attachment, tags: ["autodocs"], args: { name: files[0][0] },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-676", "Attachment · 컴포넌트 가이드") },
+} satisfies Meta<typeof Attachment>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {
   render: () => <div className="flex flex-wrap gap-3">{files.map(([name, status, image]) => <Attachment key={name} orientation="vertical" name={name} status={status} media={<Image alt="" src={image} width={104} height={104} unoptimized />} />)}</div>,
@@ -48,14 +51,16 @@ export const Sizes: StoryObj<typeof meta> = {
   ),
 };
 
+/** 폭을 꽉 채우는 묶음입니다. 이 Story에서만 감싸는 폭을 24rem으로 줄여 넘칠 때의 가로 스크롤(끝 흐림, PC 끌기)을 확인합니다. */
 export const Group: StoryObj<typeof meta> = {
+  decorators: [(Story) => <div className="max-w-[24rem]"><Story /></div>],
   render: () => (
-    <div role="group" aria-label="첨부 파일" className="flex max-w-[24rem] gap-2 overflow-x-auto">{([
+    <AttachmentGroup>{([
       ["briefing-notes.pdf", "PDF · 1.4 MB", <FileText key="i" aria-hidden />],
       ["workspace.png", "PNG · 820 KB", <Image key="i" alt="" src={files[0][2]} width={40} height={40} unoptimized />],
       ["customers.csv", "CSV · 18 KB", <Table key="i" aria-hidden />],
       ["renderer.tsx", "TSX · 12 KB", <FileCode key="i" aria-hidden />],
-    ] as const).map(([name, status, media]) => <div key={name} className="w-64 shrink-0 [&>div]:w-full"><Attachment name={name} status={status} media={media} actions={<>{removeAction(name)}{addAction(name)}</>} /></div>)}</div>
+    ] as const).map(([name, status, media]) => <Attachment key={name} name={name} status={status} media={media} actions={<>{removeAction(name)}{addAction(name)}</>} />)}</AttachmentGroup>
   ),
 };
 

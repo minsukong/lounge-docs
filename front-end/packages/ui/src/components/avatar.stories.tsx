@@ -2,8 +2,11 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Menu } from "@base-ui/react/menu";
 import { Plus } from "lucide-react";
 import { Avatar, AvatarGroup } from "./avatar";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/A/Avatar", component: Avatar, tags: ["autodocs"], args: { name: "사용자", imageClassName: "grayscale", src: new URL("../dev/assets/forms/avatar.svg", import.meta.url).href } } satisfies Meta<typeof Avatar>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/A/Avatar", component: Avatar, tags: ["autodocs"], args: { name: "사용자", imageClassName: "grayscale", src: new URL("../dev/assets/forms/avatar.svg", import.meta.url).href },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-775", "Avatar · 컴포넌트 가이드") },
+} satisfies Meta<typeof Avatar>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 export const Default: Story = {};

@@ -21,6 +21,23 @@ const examples = Object.entries(stories).flatMap(([file, module]) => {
   }));
 });
 
+// Figma 원본이 없는 Story. Lounge Icon은 여러 화면의 아이콘을 우리가 공통으로 모아 둔 것이라 연결 대상이 없습니다(kong 확인).
+const designPending = new Set(["icon.stories.tsx"]);
+const designTargets = Object.entries(stories).flatMap(([file, module]) => {
+  const fileName = file.split("/").at(-1) ?? file;
+  if (designPending.has(fileName)) return [];
+  const composed = composeStories(module as Parameters<typeof composeStories>[0]);
+  return Object.entries(composed).map(([name, Example]) => ({
+    name: fileName + " / " + name,
+    design: (Example as unknown as { parameters?: { design?: unknown } }).parameters?.design,
+  }));
+});
+
+// 모든 컴포넌트 Story는 Storybook Design 탭에 Figma 원본이 연결돼 있어야 합니다(meta 기본 연결 또는 Story별 연결).
+it.each(designTargets)("links $name to a Figma design", ({ design }) => {
+  expect(design).toBeTruthy();
+});
+
 it.each(examples)("renders $name", ({ Example }) => {
   const { container, baseElement } = render(<Example />);
   expect(container.childElementCount > 0 || Boolean(baseElement.querySelector("[data-base-ui-portal]"))).toBe(true);

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { ScrollArea } from "./scroll-area";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const photos = [
   ["Ornella Binni", new URL("../dev/assets/selection/ornella-binni.png", import.meta.url).href],
@@ -10,7 +10,8 @@ const photos = [
 const meta = {
   title: "Components/S/Scroll Area",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "콘텐츠가 넘치는 영역에 가로 또는 세로 스크롤을 제공합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6491", "Scroll Area · 컴포넌트 가이드"), docs: { description: { component: "콘텐츠가 넘치는 영역에 가로 또는 세로 스크롤을 제공합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

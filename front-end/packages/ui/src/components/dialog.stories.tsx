@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Input } from "./input";
 import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, DialogClose, DialogHeader, DialogFooter } from "./dialog";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 const meta = { title: "Components/D–F/Dialog", component: Dialog, tags: ["autodocs"], args: { children: <>
   <DialogTrigger render={<Button variant="outline" />}>Share link</DialogTrigger>
   <DialogContent className="w-[28rem] max-w-[calc(100%-2rem)] sm:max-w-[28rem]">
@@ -10,7 +10,10 @@ const meta = { title: "Components/D–F/Dialog", component: Dialog, tags: ["auto
     <Input readOnly aria-label="링크 공유" value="https://ui.shadcn.com/docs/installation" />
     <DialogFooter className="items-start sm:justify-start"><DialogClose render={<Button />}>Close</DialogClose></DialogFooter>
   </DialogContent>
-</> } } satisfies Meta<typeof Dialog>;
+</> },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-2990", "Dialog · 컴포넌트 가이드") },
+} satisfies Meta<typeof Dialog>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
 export const Opened: StoryObj<typeof meta> = { tags: ["open-state"], args: { defaultOpen: true } };

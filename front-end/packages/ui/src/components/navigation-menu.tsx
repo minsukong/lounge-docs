@@ -3,6 +3,7 @@
 import { NavigationMenu as Primitive } from "@base-ui/react/navigation-menu";
 import { LoungeIcon } from "./icon";
 import { cn } from "../lib/utils";
+import { ScrollAreaHorizontal } from "./scroll-area";
 
 type Destination = { label: string; href: string; current?: boolean };
 type NavigationItem = Destination | { label: string; children: Destination[] };
@@ -23,7 +24,8 @@ function Link({ item }: { item: Destination }) {
 export function NavigationMenu({ items, defaultOpen }: { items: NavigationItem[]; defaultOpen?: string }) {
   return (
     <Primitive.Root aria-label="주요 탐색" defaultValue={defaultOpen} className="max-w-full bg-background">
-      <Primitive.List className="flex max-w-full items-center overflow-x-auto border-b">
+      <ScrollAreaHorizontal role={undefined} tabIndex={-1} className="border-b">
+      <Primitive.List className="flex w-max min-w-full items-center">
         {items.map((item) => (
           <Primitive.Item key={"href" in item ? item.href : item.label} value={item.label}>
             {"children" in item ? (
@@ -40,6 +42,7 @@ export function NavigationMenu({ items, defaultOpen }: { items: NavigationItem[]
           </Primitive.Item>
         ))}
       </Primitive.List>
+      </ScrollAreaHorizontal>
       <Primitive.Portal>
         <Primitive.Positioner sideOffset={4} align="start" className="z-50">
           <Primitive.Popup className="tlds-popup w-[24.5rem] max-w-[calc(100vw-2rem)] !block !p-1">

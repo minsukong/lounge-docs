@@ -3,8 +3,11 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Bluetooth, Trash } from "lucide-react";
 import { LoungeIcon } from "./icon";
 import { AlertDialog } from "./alert-dialog";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/A/Alert Dialog", component: AlertDialog, tags: ["autodocs"], args: { trigger: "확인 창 열기", title: "Are you absolutely sure?", description: "This action cannot be undone. This will permanently delete your account and remove your data from our servers.", cancelLabel: "Cancel", confirmLabel: "Continue", onConfirm: fn() } } satisfies Meta<typeof AlertDialog>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/A/Alert Dialog", component: AlertDialog, tags: ["autodocs"], args: { trigger: "확인 창 열기", title: "Are you absolutely sure?", description: "This action cannot be undone. This will permanently delete your account and remove your data from our servers.", cancelLabel: "Cancel", confirmLabel: "Continue", onConfirm: fn() },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-574", "Alert Dialog · 컴포넌트 가이드") },
+} satisfies Meta<typeof AlertDialog>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
 export const Opened: StoryObj<typeof meta> = { tags: ["open-state"], args: { defaultOpen: true } };

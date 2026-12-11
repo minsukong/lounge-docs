@@ -46,6 +46,8 @@ Storybook은 실제 Routing, Backend 연동과 권한, Native App 기능, 배포
 - Storybook만을 위한 제품 Props, variant, Wrapper와 Mock 전용 구조를 추가하지 않습니다.
 - 중요한 사용자 동작은 재현 가능한 경우 Play 또는 프로젝트에서 합의한 Story Test로 확인합니다.
 - Storybook의 `Design` 탭에서 연결된 Figma Embed를 확인합니다.
+- 모든 컴포넌트 Story는 `Design` 탭에 Figma가 연결돼 있어야 합니다. 컴포넌트 meta의 `parameters.design`에 Figma 컴포넌트 가이드 노드(`figmaFrame`)를 기본으로 두고, 예시별 노드는 Story마다 `figmaDesign`으로 덮어씁니다. `catalog-review.test.tsx`가 연결이 빠진 Story를 실패로 잡으며, 원본이 아직 없는 Story만 `designPending` 목록에 둡니다.
+- 컴포넌트는 부모 폭을 꽉 채우게(w-full) 만들고, Story 안에서 고정 폭 래퍼(`maxWidth: 335`, `w-[335px]` 등)를 쓰지 않습니다. 검수용 기본 폭은 `parameters.contentWidth`(px 숫자 또는 "full")로만 정하고, 툴바 '콘텐츠 폭'으로 모든 Story의 폭을 바꿔 확인합니다. 상태별 열을 나란히 보이는 Story는 `contentWidthLayout: "columns"`와 `--storybook-content-width` 변수를 씁니다.
 - Autodocs는 실제 타입과 Story에서 생성하고 Props 목록을 별도 문서에 중복 작성하지 않습니다.
 - Story 파일은 실제 Component, Feature 또는 Screen UI 구현 가까이에 둡니다.
 

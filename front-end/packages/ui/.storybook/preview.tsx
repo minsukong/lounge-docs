@@ -22,6 +22,33 @@ function ViewportRoot({ viewport, children }: { viewport: string | undefined; ch
   return <>{children}</>;
 }
 
+/**
+ * 콘텐츠 폭(검수용, Storybook 전용). 컴포넌트는 부모 폭을 꽉 채우게(w-full) 만들고,
+ * Story는 parameters.contentWidth(숫자 px 또는 "full")로 기본 폭만 정합니다.
+ * 툴바 '콘텐츠 폭'으로 모든 Story의 폭을 바꿔 볼 수 있습니다.
+ * contentWidthLayout: "columns"면 감싸는 틀은 제한하지 않고, 상태별 열이 --storybook-content-width를 폭으로 씁니다.
+ */
+type ContentWidth = number | "full";
+function ContentWidthRoot({ width, columns, children }: { width: ContentWidth | undefined; columns: boolean; children: React.ReactNode }) {
+  if (width === undefined) return <>{children}</>;
+  const size = width === "full" ? "100%" : `${width}px`;
+  return (
+    <div
+      data-storybook-content-width={width}
+      style={{ "--storybook-content-width": size, width: "100%", maxWidth: columns ? undefined : size } as React.CSSProperties}
+    >
+      {children}
+    </div>
+  );
+}
+function resolveContentWidth(global: unknown, parameter: unknown): ContentWidth | undefined {
+  if (global === "full") return "full";
+  if (typeof global === "number") return global;
+  if (typeof global === "string" && /^\d+$/.test(global)) return Number(global);
+  if (parameter === "full" || typeof parameter === "number") return parameter;
+  return undefined;
+}
+
 function OpenStateExample({ docs, children }: { docs: boolean; children: React.ReactNode }) {
   const [requested, setRequested] = useState(false);
   if (requested) return <>{children}</>;
@@ -65,12 +92,31 @@ const preview: Preview & { parameters: { options: { storySort: StoryOrder } } } 
       description: "색상 모드",
       toolbar: { icon: "circlehollow", items: ["light", "dark"] },
     },
+    contentWidth: {
+      description: "콘텐츠 폭(검수용)",
+      toolbar: {
+        title: "콘텐츠 폭",
+        icon: "ruler",
+        dynamicTitle: true,
+        items: [
+          { value: "story", title: "Story 기본 폭" },
+          { value: "full", title: "꽉 채움" },
+          { value: "768", title: "768px (앱 최대)" },
+          { value: "390", title: "390px" },
+          { value: "375", title: "375px" },
+          { value: "335", title: "335px" },
+          { value: "320", title: "320px" },
+        ],
+      },
+    },
   },
-  initialGlobals: { theme: "light" },
+  initialGlobals: { theme: "light", contentWidth: "story" },
   decorators: [(Story, context) => (
     <ViewportRoot viewport={(context.globals.viewport as { value?: string } | undefined)?.value}>
       <ThemeRoot theme={context.globals.theme === "dark" ? "dark" : "light"}>
-        {context.tags.includes("open-state") ? <OpenStateExample key={context.id} docs={context.viewMode === "docs"}><Story /></OpenStateExample> : <Story />}
+        <ContentWidthRoot width={resolveContentWidth(context.globals.contentWidth, context.parameters.contentWidth)} columns={context.parameters.contentWidthLayout === "columns"}>
+          {context.tags.includes("open-state") ? <OpenStateExample key={context.id} docs={context.viewMode === "docs"}><Story /></OpenStateExample> : <Story />}
+        </ContentWidthRoot>
       </ThemeRoot>
     </ViewportRoot>
   )],

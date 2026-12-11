@@ -1,6 +1,7 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
+import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
 import { LoungeIcon } from "./icon";
 import { Indicator } from "./indicator";
 import { Banner, BannerArtwork } from "./banner";
@@ -40,7 +41,6 @@ function CardCollection({
   cards: RegisteredCard[];
   onAddCard: () => void;
 }) {
-  const [current, setCurrent] = useState(0);
   return (
     <section aria-label="내 카드" className="grid gap-4">
       <header className="flex items-center justify-between">
@@ -54,48 +54,45 @@ function CardCollection({
           카드등록
         </button>
       </header>
-      <div
-        className="flex snap-x snap-mandatory gap-3 overflow-x-auto"
-        onScroll={(event) => {
-          const node = event.currentTarget;
-          const first = node.firstElementChild as HTMLElement | null;
-          if (!first) return;
-          const step = first.offsetWidth + 12;
-          const atEnd = node.scrollLeft + node.clientWidth >= node.scrollWidth - 1;
-          setCurrent(atEnd ? cards.length - 1 : Math.round(node.scrollLeft / step));
-        }}
-      >
-        {cards.map((c) => (
-          <article
-            key={c.id}
-            className="flex w-[18.75rem] max-w-[94%] shrink-0 snap-start items-center gap-3 rounded-md border bg-card p-5"
-          >
-            {c.artwork && (
-              <div className="w-[4.25rem] shrink-0 [&_img]:h-[6.6875rem] [&_img]:w-full [&_img]:object-contain">
-                {c.artwork}
-              </div>
-            )}
-            <div className="flex min-w-0 flex-1 flex-col gap-3">
-              <div className="flex flex-col gap-1">
-                <h4 className="text-base font-medium">{c.name}</h4>
-                {(c.allowance || c.uses) && (
-                  <p className="flex flex-wrap gap-x-2 text-sm">
-                    {c.allowance && <span>{c.allowance}</span>}
-                    {c.uses && <span className="text-primary">{c.uses}</span>}
-                  </p>
+      {/* 카드가 한 장씩 맞춰 멈추는 넘기기 목록(공통 Swiper). 다음 카드가 살짝 보이도록 카드 폭을 18.75rem(최대 94%)로 둡니다. */}
+      <Swiper fade opts={{ align: "start", containScroll: "trimSnaps" }} aria-label="등록한 카드" className="grid gap-4">
+        <SwiperContent className="-ml-3">
+          {cards.map((c, index) => (
+            <SwiperSlide key={c.id} aria-label={`${index + 1} / ${cards.length}`} className="w-[18.75rem] max-w-[94%] basis-auto pl-3">
+              <article className="flex h-full items-center gap-3 rounded-md border bg-card p-5">
+                {c.artwork && (
+                  <div className="w-[4.25rem] shrink-0 [&_img]:h-[6.6875rem] [&_img]:w-full [&_img]:object-contain">
+                    {c.artwork}
+                  </div>
                 )}
-              </div>
-              {c.action}
-            </div>
-          </article>
-        ))}
-      </div>
-      {cards.length > 1 && (
-        <div className="flex justify-center">
-          <Indicator dots current={current + 1} total={cards.length} />
-        </div>
-      )}
+                <div className="flex min-w-0 flex-1 flex-col gap-3">
+                  <div className="flex flex-col gap-1">
+                    <h4 className="text-base font-medium">{c.name}</h4>
+                    {(c.allowance || c.uses) && (
+                      <p className="flex flex-wrap gap-x-2 text-sm">
+                        {c.allowance && <span>{c.allowance}</span>}
+                        {c.uses && <span className="text-primary">{c.uses}</span>}
+                      </p>
+                    )}
+                  </div>
+                  {c.action}
+                </div>
+              </article>
+            </SwiperSlide>
+          ))}
+        </SwiperContent>
+        {cards.length > 1 && <CardCollectionDots />}
+      </Swiper>
     </section>
+  );
+}
+
+function CardCollectionDots() {
+  const { selectedIndex, slideCount } = useSwiper();
+  return (
+    <div className="flex justify-center">
+      <Indicator dots current={selectedIndex + 1} total={slideCount || 1} />
+    </div>
   );
 }
 

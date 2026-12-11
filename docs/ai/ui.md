@@ -41,6 +41,7 @@ UI를 먼저 만들고 기능별로 묶는 과정에서 다음 기준으로 파�
 - 같은 종류의 UI는 이름을 정리해 한 곳에 둡니다. 예를 들어 배너(기본·CTA·히어로·광고)는 `banner.tsx` 하나에 `Banner`, `BannerSwiper`, `BannerSlide`처럼 부품으로 모으고, Storybook도 한 곳(`Components/B/Banner`)에 종류별 Story로 둡니다. `hero-banner`, `ad-banner`처럼 종류마다 파일이나 Story를 따로 만들지 않습니다.
 - 이름은 큰 개념을 앞에 둡니다(`BannerSwiper` O, `HeroBanner` X). 부득이 파일을 나눌 때도 `banner-*.tsx`처럼 같은 접두어로 시작해 목록에서 나란히 보이게 합니다.
 - 새 컴포넌트를 만들기 전에 같은 종류의 기존 컴포넌트와 Storybook 폴더(Components/A, B, H–I 등)를 먼저 찾고, 있으면 그 파일에 변형이나 부품으로 추가합니다. Storybook 폴더를 새로 만들지 않습니다.
+- 가로로 잘리는 콘텐츠(가로 스크롤 목록, 다음 카드가 걸쳐 보이는 Swiper, 화살표 Carousel)에는 공통 끝 흐림을 넣습니다. 더 볼 내용이 오른쪽에 남아 있을 때만 그라데이션이 보이고 끝에 닿으면 사라집니다. 직접 `after:` 그라데이션을 만들지 말고 `ScrollAreaHorizontal`(기본 켜짐), `<Swiper fade>`, 또는 `edge-fade.css`의 `lounge-edge-fade` 클래스 + `data-edge-fade-end`를 씁니다. 바탕색이 배경과 다르면 `--scroll-fade` 변수로 맞춥니다. 한 장씩 꽉 차게 넘기는 배너 Swiper(히어로·광고·안내)는 잘리는 콘텐츠가 없으므로 넣지 않습니다.
 
 ## 화면 폭과 반응형
 

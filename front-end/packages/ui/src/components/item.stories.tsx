@@ -5,7 +5,7 @@ import { ShieldAlert, ChevronRight, ExternalLink } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Item, ItemContent } from "./item";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const avatars = [
   new URL("../dev/assets/forms/avatar.svg", import.meta.url).href,
@@ -17,7 +17,8 @@ const imageFiles = import.meta.glob<string>("../dev/assets/item-*.png", { eager:
 const meta = {
   title: "Components/H–I/Item",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "아이콘·제목·보조 정보·우측 액션을 한 줄 목록 항목으로 묶습니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4385", "Item · 컴포넌트 가이드"), docs: { description: { component: "아이콘·제목·보조 정보·우측 액션을 한 줄 목록 항목으로 묶습니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

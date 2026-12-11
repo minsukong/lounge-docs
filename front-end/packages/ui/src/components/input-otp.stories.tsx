@@ -3,12 +3,13 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { Button } from "./button";
 import { InputOTP } from "./input-otp";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Input OTP",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "정해진 자릿수의 일회용 인증 코드를 입력받습니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4333", "Input OTP · 컴포넌트 가이드"), docs: { description: { component: "정해진 자릿수의 일회용 인증 코드를 입력받습니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

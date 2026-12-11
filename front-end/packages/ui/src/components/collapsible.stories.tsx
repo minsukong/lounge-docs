@@ -7,8 +7,11 @@ import { cn } from "../lib/utils";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Collapsible } from "./collapsible";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/C/Collapsible", component: Collapsible, args: { label: "Product details", children: <><p>This panel can be expanded or collapsed to reveal additional content.</p><Button className="w-fit" size="xs">Learn More</Button></> }, tags: ["autodocs"] } satisfies Meta<typeof Collapsible>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/C/Collapsible", component: Collapsible, args: { label: "Product details", children: <><p>This panel can be expanded or collapsed to reveal additional content.</p><Button className="w-fit" size="xs">Learn More</Button></> }, tags: ["autodocs"],
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-2203", "Collapsible · 컴포넌트 가이드") },
+} satisfies Meta<typeof Collapsible>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
 export const Expanded: StoryObj<typeof meta> = { args: { defaultOpen: true } };

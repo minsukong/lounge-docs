@@ -1,20 +1,16 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { SocialLoginButton } from "./social-login-button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/S/Social Login Button",
   component: SocialLoginButton,
   tags: ["autodocs"],
   args: { provider: "kakao", size: "lg", onClick: fn() },
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 295 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7020", "Social Login Button · 컴포넌트 가이드"), contentWidth: 295 },
 } satisfies Meta<typeof SocialLoginButton>;
 export default meta;
 type Story = StoryObj<typeof meta>;

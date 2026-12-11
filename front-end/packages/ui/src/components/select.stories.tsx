@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { Select } from "./select";
 import { Switch } from "./switch";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example(props: { defaultOpen?: boolean; disabled?: boolean; invalid?: boolean }) {
   const [align, setAlign] = useState(false);
@@ -14,7 +14,8 @@ function Example(props: { defaultOpen?: boolean; disabled?: boolean; invalid?: b
 const meta = {
   title: "Components/S/Select",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "트리거와 목록의 선택 상태를 연결하고 현재 항목에 체크를 표시합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6555", "Select · 컴포넌트 가이드"), docs: { description: { component: "트리거와 목록의 선택 상태를 연결하고 현재 항목에 체크를 표시합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

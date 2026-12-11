@@ -8,12 +8,13 @@ import { Switch } from "./switch";
 import { Button } from "./button";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Field } from "./field";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Field",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "라벨, 입력창, 도움말, 오류를 하나의 입력 단위로 묶습니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3185", "Field · 컴포넌트 가이드"), docs: { description: { component: "라벨, 입력창, 도움말, 오류를 하나의 입력 단위로 묶습니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

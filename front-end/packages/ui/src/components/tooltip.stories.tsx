@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Save } from "lucide-react";
 import { Kbd } from "./kbd";
 import { Tooltip } from "./tooltip";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const sides = [["left", "Left"], ["top", "Top"], ["bottom", "Bottom"], ["right", "Right"]] as const;
 function Example({defaultOpen}: {defaultOpen?: boolean}) {
@@ -13,7 +13,8 @@ function Example({defaultOpen}: {defaultOpen?: boolean}) {
 const meta = {
   title: "Components/T/Tooltip",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "트리거를 가리키거나 키보드로 포커스하면 방향에 맞춘 화살표와 함께 짧은 설명이 나타납니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7744", "Tooltip · 컴포넌트 가이드"), docs: { description: { component: "트리거를 가리키거나 키보드로 포커스하면 방향에 맞춘 화살표와 함께 짧은 설명이 나타납니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

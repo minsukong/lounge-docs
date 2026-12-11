@@ -3,8 +3,11 @@ import { ClipboardPaste, Copy, Pencil, Scissors, Share, Trash } from "lucide-rea
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { ContextMenu } from "./context-menu";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/C/Context Menu", component: ContextMenu, tags: ["autodocs"], args: { label: "오른쪽 클릭 또는 Shift + F10", actions: [{ label: "Back", run: fn() }, { label: "Forward", run: fn(), disabled: true }, { label: "Reload", run: fn() }] } } satisfies Meta<typeof ContextMenu>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/C/Context Menu", component: ContextMenu, tags: ["autodocs"], args: { label: "오른쪽 클릭 또는 Shift + F10", actions: [{ label: "Back", run: fn() }, { label: "Forward", run: fn(), disabled: true }, { label: "Reload", run: fn() }] },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-2347", "Context Menu · 컴포넌트 가이드") },
+} satisfies Meta<typeof ContextMenu>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};
 

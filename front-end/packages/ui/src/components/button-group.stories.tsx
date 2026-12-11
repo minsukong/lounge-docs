@@ -9,8 +9,11 @@ import { LoungeIcon } from "./icon";
 import { useState } from "react";
 import { Button } from "./button";
 import { ButtonGroup } from "./button-group";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/B/Button Group", component: ButtonGroup, tags: ["autodocs"], args: { orientation: "vertical" } } satisfies Meta<typeof ButtonGroup>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/B/Button Group", component: ButtonGroup, tags: ["autodocs"], args: { orientation: "vertical" },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1456", "Button Group · 컴포넌트 가이드") },
+} satisfies Meta<typeof ButtonGroup>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {
   render: function Example(args) {

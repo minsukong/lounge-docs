@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useCallback, useState } from "react";
 import { Button } from "./button";
 import { Toast } from "./toast";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example({status}: {status?: "success" | "error" | "info" | "warning"}) {
   const text = status ? { success: "이벤트가 생성됐습니다.", info: "행사 시작 10분 전까지 도착해 주세요.", warning: "이벤트 시작 시간은 오전 8시 이후로 설정해 주세요.", error: "이벤트를 만들지 못했습니다." }[status] : "Event has been created";
@@ -16,7 +16,8 @@ function Example({status}: {status?: "success" | "error" | "info" | "warning"}) 
 const meta = {
   title: "Components/T/Toast",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "상태 메시지를 안내하고 닫을 때 종료 애니메이션 뒤에 화면에서 제거합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7645", "Toast · 컴포넌트 가이드"), docs: { description: { component: "상태 메시지를 안내하고 닫을 때 종료 애니메이션 뒤에 화면에서 제거합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

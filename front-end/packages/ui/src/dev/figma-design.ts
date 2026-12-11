@@ -12,6 +12,7 @@ export function figmaFrame(node: string, name?: string): FigmaFrame {
 
 /** 예시가 하나면 Design 탭 하나로, 여러 개면 예시 이름별 탭으로 보여 줍니다. */
 export function figmaDesign(...frames: [node: string, name: string][]): FigmaFrame | FigmaFrame[] {
-  if (frames.length === 1) return figmaFrame(frames[0][0]);
+  // 이름을 함께 넣어 컴포넌트 기본 연결(meta)의 이름이 섞이지 않게 합니다.
+  if (frames.length === 1) return figmaFrame(frames[0][0], frames[0][1]);
   return frames.map(([node, name]) => figmaFrame(node, name));
 }

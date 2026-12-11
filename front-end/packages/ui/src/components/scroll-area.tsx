@@ -4,6 +4,7 @@ import { useRef, type PointerEvent } from "react";
 import { ScrollArea as Primitive } from "@base-ui/react/scroll-area";
 import { cn } from "../lib/utils";
 import "./scroll-area.css";
+import "./edge-fade.css";
 
 type ScrollAreaProps = Omit<React.ComponentProps<"div">, "dir"> & {
   /** 표시할 스크롤바 방향. 기본은 세로·가로 모두입니다. */
@@ -21,6 +22,8 @@ function useDragScroll(enabled: boolean) {
   return {
     onPointerDown(event: PointerEvent<HTMLDivElement>) {
       if (event.pointerType !== "mouse" || event.button !== 0) return;
+      // 버튼·입력 같은 조작 요소에서는 끌기를 시작하지 않습니다(메뉴 열기·글자 입력 등 기본 동작 유지).
+      if ((event.target as Element).closest('button, input, select, textarea, label, [role="button"], [role="combobox"], [contenteditable="true"]')) return;
       // 링크·이미지의 브라우저 기본 끌기(드래그 앤 드롭)가 시작되면 pointer 이벤트가 끊기므로 막습니다. 클릭은 그대로 발생합니다.
       event.preventDefault();
       const viewport = event.currentTarget;
@@ -85,5 +88,31 @@ function ScrollBar({ orientation }: { orientation: "vertical" | "horizontal" }) 
     <Primitive.Scrollbar orientation={orientation} className="lounge-scroll-bar">
       <Primitive.Thumb className="lounge-scroll-thumb" />
     </Primitive.Scrollbar>
+  );
+}
+
+type ScrollAreaHorizontalProps = Omit<ScrollAreaProps, "scrollbars" | "dragScroll"> & {
+  /** 오른쪽에 더 볼 내용이 남아 있을 때 끝을 흐리게 처리합니다. 바탕색이 다르면 --scroll-fade 변수로 맞춥니다. */
+  fade?: boolean;
+};
+
+/**
+ * 가로로 넘치는 목록(메뉴 탭, 첨부 파일 묶음 등)의 공통 가로 스크롤.
+ * 테두리·여백 없이 폭을 꽉 채우고, 스크롤바는 스크롤할 때만 얇게 보이며, PC에서는 마우스로 끌어 넘깁니다.
+ * 안쪽 목록은 `flex w-max`처럼 내용 폭만큼 늘어나게 둡니다.
+ */
+export function ScrollAreaHorizontal({ className, viewportClassName, fade = true, ...props }: ScrollAreaHorizontalProps) {
+  return (
+    <ScrollArea
+      {...props}
+      scrollbars="horizontal"
+      dragScroll
+      className={cn(
+        "w-full max-h-none rounded-none border-0 bg-transparent",
+        fade && "lounge-edge-fade",
+        className,
+      )}
+      viewportClassName={cn("p-0", viewportClassName)}
+    />
   );
 }

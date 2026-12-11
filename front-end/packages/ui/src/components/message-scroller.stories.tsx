@@ -7,12 +7,13 @@ import { DropdownMenu } from "./dropdown-menu";
 import { Marker } from "./marker";
 import { MessageScroller } from "./message-scroller";
 import { Select } from "./select";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Message Scroller",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "길어지는 메시지 목록을 독립적으로 스크롤하는 영역에 사용합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4928", "Message Scroller · 컴포넌트 가이드"), docs: { description: { component: "길어지는 메시지 목록을 독립적으로 스크롤하는 영역에 사용합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

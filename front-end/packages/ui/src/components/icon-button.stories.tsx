@@ -2,12 +2,13 @@ import { ArrowUpRight } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { IconButton } from "./icon-button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Icon Button",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "닫기, 검색, 더보기처럼 의미를 쉽게 알아볼 수 있는 아이콘 동작에 사용합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3929", "Icon Button · 컴포넌트 가이드"), docs: { description: { component: "닫기, 검색, 더보기처럼 의미를 쉽게 알아볼 수 있는 아이콘 동작에 사용합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

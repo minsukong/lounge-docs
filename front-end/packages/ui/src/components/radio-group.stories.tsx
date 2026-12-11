@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { RadioGroup } from "./radio-group";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const options = [
   { value: "default", label: "Default", description: "Standard spacing for most use cases." },
@@ -13,7 +13,8 @@ function Example(props: { disabled?: boolean; invalid?: boolean }) {
 const meta = {
   title: "Components/P–R/Radio Group",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "연관된 선택지 중 하나를 선택합니다. 항목별 보조 설명과 그룹 오류·비활성을 지원합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6029", "Radio Group · 컴포넌트 가이드"), docs: { description: { component: "연관된 선택지 중 하나를 선택합니다. 항목별 보조 설명과 그룹 오류·비활성을 지원합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

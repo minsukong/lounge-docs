@@ -10,6 +10,7 @@ import {
   type ComponentProps,
 } from "react";
 import { cn } from "../lib/utils";
+import "./edge-fade.css";
 
 /**
  * shadcn Carousel(Embla 기반) 구조를 그대로 따른 스와이퍼입니다.
@@ -25,6 +26,8 @@ type SwiperProps = {
   plugins?: SwiperPlugin;
   orientation?: "horizontal" | "vertical";
   setApi?: (api: SwiperApi) => void;
+  /** 다음 슬라이드가 잘려 보이는 목록에서, 더 넘길 내용이 남아 있으면 오른쪽 끝을 흐리게 합니다(공통 가로 스크롤과 같은 모양). */
+  fade?: boolean;
 };
 
 type SwiperContextValue = {
@@ -52,6 +55,7 @@ export function Swiper({
   opts,
   setApi,
   plugins,
+  fade = false,
   className,
   children,
   ...props
@@ -107,7 +111,8 @@ export function Swiper({
           }
           props.onKeyDownCapture?.(event);
         }}
-        className={cn("relative select-none", className)}
+        data-edge-fade-end={fade && canScrollNext ? "" : undefined}
+        className={cn("relative select-none", fade && "lounge-edge-fade", className)}
       >
         {children}
       </div>

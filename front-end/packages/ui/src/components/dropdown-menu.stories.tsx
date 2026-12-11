@@ -7,12 +7,13 @@ import { Avatar as UserAvatar } from "./avatar";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn, userEvent, within } from "storybook/test";
 import { DropdownMenu, type DropdownAction } from "./dropdown-menu";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Dropdown Menu",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "더보기 등 트리거에 연결된 짧은 동작 목록에 사용합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3087", "Dropdown Menu · 컴포넌트 가이드"), docs: { description: { component: "더보기 등 트리거에 연결된 짧은 동작 목록에 사용합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

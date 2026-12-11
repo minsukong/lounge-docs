@@ -5,12 +5,13 @@ import { Copy, Download, FileText, RefreshCw, ThumbsDown, ThumbsUp } from "lucid
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Message } from "./message";
 import "../dev/message-avatars.css";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Message",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "발화 본문을 작성 정보나 첨부 요소와 함께 대화 한 건으로 표시합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4875", "Message · 컴포넌트 가이드"), docs: { description: { component: "발화 본문을 작성 정보나 첨부 요소와 함께 대화 한 건으로 표시합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

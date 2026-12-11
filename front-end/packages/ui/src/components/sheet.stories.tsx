@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
 import { Sheet, SheetClose, SheetContent, SheetDescription, SheetFooter, SheetHeader, SheetTitle, SheetTrigger } from "./sheet";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const details = [
   "프로필 사진과 이름은 다른 회원에게 표시돼요. 원하는 사진을 고른 뒤 화면에 표시할 이름을 입력해 주세요.",
@@ -25,7 +25,8 @@ function Example({ defaultOpen, english = false, side = "right" }: { english?: b
 const meta = {
   title: "Components/S/Sheet",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "헤더·독립 스크롤 본문·하단 버튼을 유지하면서 가장자리에서 열고 닫습니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6777", "Sheet · 컴포넌트 가이드"), docs: { description: { component: "헤더·독립 스크롤 본문·하단 버튼을 유지하면서 가장자리에서 열고 닫습니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

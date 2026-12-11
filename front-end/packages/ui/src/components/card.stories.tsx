@@ -11,7 +11,7 @@ import {
   ThumbnailCard,
 } from "./card";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const samples = [
   {
@@ -91,6 +91,8 @@ const meta = {
   title: "Components/C/Card",
   component: Card,
   tags: ["autodocs"],
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1720", "Card · 컴포넌트 가이드") },
 } satisfies Meta<typeof Card>;
 export default meta;
 type Story = StoryObj<typeof meta>;

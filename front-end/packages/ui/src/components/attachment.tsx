@@ -1,6 +1,7 @@
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { LoungeIcon } from "./icon";
 import { cn } from "../lib/utils";
+import { ScrollAreaHorizontal } from "./scroll-area";
 
 type AttachmentProps = {
   name: string;
@@ -38,5 +39,30 @@ export function Attachment({ name, href, status, media, size = "default", action
       {vertical && actions && <div className="flex items-center gap-1">{actions}</div>}
       {vertical && remove}
     </div>
+  );
+}
+
+/**
+ * 첨부 파일 여러 개를 가로로 나열하는 묶음. 폭을 꽉 채우고, 넘치면 공통 가로 스크롤(ScrollAreaHorizontal)로 넘깁니다.
+ * 항목 폭은 itemClassName으로 정합니다(기본 16rem).
+ */
+export function AttachmentGroup({
+  children,
+  itemClassName,
+  className,
+  "aria-label": ariaLabel = "첨부 파일",
+}: { children: ReactNode; itemClassName?: string; className?: string } & Pick<ComponentProps<"div">, "aria-label">) {
+  return (
+    <ScrollAreaHorizontal role="group" aria-label={ariaLabel} tabIndex={-1} className={className} viewportClassName="pb-2">
+      <ul className="flex w-max gap-2">
+        {Array.isArray(children)
+          ? children.map((child, index) => (
+              <li key={index} className={cn("w-64 shrink-0 [&>div]:w-full", itemClassName)}>
+                {child}
+              </li>
+            ))
+          : <li className={cn("w-64 shrink-0 [&>div]:w-full", itemClassName)}>{children}</li>}
+      </ul>
+    </ScrollAreaHorizontal>
   );
 }

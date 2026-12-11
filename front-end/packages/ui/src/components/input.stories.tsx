@@ -9,7 +9,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useId, useState, type ComponentProps } from "react";
 import { Input } from "./input";
 import { Label } from "./label";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function InputExample({ error, ...args }: ComponentProps<typeof Input> & { error?: string }) {
   const id = "page-input-" + useId() + "-0";
@@ -29,6 +29,8 @@ const meta = {
   id: "components-input", title: "Components/H–I/Input", component: Input, tags: ["autodocs"],
   args: { type: "email", placeholder: "name@example.com" },
   render: (args) => <InputExample {...args} />,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5836-12861", "Input · 컴포넌트 가이드") },
 } satisfies Meta<typeof Input>;
 export default meta;
 type Story = StoryObj<typeof meta>;

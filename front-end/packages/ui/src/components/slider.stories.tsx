@@ -1,13 +1,14 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { RangeSlider, Slider } from "./slider";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 
 const meta = {
   title: "Components/S/Slider",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "4px 트랙 위에서 값 하나 또는 여러 범위 끝점을 조정합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6975", "Slider · 컴포넌트 가이드"), docs: { description: { component: "4px 트랙 위에서 값 하나 또는 여러 범위 끝점을 조정합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

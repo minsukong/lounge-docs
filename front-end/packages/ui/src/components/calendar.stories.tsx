@@ -5,12 +5,13 @@ import { Button } from "./button";
 import { Calendar } from "./calendar";
 import { InputGroup } from "./input-group";
 import { Label } from "./label";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/C/Calendar",
   tags: ["autodocs"],
-  parameters: {
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1621", "Calendar · 컴포넌트 가이드"),
     docs: {
       description: {
         component: "월 단위 날짜 배치와 선택 가능한 날짜를 보여줍니다. 예시는 오늘을 2026-02-23으로 고정해 Figma와 같은 상태로 비교합니다.",

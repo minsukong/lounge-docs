@@ -3,9 +3,12 @@ import { LoungeIcon } from "./icon";
 import { ArrowUpRight } from "lucide-react";
 import { Spinner } from "./spinner";
 import { Badge } from "./badge";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
-const meta = { id: "components-badge", title: "Components/B/Badge", component: Badge, tags: ["autodocs"], args: { children: "안내" } } satisfies Meta<typeof Badge>;
+const meta = { id: "components-badge", title: "Components/B/Badge", component: Badge, tags: ["autodocs"], args: { children: "안내" },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-906", "Badge · 컴포넌트 가이드") },
+} satisfies Meta<typeof Badge>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 export const Default: Story = { render: () => <div className="flex items-center gap-2"><Badge variant="secondary"><LoungeIcon name="badge-check" aria-hidden />Verified</Badge><Badge variant="outline">Bookmark<LoungeIcon name="bookmark" aria-hidden /></Badge></div> };

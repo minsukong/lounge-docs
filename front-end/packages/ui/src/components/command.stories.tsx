@@ -5,9 +5,12 @@ import {
 } from "lucide-react";
 import { fn } from "storybook/test";
 import { Command } from "./command";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
-const meta = { title: "Components/C/Command", component: Command, tags: ["autodocs"], args: { placeholder: "Type a command or search...", groupLabel: "Suggestions", actions: ["Calendar", "Search Emoji", "Calculator"].map(label => ({ label, run: fn() })) } } satisfies Meta<typeof Command>;
+const meta = { title: "Components/C/Command", component: Command, tags: ["autodocs"], args: { placeholder: "Type a command or search...", groupLabel: "Suggestions", actions: ["Calendar", "Search Emoji", "Calculator"].map(label => ({ label, run: fn() })) },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-2298", "Command · 컴포넌트 가이드") },
+} satisfies Meta<typeof Command>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 

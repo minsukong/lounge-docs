@@ -5,7 +5,7 @@ import { ArrowRight, Download } from "lucide-react";
 import { Button } from "./button";
 import { LoungeIcon } from "./icon";
 import { Personalization } from "./personalization";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const cards = [
   {
@@ -68,13 +68,9 @@ const meta = {
   component: Personalization,
   tags: ["autodocs"],
   args: { onAddCard: fn(), onAddJourney: fn(), onDiscoverCards: fn() },
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 335 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("6166-15038", "Personalization · 컴포넌트 가이드"), contentWidth: 335 },
 } satisfies Meta<typeof Personalization>;
 export default meta;
 type Story = StoryObj<typeof meta>;
@@ -97,16 +93,18 @@ export const EsimRegistered: Story = {
 };
 
 function HomeState({ title, ...props }: { title: string } & React.ComponentProps<typeof Personalization>) {
-  return <div className="grid w-[335px] max-w-full shrink-0 gap-3"><h3 className="font-bold">{title}</h3><Personalization {...props} /></div>;
+  return <div className="grid w-[var(--storybook-content-width,335px)] max-w-full shrink-0 gap-3"><h3 className="font-bold">{title}</h3><Personalization {...props} /></div>;
 }
 
 export const CardStates: Story = {
+  parameters: { contentWidth: 335, contentWidthLayout: "columns" },
   render: args => <div className="flex w-max flex-wrap gap-6">
     <HomeState {...args} title="로그인 · 미등록" />
     <HomeState {...args} title="카드 등록 후" cards={cards} />
   </div>,
 };
 export const JourneyStates: Story = {
+  parameters: { contentWidth: 335, contentWidthLayout: "columns" },
   render: args => <div className="flex w-max flex-wrap gap-6">
     <HomeState {...args} title="여정 등록 후" cards={cards} journey={journey} />
     <HomeState {...args} {...EsimRegistered.args} title="eSIM 등록 후" />

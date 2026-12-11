@@ -2,7 +2,7 @@ import { ChartPie, Frame, Terminal } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Sidebar } from "./sidebar";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const items = [
   { label: "Playground", href: "#playground", group: "Platform", icon: <Terminal />, children: [
@@ -34,7 +34,8 @@ function Example({ defaultExpanded = true }: { defaultExpanded?: boolean }) {
 const meta = {
   title: "Components/S/Sidebar",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "보조 탐색의 헤더·그룹·프로필을 유지하고 축약 상태에서는 아이콘으로 이동합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6827", "Sidebar · 컴포넌트 가이드"), docs: { description: { component: "보조 탐색의 헤더·그룹·프로필을 유지하고 축약 상태에서는 아이콘으로 이동합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

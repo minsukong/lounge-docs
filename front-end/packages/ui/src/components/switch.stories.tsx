@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Switch } from "./switch";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example(props: Partial<React.ComponentProps<typeof Switch>>) {
   return <div className="w-full max-w-96"><Switch label="Share across devices" description="Focus is shared across devices, and turns off when you leave the app." {...props} /></div>;
@@ -8,7 +8,8 @@ function Example(props: Partial<React.ComponentProps<typeof Switch>>) {
 const meta = {
   title: "Components/S/Switch",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "레이블과 보조 설명에 연결된 스위치로 설정을 전환합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7153", "Switch · 컴포넌트 가이드"), docs: { description: { component: "레이블과 보조 설명에 연결된 스위치로 설정을 전환합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

@@ -5,12 +5,13 @@ import { InputGroup } from "./input-group";
 import { LoungeIcon } from "./icon";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Kbd } from "./kbd";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/K–N/Kbd",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "지원하는 키보드 단축키 또는 키 조합을 보조 표기로 표시합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4614", "Kbd · 컴포넌트 가이드"), docs: { description: { component: "지원하는 키보드 단축키 또는 키 조합을 보조 표기로 표시합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

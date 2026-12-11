@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { SalesChannelAccountActions, SalesChannelCartButton, SalesChannelHeader } from "./sales-channel-header";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const back = (
   <Button variant="ghost" size="icon-sm" aria-label="뒤로">
@@ -43,6 +43,8 @@ const meta = {
       </div>
     ),
   ],
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-6296", "Sales Channel Header · 컴포넌트 가이드") },
 } satisfies Meta<typeof SalesChannelHeader>;
 export default meta;
 type Story = StoryObj<typeof meta>;

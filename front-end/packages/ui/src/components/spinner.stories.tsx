@@ -5,13 +5,14 @@ import { InputGroup, InputGroupAddon } from "./input-group";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Spinner } from "./spinner";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 
 const meta = {
   title: "Components/S/Spinner",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "진행량을 모르는 작업에 작은 회전 아이콘과 접근 가능한 상태 설명을 제공합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7065", "Spinner · 컴포넌트 가이드"), docs: { description: { component: "진행량을 모르는 작업에 작은 회전 아이콘과 접근 가능한 상태 설명을 제공합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

@@ -3,8 +3,11 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import Link from "next/link";
 import { DropdownMenu } from "./dropdown-menu";
 import { Breadcrumb } from "./breadcrumb";
-import { figmaDesign } from "../dev/figma-design";
-const meta = { title: "Components/B/Breadcrumb", component: Breadcrumb, tags: ["autodocs"], args: { items: [{ label: "홈", href: "#home" }, { label: "컴포넌트", href: "#components" }, { label: "경로 탐색", href: "#breadcrumb", current: true }] } } satisfies Meta<typeof Breadcrumb>;
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
+const meta = { title: "Components/B/Breadcrumb", component: Breadcrumb, tags: ["autodocs"], args: { items: [{ label: "홈", href: "#home" }, { label: "컴포넌트", href: "#components" }, { label: "경로 탐색", href: "#breadcrumb", current: true }] },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1275", "Breadcrumb · 컴포넌트 가이드") },
+} satisfies Meta<typeof Breadcrumb>;
 export default meta;
 export const Default: StoryObj<typeof meta> = { args: { items: [{label:"Home",href:"#home"},{label:"Components",href:"#components"},{label:"Breadcrumb",href:"#breadcrumb",current:true}] } };
 export const Dot: StoryObj<typeof meta> = { args: { separator: "dot" } };

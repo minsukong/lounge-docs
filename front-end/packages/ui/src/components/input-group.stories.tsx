@@ -6,12 +6,13 @@ import { LoungeIcon } from "./icon";
 import { InputGroup, InputGroupAddon } from "./input-group";
 import { Kbd } from "./kbd";
 import { Label } from "./label";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Input Group",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "입력값과 직접 관련된 단위, 아이콘, 버튼을 하나의 입력창 안에서 배치합니다. 여러 줄 입력창은 `InputGroupAddon`의 `block-start`·`block-end`로 머리글과 바닥글을 둡니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4231", "Input Group · 컴포넌트 가이드"), docs: { description: { component: "입력값과 직접 관련된 단위, 아이콘, 버튼을 하나의 입력창 안에서 배치합니다. 여러 줄 입력창은 `InputGroupAddon`의 `block-start`·`block-end`로 머리글과 바닥글을 둡니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

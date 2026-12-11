@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useId } from "react";
 import { Checkbox } from "./checkbox";
 import { Label } from "./label";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   id: "components-checkbox", title: "Components/C/Checkbox",
@@ -19,6 +19,8 @@ const meta = {
       </div>
     );
   },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1998", "Checkbox · 컴포넌트 가이드") },
 } satisfies Meta<typeof Checkbox>;
 export default meta;
 type Story = StoryObj<typeof meta>;

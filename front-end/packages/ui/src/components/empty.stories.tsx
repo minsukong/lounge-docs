@@ -5,12 +5,13 @@ import { LoungeIcon } from "./icon";
 import { Bell, Info, RefreshCw } from "lucide-react";
 import { Button } from "./button";
 import { Empty, EmptyHeader } from "./empty";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/D–F/Empty",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "데이터나 검색 결과가 없는 상태를 설명하고 다음 행동을 안내합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3136", "Empty · 컴포넌트 가이드"), docs: { description: { component: "데이터나 검색 결과가 없는 상태를 설명하고 다음 행동을 안내합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

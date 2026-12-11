@@ -1,12 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useState } from "react";
 import { Indicator } from "./indicator";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Indicator",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "캐러셀의 현재 위치나 전체 항목 수를 보여줍니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-4018", "Indicator · 컴포넌트 가이드"), docs: { description: { component: "캐러셀의 현재 위치나 전체 항목 수를 보여줍니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

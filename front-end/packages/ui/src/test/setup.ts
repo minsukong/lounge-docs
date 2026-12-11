@@ -24,4 +24,9 @@ class NoopObserver {
 if (!("IntersectionObserver" in window)) vi.stubGlobal("IntersectionObserver", NoopObserver);
 if (!("ResizeObserver" in window)) vi.stubGlobal("ResizeObserver", NoopObserver);
 
+// Base UI ScrollArea가 쓰는 Web Animations API도 jsdom에 없어 빈 목록을 돌려줍니다.
+if (!("getAnimations" in Element.prototype)) {
+  Object.defineProperty(Element.prototype, "getAnimations", { value: () => [], configurable: true });
+}
+
 afterEach(cleanup);

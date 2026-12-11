@@ -4,7 +4,7 @@ import { ArrowUpRight, GitBranch } from "lucide-react";
 import { Spinner } from "./spinner";
 import { ButtonGroup } from "./button-group";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const variants = [
   ["default", "기본"],
@@ -17,7 +17,10 @@ const variants = [
 const sizes = ["xs", "sm", "default", "lg"] as const;
 const iconSizes = ["icon-xs", "icon-sm", "icon", "icon-lg"] as const;
 const sizeLabels = { xs: "가장 작게", sm: "작은 크기", default: "기본", lg: "큰 크기", "icon-xs": "아주 작은", "icon-sm": "작은", icon: "기본", "icon-lg": "큰" };
-const meta = { id: "components-button", title: "Components/B/Button", component: Button, tags: ["autodocs"], args: { children: "확인" } } satisfies Meta<typeof Button>;
+const meta = { id: "components-button", title: "Components/B/Button", component: Button, tags: ["autodocs"], args: { children: "확인" },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5836-12617", "Button · 컴포넌트 가이드") },
+} satisfies Meta<typeof Button>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 

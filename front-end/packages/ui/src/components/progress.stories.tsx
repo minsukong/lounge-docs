@@ -1,7 +1,7 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Progress } from "./progress";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example({ value }: { value: number }) {
   return <div className="grid w-full max-w-96 gap-3">
@@ -12,7 +12,8 @@ function Example({ value }: { value: number }) {
 const meta = {
   title: "Components/P–R/Progress",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "진행 레이블과 값 아래에 완료된 비율을 표시합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-5767", "Progress · 컴포넌트 가이드"), docs: { description: { component: "진행 레이블과 값 아래에 완료된 비율을 표시합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

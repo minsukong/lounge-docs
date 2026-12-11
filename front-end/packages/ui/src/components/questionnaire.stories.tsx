@@ -5,7 +5,7 @@ import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, D
 import { NativeSelect } from "./native-select";
 import { Questionnaire } from "./questionnaire";
 import { userEvent, within } from "storybook/test";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example() {
   const [answer, setAnswer] = useState("");
@@ -22,7 +22,8 @@ function Example() {
 const meta = {
   title: "Components/P–R/Questionnaire",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "질문에 대한 선택지와 응답 제출을 묶습니다. 포커스가 문항 안에 있으면 표시한 문자로 옵션을 선택할 수 있습니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-5928", "Questionnaire · 컴포넌트 가이드"), docs: { description: { component: "질문에 대한 선택지와 응답 제출을 묶습니다. 포커스가 문항 안에 있으면 표시한 문자로 옵션을 선택할 수 있습니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

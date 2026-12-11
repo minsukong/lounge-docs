@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { ProductDisplay } from "./product-display";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const photo = new URL("../dev/assets/lounge-product.jpg", import.meta.url).href;
 const meta = {
@@ -17,13 +17,9 @@ const meta = {
     originalPrice: 60000,
     discount: "37%",
   },
-  decorators: [
-    (Story) => (
-      <div style={{ maxWidth: 363 }}>
-        <Story />
-      </div>
-    ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다.,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-5660", "Product Display · 컴포넌트 가이드"), contentWidth: 363 },
 } satisfies Meta<typeof ProductDisplay>;
 export default meta;
 type Story = StoryObj<typeof meta>;

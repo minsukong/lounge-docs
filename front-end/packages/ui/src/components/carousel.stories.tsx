@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Carousel } from "./carousel";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 const meta = {
   title: "Components/C/Carousel",
   component: Carousel,
@@ -13,6 +13,8 @@ const meta = {
       </div>
     ),
   ],
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-1768", "Carousel · 컴포넌트 가이드") },
 } satisfies Meta<typeof Carousel>;
 export default meta;
 export const Default: StoryObj<typeof meta> = {};

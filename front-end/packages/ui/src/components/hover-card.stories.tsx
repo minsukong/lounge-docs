@@ -1,11 +1,12 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { HoverCard } from "./hover-card";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/H–I/Hover Card",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "마우스로 항목을 살펴볼 때 추가 정보의 미리보기를 제공합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-3886", "Hover Card · 컴포넌트 가이드"), docs: { description: { component: "마우스로 항목을 살펴볼 때 추가 정보의 미리보기를 제공합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

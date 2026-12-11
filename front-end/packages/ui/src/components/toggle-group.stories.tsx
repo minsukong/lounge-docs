@@ -2,13 +2,14 @@ import { Bold, Italic, Underline } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
 import { Toggle, ToggleOptions } from "./toggle-group";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 
 const meta = {
   title: "Components/T/Toggle & Toggle Group",
   tags: ["autodocs"],
-  parameters: { docs: { description: { component: "독립 토글 및 연결된 그룹에서 강조 상태와 단일·다중 선택을 확인합니다." } } },
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-7695", "Toggle & Toggle Group · 컴포넌트 가이드"), docs: { description: { component: "독립 토글 및 연결된 그룹에서 강조 상태와 단일·다중 선택을 확인합니다." } } },
 } satisfies Meta;
 export default meta;
 type Story = StoryObj<typeof meta>;

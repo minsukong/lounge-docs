@@ -1,25 +1,15 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Banner, BannerArtwork, BannerHighlight, BannerSlide, BannerSwiper, bannerHeroBackgrounds } from "./banner";
 import { Button } from "./button";
-import { figmaDesign } from "../dev/figma-design";
+import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const meta = {
   title: "Components/B/Banner",
   component: Banner,
   tags: ["autodocs"],
-  decorators: [
-    // 히어로 배너는 화면 폭을 꽉 채우므로(앱 wrap 최대 48rem) 335px 제한을 두지 않습니다.
-    (Story, context) =>
-      context.parameters.bannerWidth === "full" ? (
-        <div className="mx-auto w-full max-w-3xl">
-          <Story />
-        </div>
-      ) : (
-        <div style={{ maxWidth: 335 }}>
-          <Story />
-        </div>
-      ),
-  ],
+  // 컴포넌트는 폭을 꽉 채우고, 검수 폭은 Storybook 툴바 '콘텐츠 폭'으로 바꿉니다. 히어로는 화면 폭을 채우므로 "full".,
+  // 모든 Story의 기본 Design 탭은 Figma 컴포넌트 가이드. 예시별 연결은 아래에서 Story마다 덮어씁니다.
+  parameters: { design: figmaFrame("5843-999", "Banner · 컴포넌트 가이드"), contentWidth: 335 },
   args: {
     variant: "actions",
     artwork: <BannerArtwork kind="affiliate" />,
@@ -104,7 +94,7 @@ const adSamples = [
 /** 히어로 · 코드형: 배경색(운영 콘텐츠 값) + 글자(Pretendard) + 그림. Figma 배경색 5종 예시. 자동 넘김 4초(임시), 정지 버튼. */
 export const HeroCode: Story = {
   name: "히어로 · 코드형 (배경색 + 글자)",
-  parameters: { bannerWidth: "full" },
+  parameters: { contentWidth: "full" },
   render: () => (
     <BannerSwiper type="hero" aria-label="이벤트 배너">
       {bannerHeroBackgrounds.map((background) => (
@@ -117,7 +107,7 @@ export const HeroCode: Story = {
 /** 히어로 · 이미지형: 글자를 포함한 배너 전체를 이미지 한 장으로 넣습니다. 디자인 글꼴이 필요한 배너는 이 방식. */
 export const HeroImage: Story = {
   name: "히어로 · 이미지형 (배너 전체 이미지)",
-  parameters: { bannerWidth: "full" },
+  parameters: { contentWidth: "full" },
   render: () => (
     <BannerSwiper type="hero" aria-label="이벤트 배너">
       {bannerHeroBackgrounds.map((background) => (
@@ -130,7 +120,7 @@ export const HeroImage: Story = {
 /** 히어로 · 코드형과 이미지형 섞기 */
 export const HeroMixed: Story = {
   name: "히어로 · 코드형 + 이미지형",
-  parameters: { bannerWidth: "full" },
+  parameters: { contentWidth: "full" },
   render: () => (
     <BannerSwiper type="hero" aria-label="이벤트 배너">
       <BannerSlide background={bannerHeroBackgrounds[0]} accent="#2169EF" artwork={heroArtwork} title={heroTitle} />
@@ -142,7 +132,7 @@ export const HeroMixed: Story = {
 /** 히어로 · 한 장이면 번호와 정지 버튼을 숨깁니다. */
 export const HeroSingle: Story = {
   name: "히어로 · 한 장",
-  parameters: { bannerWidth: "full" },
+  parameters: { contentWidth: "full" },
   render: () => (
     <BannerSwiper type="hero">
       <BannerSlide background={bannerHeroBackgrounds[2]} accent="#2169EF" artwork={heroArtwork} title={heroTitle} />
