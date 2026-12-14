@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { Heading, type HeadingLevel } from "../lib/heading";
 import { cn } from "../lib/utils";
 
 export type ProductDisplayProps = {
@@ -11,6 +12,7 @@ export type ProductDisplayProps = {
   discount?: string;
   action?: ReactNode;
   className?: string;
+  headingLevel?: HeadingLevel;
 };
 
 const won = new Intl.NumberFormat("ko-KR");
@@ -25,6 +27,7 @@ export function ProductDisplay({
   discount,
   action,
   className,
+  headingLevel = 3,
 }: ProductDisplayProps) {
   const list = variant === "list";
   return (
@@ -56,7 +59,7 @@ export function ProductDisplay({
             {subtitle}
           </p>
         )}
-        <h3 className="text-lg leading-[1.3] font-bold">{name}</h3>
+        <Heading level={headingLevel} className="text-lg leading-[1.3] font-bold">{name}</Heading>
         <div className="flex flex-col items-end gap-1">
           {originalPrice !== undefined && (
             <del className="text-sm text-muted-foreground">

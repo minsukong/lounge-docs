@@ -11,6 +11,18 @@
 - 변경한 파일 목록만 나열하지 않고 변경 목적, 주요 내용, 미확정 항목과 검증 결과를 함께 기록합니다.
 - 같은 작업에서 Markdown과 HTML을 함께 수정했다면 하나의 변경 항목으로 기록합니다.
 
+## 2026-12-14
+
+### IA 추적과 업무 지침 간소화
+
+- 목적: 기획서·IA의 빈칸과 불일치가 많은 상황에서 FE 진행을 IA 화면 ID 기준으로 추적하고, 실제로 쓰이지 않던 문서 절차를 줄였습니다.
+- IA 추적: `Screens/` Story에 `parameters.ia`(IA 화면 ID 또는 `{ pending }`)를 달고, web 테스트(`src/dev/ia/ia-coverage.test.ts`)가 누락·오타를 잡습니다. Storybook `검수/IA 진행률`과 `docs/workflow/scripts/ia_progress.py`가 만드는 progress의 IA v0.8 화면별 표로 진행을 봅니다. IA v0.2 기준 Phase 후보 표는 제거했습니다.
+- IA 원본: 기준 탭을 `TO-BE  FO_APPWEB`(gid 146066869)으로, WBS 링크를 31주차 시트로 바꿨습니다. `refresh_ia.py`가 FO APP/WEB의 진행 열(기능 설명·기획 담당·리뷰·화면설계·디자인·F/E·B/E·설계예정일·비고)도 담게 했습니다. 원본 XLSX는 `docs/workflow/documents/`에 두고 git에서 제외합니다.
+- GAP 기록: `docs/workflow/gaps/`를 새로 만들어 기획·IA 문제(회원 10건, 공통 3건, IA·기획 운영 5건)를 기록합니다.
+- 스킬·카드: 스킬을 9개에서 6개로 줄였습니다(spec·tickets·ready → lounge-card, impact → lounge-implement의 영향 체크). 명세 양식을 없애고 작업 카드를 기능 묶음(IA 분류)당 한 장으로 줄였으며 첫 카드 TASK-MEM을 만들었습니다.
+- 정리: 선행 개발 범위 안내(`available-work.html`)와 초기 적용 보고서(`implementation-report.md`)는 현재 상황과 맞지 않아 삭제했습니다. 시맨틱 제목은 `Heading` 컴포넌트로 그리도록 바꿔 ui 린트 오류 8개를 없앴고, 탭은 공통 `Tabs` 하나를 쓰는 기준을 ui.md에 적었습니다. project.md에 현재 진행 상황(API·Native 담당·오픈 목표)을 추가했습니다.
+- 검증: web 테스트 126개, ui 테스트 860개, ui 린트, Storybook 빌드, `validate_workflow.py`, `ia_progress.py --check` 통과. 실기기는 미검증입니다.
+
 ## 2026-12-08
 
 ### 확정 가이드와 로컬 검수 안내 정리

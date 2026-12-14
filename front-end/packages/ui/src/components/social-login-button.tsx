@@ -45,7 +45,7 @@ export function SocialLoginButton({
       )}
       {children ?? (brand ? labels[brand] : provider + "로 로그인")}
       {recent && (
-        <span className="absolute right-5 rounded-sm bg-secondary px-2 text-[0.6875rem] leading-[1.0625rem] text-foreground">
+        <span className="absolute right-5 rounded-full bg-secondary px-2 py-0.5 text-xs leading-normal font-medium text-muted-foreground">
           최근
         </span>
       )}

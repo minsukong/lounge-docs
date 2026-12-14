@@ -12,6 +12,7 @@ const meta = {
   title: "Screens/공통/전체 메뉴",
   component: AllMenu,
   parameters: {
+    ia: ["FO-CMM-D000000"],
     layout: "fullscreen",
     docs: { description: { component: "왼쪽 상위 메뉴를 고르면 오른쪽에 하위 메뉴가 나옵니다. 시안에는 '이용권 구매' 하위 메뉴만 있어 나머지 분류의 하위 메뉴와 이동 경로, SNS 링크는 TBD입니다." } },
   },

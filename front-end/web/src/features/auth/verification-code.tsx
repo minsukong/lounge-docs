@@ -49,9 +49,12 @@ export function VerificationCodeField({ field, remaining, onResend, error, hideL
         )}
       />
       {remaining !== undefined && (
-        <p className="flex items-center gap-2 text-sm tabular-nums text-muted-foreground" aria-label={"인증번호 남은 시간 " + remaining + "초"}>
+        <p className="flex items-center gap-2 text-sm tabular-nums text-muted-foreground">
           <LoungeIcon name="timer" className="size-4" aria-hidden />
-          {String(Math.floor(remaining / 60)).padStart(2, "0")}:{String(remaining % 60).padStart(2, "0")}
+          <span className="sr-only">인증번호 남은 시간</span>
+          <time dateTime={"PT" + remaining + "S"}>
+            {String(Math.floor(remaining / 60)).padStart(2, "0")}:{String(remaining % 60).padStart(2, "0")}
+          </time>
         </p>
       )}
     </div>

@@ -63,6 +63,19 @@ const journey = {
     { label: "탑승구", value: "(-)" },
   ],
 };
+/** 출발 당일: 주황(journey-today) 탑승권, 터미널·탑승구 확정 */
+const departureDay = {
+  ...journey,
+  tone: "today" as const,
+  countdown: "여행 D-day",
+  details: [
+    { label: "출발", value: "T2" },
+    { label: "체크인카운터", value: "H" },
+    { label: "출국장", value: "3번" },
+    { label: "탑승구", value: "222" },
+  ],
+};
+export const JourneyToday: Story = { name: "출발 당일", args: { cards, journey: departureDay } };
 const meta = {
   title: "Components/P–R/Personalization",
   component: Personalization,
@@ -107,6 +120,7 @@ export const JourneyStates: Story = {
   parameters: { contentWidth: 335, contentWidthLayout: "columns" },
   render: args => <div className="flex w-max flex-wrap gap-6">
     <HomeState {...args} title="여정 등록 후" cards={cards} journey={journey} />
+    <HomeState {...args} title="출발 당일" cards={cards} journey={departureDay} />
     <HomeState {...args} {...EsimRegistered.args} title="eSIM 등록 후" />
   </div>,
 };
@@ -114,3 +128,4 @@ export const JourneyStates: Story = {
 // Figma 원본 프레임 연결(Storybook Design 탭)
 CardStates.parameters = { ...CardStates.parameters, design: figmaDesign(["6166-15115", "홈 적용 예시 1"]) };
 JourneyStates.parameters = { ...JourneyStates.parameters, design: figmaDesign(["6166-15232", "홈 적용 예시 2"]) };
+JourneyToday.parameters = { ...JourneyToday.parameters, design: figmaDesign(["6958-29051", "출발 당일 탑승권"]) };

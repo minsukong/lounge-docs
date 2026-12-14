@@ -1,6 +1,6 @@
 # 더라운지 3.0 업무 지침 — 구축·운영 작업 기준
 
-이 업무 지침은 기획·IA를 검토 가능한 명세와 작은 작업으로 바꾸고, `front-end/`에서 구현·검증하는 기준입니다. 문서 영역(`docs/`)과 구현 영역(`front-end/`)을 구분합니다.
+이 업무 지침은 기획·IA를 기능 묶음 카드와 작은 작업으로 바꾸고, `front-end/`에서 구현·검증하는 기준입니다. 문서 영역(`docs/`)과 구현 영역(`front-end/`)을 구분합니다.
 
 이 지침은 초기 구축의 요구사항 확인·설계·구현·검증부터 배포 준비와 운영 중 변경·유지 관리까지 이어서 사용합니다. 현재 작업 단계와 확인된 근거에 맞는 항목을 선택하고, 준비할 기준과 실제 적용·검증 결과를 구분해 기록합니다.
 
@@ -13,10 +13,9 @@ AI는 [AI 작업 진입](AGENTS.md)에서 요청에 필요한 문서·섹션을 
 - AI에게 전달하는 단위: [작업 카드](task-card.md)
 - 화면 후보와 작업 상태: [진행 현황](progress.md)
 - IA 근거와 충돌: [IA 기준](ia-baseline.md), [자동 대조 결과](ia-audit.md), [원본 ID 목록](ia-inventory.csv)
-- 명세가 여러 작업에 걸칠 때: [명세 양식](spec-template.md)
 - API·Native 협의: [계약 검토 양식](contract-review.md)
 - 결정 대기 항목: [결정 기록](decisions.md)
-- 이번 적용 내용과 검증: [적용 보고서](implementation-report.md)
+- 기획·IA 문제 기록: [GAP 기록](gaps/README.md)
 
 ## 저장소 파일 구성
 
@@ -39,22 +38,24 @@ lounge-docs/
 │       ├── README.md                      ← 이 문서: 공통 기준
 │       ├── usage-guide.md                 ← 구축·운영 작업 예시
 │       ├── task-card.md                   ← 카드 양식
-│       ├── spec-template.md               ← 명세 양식
 │       ├── contract-review.md             ← API·Bridge 계약 양식
 │       ├── decisions.md                   ← 결정 대기 (DEC-001~)
-│       ├── progress.md                    ← IA 후보 + 작업 대시보드
+│       ├── progress.md                    ← IA 화면별 FE 진행 + 작업 대시보드
 │       ├── ia-baseline.md                 ← IA 신뢰도·충돌 처리
 │       ├── ia-audit.md                    ← 자동 대조 결과
 │       ├── ia-inventory.csv               ← TO-BE 시트·행과 화면 ID 추출
 │       ├── agent-adapters.md              ← 도구 연결 안내
-│       ├── implementation-report.md       ← 적용 보고서
-│       ├── skills/                        ← 공용 스킬 원본 (9개)
+│       ├── gaps/                          ← 기획·IA 문제 기록 (GAP)
+│       ├── tasks/                         ← 기능 묶음 카드
+│       ├── documents/                     ← IA·WBS 원본 XLSX (로컬 보관, git 제외)
+│       ├── skills/                        ← 공용 스킬 원본 (6개)
 │       │   ├── AGENTS.md
 │       │   └── lounge-*/SKILL.md
 │       └── scripts/                       ← 검증·IA·내보내기
 │           ├── AGENTS.md
 │           ├── refresh_ia.py
 │           ├── validate_workflow.py
+│           ├── ia_progress.py
 │           └── export_skills.py
 ├── front-end/                             ← npm workspace·공용 잠금 파일
 │   ├── web/                               ← 브라우저·앱 WebView 공용 단일 Next.js 앱
@@ -91,7 +92,7 @@ python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" -
 | --- | --- | --- |
 | IA XLSX | 시트·행·화면 ID, 메뉴와 구현 표시 | 최종 범위, 정책, API, 플랫폼 담당 |
 | WBS | 작업 ID, 담당, 계획일, 비고와 산출물 | 실제 인계·제공·착수 여부 |
-| 승인된 기획·협의 기록 | 명세와 계약의 결정 근거 | 자료에 없는 세부 동작 |
+| 승인된 기획·협의 기록 | 카드와 계약의 결정 근거 | 자료에 없는 세부 동작 |
 | 실제 소스·package·잠금 파일 | 설치 버전, 재사용 지점과 실행 명령 | 미정 업무 정책 |
 | AGENTS.md·docs/ai | 저장소 구현·품질 기준 | 실제 소스와 다른 예시 구조 |
 | 작업 카드 | 이번에 허용된 범위, 완료 조건, 차단 조건 | 다른 카드의 미정 부분 |
@@ -102,23 +103,21 @@ python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" -
 
 각 공용 스킬 본문의 “docs 적용”에서 작업 조건에 맞는 문서와 확인 항목을 선택합니다. `docs/ai/` 요약으로 판단하고, 세부 기준이 부족하거나 충돌하면 연결된 `docs/guides/` 원본의 관련 부분을 확인합니다. `docs/common-source/` 예시는 실제 소스·설치 버전·승인 계약과 비교해 사용합니다.
 
-카드·명세에는 선택한 문서·항목과 적용할 판단을 연결하고, 구현·리뷰에서는 그 기준에 따른 검증 결과와 미검증 범위를 기록합니다. 문서 전체를 읽거나 링크 목록만 채우는 절차로 만들지 않습니다. 공통 해석과 충돌 처리는 [AI 작업 진입의 docs 활용 기준](AGENTS.md#docs-기준을-작업에-연결하기)을 따릅니다.
+카드에는 선택한 문서·항목과 적용할 판단을 연결하고, 구현·리뷰에서는 그 기준에 따른 검증 결과와 미검증 범위를 기록합니다. 문서 전체를 읽거나 링크 목록만 채우는 절차로 만들지 않습니다. 공통 해석과 충돌 처리는 [AI 작업 진입의 docs 활용 기준](AGENTS.md#docs-기준을-작업에-연결하기)을 따릅니다.
 
 ## 기능 처리 흐름
 
 ```text
 IA·기획·요청 확인
   → 필요한 질문·용어·결정 기록
-  → 명세 작성 (여러 세션에 걸칠 때)
-  → 작업 카드 분해 + 실제 차단 조건
-  → Ready 판정 + 영향 분석
-  → 카드 하나 구현
+  → 기능 묶음 카드 작성·갱신 + Ready 판정 (lounge-card)
+  → 착수 체크·영향 체크 후 구현 (lounge-implement)
   → 타입·린트·테스트·Storybook·Build 중 필요한 검증
-  → 규칙·명세 두 관점 리뷰
+  → 규칙·카드 범위 두 관점 리뷰
   → 결과와 재개 지점 기록
 ```
 
-작은 수정은 명세와 티켓 분해를 생략할 수 있습니다. 외부 계약을 건드리지 않는 오타·스타일 수정에도 모든 스킬을 실행하지 않습니다.
+작은 수정은 카드를 새로 만들지 않고 기존 카드의 작업 기록에 한 줄 남깁니다. 외부 계약을 건드리지 않는 오타·스타일 수정에도 모든 스킬을 실행하지 않습니다.
 
 ## Phase는 정리용 분류
 
@@ -142,7 +141,7 @@ Phase는 progress에 보존된 분류입니다. 현행 구현 순서는 WBS 계�
 | Blocked | 이번 카드의 목표를 달성하는 필수 결정·작업이 남아 있음 |
 | N/A | 해당 경계가 없는 문서·기계적 수정 등. 이유 기록 |
 
-진행 상태는 Backlog → In Progress → Review → Done이며, 진행 중 막히면 Blocked로 옮깁니다. 보류는 Deferred입니다. Ready-UI 카드 완료는 UI 범위의 Done이며 기능 전체 출시 완료가 아닙니다. 범위를 UI와 연동으로 나눴다면 각각 고유 카드와 완료 조건을 둡니다.
+진행 상태는 Backlog → In Progress → Review → Done이며, 진행 중 막히면 Blocked로 옮깁니다. 보류는 Deferred입니다. Ready-UI 카드 완료는 UI 범위의 Done이며 기능 전체 출시 완료가 아닙니다. UI와 연동은 같은 카드의 진행·계약 칸으로 구분하며 카드를 따로 만들지 않습니다.
 
 ## API·Bridge 미정 시
 
@@ -164,11 +163,11 @@ Story 대상은 공통 UI, 독립 검수 가치가 있는 Feature, 대표 Screen
 
 ## 작업·기록·재개
 
-카드는 docs/workflow/tasks/에, 여러 카드의 부모 명세는 docs/workflow/specs/에 실제 항목이 생길 때 저장합니다. 경로는 관례이며 빈 파일이나 수백 개의 카드부터 생성하지 않습니다.
+카드는 기능 묶음(IA 분류) 하나에 한 장으로 docs/workflow/tasks/에 실제로 착수할 때 저장합니다. 별도 명세 폴더는 두지 않습니다. 빈 파일이나 화면별 카드부터 생성하지 않습니다. IA 화면 ID는 Story `parameters.ia`가 기준이며 화면별 진행은 progress의 IA 표가 보여 줍니다.
 
 진행표의 작업 대시보드는 카드 ID·링크·Ready·상태·차단 조건만 요약합니다. 상세 정책·검증 결과는 카드가 기준입니다. 화면 후보 목록은 IA 대조 전 작업 대시보드로 자동 승격하지 않습니다.
 
-새 세션에서는 작업 카드, 관련 명세와 결정, `front-end/`의 현재 코드와 설정, 마지막 diff와 실패 검사를 먼저 확인합니다. “다음 것”은 순번이나 Phase가 아니라 차단 조건이 해소된 카드 중 우선순위로 선택합니다.
+새 세션에서는 작업 카드, 관련 결정·GAP, `front-end/`의 현재 코드와 설정, 마지막 diff와 실패 검사를 먼저 확인합니다. “다음 것”은 순번이나 Phase가 아니라 차단 조건이 해소된 카드 중 우선순위로 선택합니다.
 
 GitHub 연동은 선택입니다. 현재는 로컬 Markdown을 기준으로 합니다. Issue·PR·게시·commit·push·merge는 해당 동작을 사용자가 요청한 범위에서만 수행합니다. Merge와 Done, 출시 검증은 팀이 정한 기준에 맞춰 각각 기록합니다.
 

@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { useState } from "react";
 import { AppWindow, Code } from "lucide-react";
 import { Tabs } from "./tabs";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
@@ -19,6 +20,14 @@ export const Filled: Story = { render: () => <Tabs label="대시보드" items={i
 export const Vertical: Story = { render: () => <Tabs label="계정 설정" items={[{ label: "계정" }, { label: "비밀번호" }, { label: "알림" }]} orientation="vertical" /> };
 export const WithContent: Story = { render: () => <Tabs label="라운지 정보" items={[{label:"상세", content:"제1터미널 4층"}, {label:"이용 조건",content:"출발 당일 이용 가능"}, {label:"지난 예약",disabled:true}]} /> };
 
+export const FillControlled: Story = {
+  name: "폭 채움 · 제어형",
+  render: function Render() {
+    const [value, setValue] = useState("domestic");
+    return <Tabs label="로그인 유형" fill value={value} onValueChange={setValue} items={[{ label: "내국인", value: "domestic", content: "내국인 로그인" }, { label: "외국인", value: "foreign", content: "외국인 로그인" }]} />;
+  },
+};
+
 export const Disabled: Story = { render: () => <Tabs label="메뉴" items={[{ label: "홈" }, { label: "비활성", disabled: true }]} /> };
 export const Icons: Story = { render: () => <Tabs label="보기" items={[{ label: "미리보기", icon: <AppWindow size={16} /> }, { label: "코드", icon: <Code size={16} /> }]} /> };
 
@@ -27,3 +36,4 @@ Default.parameters = { ...Default.parameters, design: figmaDesign(["5836-13256",
 Vertical.parameters = { ...Vertical.parameters, design: figmaDesign(["5851-16936", "세로 배치"]) };
 Disabled.parameters = { ...Disabled.parameters, design: figmaDesign(["5851-16943", "비활성"]) };
 Icons.parameters = { ...Icons.parameters, design: figmaDesign(["5851-16949", "아이콘"]) };
+FillControlled.parameters = { ...FillControlled.parameters, contentWidth: 335, design: figmaDesign(["5032-212", "로그인-내국인 (탭 사용 예)"]) };

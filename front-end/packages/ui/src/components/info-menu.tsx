@@ -21,14 +21,14 @@ export function InfoMenu({
             <a
               href={href}
               aria-current={current ? "page" : undefined}
-              className="flex min-h-[6.5rem] flex-col items-center gap-2 text-center text-sm font-medium"
+              className="flex min-h-[6.5rem] flex-col items-center gap-2 text-center text-(length:--fluid-info-label) leading-normal font-medium"
             >
               <span
                 aria-hidden
                 className="grid aspect-square w-full place-items-center rounded-lg bg-muted/50"
               >
                 {icon ?? (
-                  kind ? <LoungeIcon name={kind} /> : <span aria-hidden className="size-6" />
+                  kind ? <LoungeIcon name={kind} className="size-(--fluid-info-icon)" /> : <span aria-hidden className="size-(--fluid-info-icon)" />
                 )}
               </span>
               {label}

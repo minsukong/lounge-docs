@@ -11,7 +11,8 @@
 - 사람이 시작할 곳: [더라운지 3.0 업무 지침 안내](./workflow/index.html) · [Markdown](./workflow/index.md)
 - AI가 시작할 곳: [AI 작업 진입](./workflow/AGENTS.md) — 요청별로 필요한 문서·섹션만 선택
 - 세부 기준과 사용법: [업무 구축·운영 기준](./workflow/README.md) · [업무 지침 사용법](./workflow/usage-guide.md)
-- 구현을 준비할 때: [현재 기준 작업 가능한 내용](./workflow/available-work.html) — 작업 위치·디자인 및 계약 조건·완료 기준
+- 현재 진행: [진행 현황](./workflow/progress.md) — 기능 묶음 카드와 IA 화면별 FE 진행
+- 기획·IA 문제 기록: [GAP 기록](./workflow/gaps/README.md)
 - 현행 원본: [IA·WBS Google Drive 링크](./workflow/ia-baseline.md) — 링크 갱신과 파생 목록 재생성 기준
 - AI 실행 지침: [공용 스킬 선택과 사용](./workflow/skills/AGENTS.md) · [Matt 원본 출처와 프로젝트 적용 의도](./workflow/index.html#workflow-skill-origin)
 

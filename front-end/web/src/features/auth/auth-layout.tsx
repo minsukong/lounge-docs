@@ -1,8 +1,10 @@
 "use client";
 
-import type { KeyboardEvent, ReactNode } from "react";
-import { useId, useRef } from "react";
+import type { ReactNode } from "react";
+import { useRef } from "react";
 import { Button } from "@lounge/ui/button";
+import { Header } from "@lounge/ui/header";
+import { Tabs } from "@lounge/ui/tabs";
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@lounge/ui/dialog";
 import { cn } from "@lounge/ui/utils";
 import { LoungeIcon } from "@lounge/ui/icon";
@@ -13,17 +15,18 @@ export function AuthLayout({ title, onBack, children }: {
   onBack: () => void;
   children: ReactNode;
 }) {
-  const titleId = useId();
   return (
-    <section aria-labelledby={titleId} className="mx-auto flex min-h-0 w-full max-w-md flex-1 flex-col bg-background px-5">
-      <header className="flex h-12 shrink-0 items-center gap-2.5">
-        <Button type="button" variant="ghost" size="icon" className="-ml-2 gap-0" aria-label="뒤로 가기" onClick={onBack}>
-          <LoungeIcon name="chevron-left" className="size-5" aria-hidden />
-        </Button>
-        <h1 id={titleId} className="text-lg leading-tight font-bold">{title}</h1>
-      </header>
-      {children}
-    </section>
+    <div className="mx-auto flex min-h-0 w-full max-w-md flex-1 flex-col bg-background">
+      {/* 공통 Header(서브 페이지형, 화면 제목 h1)를 그대로 쓰고 본문은 main으로 둔다. 본문 안내 제목은 AuthHeading(h2). */}
+      <div className="shrink-0">
+        <Header title={title} leading={
+          <button type="button" aria-label="뒤로 가기" onClick={onBack} className="-me-1 grid size-6 place-items-center rounded-sm focus-visible:ring-2">
+            <LoungeIcon name="chevron-left" className="size-6" aria-hidden />
+          </button>
+        } />
+      </div>
+      <main id="main-content" data-motion="screen-enter" className="flex min-h-0 flex-1 flex-col px-5">{children}</main>
+    </div>
   );
 }
 
@@ -61,6 +64,7 @@ export function AuthTextButton({ children, onClick }: { children: ReactNode; onC
 
 type Control<T extends string> = { value: T; label: string };
 
+// 공통 Tabs(밑줄형, 폭 채움)를 쓴다. 선택된 탭의 패널에만 화면 내용을 그린다.
 export function AuthTabs<T extends string>({ label, options, value, onChange, children }: {
   label: string;
   options: readonly Control<T>[];
@@ -68,45 +72,16 @@ export function AuthTabs<T extends string>({ label, options, value, onChange, ch
   onChange: (option: T) => void;
   children: ReactNode;
 }) {
-  const id = useId();
-  const refs = useRef<(HTMLButtonElement | null)[]>([]);
-
-  function moveFocus(event: KeyboardEvent<HTMLButtonElement>, index: number) {
-    const offset = event.key === "ArrowLeft" ? -1 : event.key === "ArrowRight" ? 1 : 0;
-    if (!offset && event.key !== "Home" && event.key !== "End") return;
-    event.preventDefault();
-    const length = options.length;
-    const next = event.key === "Home" ? 0 : event.key === "End" ? length - 1 : (index + offset + length) % length;
-    onChange(options[next].value);
-    refs.current[next]?.focus();
-  }
-
-  const active = options.findIndex((option) => option.value === value);
   return (
-    <>
-      <div role="tablist" aria-label={label} className="flex shrink-0">
-        {options.map((option, index) => (
-          <button
-            key={option.value}
-            ref={(node) => { refs.current[index] = node; }}
-            id={id + "-tab-" + index}
-            type="button"
-            role="tab"
-            aria-selected={active === index}
-            aria-controls={id + "-panel"}
-            tabIndex={active === index ? 0 : -1}
-            onKeyDown={(event) => moveFocus(event, index)}
-            onClick={() => onChange(option.value)}
-            className="h-10 min-w-0 flex-1 basis-5 border-b-2 border-transparent text-sm font-medium text-muted-foreground focus-visible:outline-2 focus-visible:outline-ring aria-selected:basis-0 aria-selected:border-foreground/50 aria-selected:text-foreground"
-          >
-            {option.label}
-          </button>
-        ))}
-      </div>
-      <div id={id + "-panel"} role="tabpanel" aria-labelledby={id + "-tab-" + active} className="flex flex-1 flex-col">
-        {children}
-      </div>
-    </>
+    <Tabs
+      label={label}
+      fill
+      value={value}
+      onValueChange={(next) => onChange(next as T)}
+      className="flex flex-1 flex-col gap-0"
+      panelClassName="flex flex-1 flex-col text-base"
+      items={options.map((option) => ({ label: option.label, value: option.value, content: option.value === value ? children : null }))}
+    />
   );
 }
 

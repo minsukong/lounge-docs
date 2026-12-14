@@ -22,7 +22,7 @@ export function AllMenu() {
   };
 
   return (
-    <div className="flex h-full min-h-0 border-t border-secondary bg-background">
+    <nav aria-label="전체 메뉴" className="flex h-full min-h-0 border-t border-secondary bg-background">
       <div className="flex w-[10.375rem] shrink-0 flex-col overflow-y-auto bg-sidebar">
         <div role="tablist" aria-label="전체 메뉴 분류" aria-orientation="vertical">
           {allMenuCategories.map((item, index) => {
@@ -79,6 +79,6 @@ export function AllMenu() {
           ))}
         </ul>
       </div>
-    </div>
+    </nav>
   );
 }

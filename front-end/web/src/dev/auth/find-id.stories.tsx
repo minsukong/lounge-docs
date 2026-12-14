@@ -15,7 +15,7 @@ export const PhoneRequest: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "phone", verification: {step: "request"}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-923&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-923&m=dev)" } } },
 };
 
 export const PhoneVerify: Story = {
@@ -23,7 +23,7 @@ export const PhoneVerify: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "phone", verification: {step: "verify", destination: {accountId: "", name: "홍길동", contact: "01012345678"}, remainingSeconds: 300}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-990&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-990&m=dev)" } } },
 };
 
 export const PhoneResend: Story = {
@@ -31,7 +31,7 @@ export const PhoneResend: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "phone", verification: {step: "expired", destination: {accountId: "", name: "홍길동", contact: "01012345678"}, code: "214891", remainingSeconds: 0}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20321&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20321&m=dev)" } } },
 };
 
 export const EmailRequest: Story = {
@@ -39,7 +39,7 @@ export const EmailRequest: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "email", verification: {step: "request"}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-1057&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020200"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-1057&m=dev)" } } },
 };
 
 export const EmailVerify: Story = {
@@ -47,7 +47,7 @@ export const EmailVerify: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "email", verification: {step: "verify", destination: {accountId: "", name: "홍길동", contact: "hong@gmail.com"}, remainingSeconds: 300}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-1135&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020200"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-1135&m=dev)" } } },
 };
 
 export const EmailResend: Story = {
@@ -55,7 +55,7 @@ export const EmailResend: Story = {
   args: {
     view: {screen: "recovery", kind: "find-id", channel: "email", verification: {step: "expired", destination: {accountId: "", name: "홍길동", contact: "hong@gmail.com"}, code: "214891", remainingSeconds: 0}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20839&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020200"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20839&m=dev)" } } },
 };
 
 export const Result: Story = {
@@ -75,7 +75,7 @@ export const Result: Story = {
       },
     },
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20476&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020201"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5390-20476&m=dev)" } } },
 };
 
 export const AlertLayout: Story = {
@@ -84,5 +84,5 @@ export const AlertLayout: Story = {
     view: {screen: "recovery", kind: "find-id", channel: "phone", verification: {step: "request", stacked: true}},
     title: "페이지 제목",
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26795&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A020100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26795&m=dev)" } } },
 };

@@ -22,8 +22,8 @@ AGENTS를 자동으로 읽지 않는 도구에는 위 읽기를 명시합니다.
 | 도구 | 선택적 복사 위치 | 명시 호출 |
 | --- | --- | --- |
 | Cline | .cline/skills/ | / 명령 목록에서 스킬 선택 |
-| Claude Code | .claude/skills/ | /lounge-ready 등 |
-| Codex | .agents/skills/ | $lounge-ready 등 |
+| Claude Code | .claude/skills/ | /lounge-card 등 |
+| Codex | .agents/skills/ | $lounge-card 등 |
 | 기타 AI | 사용자가 지정한 위치 또는 공용 원본 직접 읽기 | 해당 파일을 읽으라고 요청 |
 
 설치 버전·workspace·권한·설정에 따라 발견 여부를 확인해야 합니다. 자동 스킬이 없거나 보이지 않으면 공용 SKILL.md 경로를 직접 지정합니다. 같은 이름의 글로벌·프로젝트 스킬이나 여러 발견 위치는 중복·우선순위 문제가 생길 수 있으므로 사용하는 도구에 필요한 복사본만 둡니다.
@@ -47,7 +47,7 @@ python docs/workflow/scripts/export_skills.py --workspace "lounge-docs 경로" -
 
 ## 파일과 경로
 
-내보내기는 아홉 SKILL.md와 lounge-workflow.json, .lounge-skills-export.json을 만듭니다.
+내보내기는 여섯 SKILL.md와 lounge-workflow.json, .lounge-skills-export.json을 만듭니다.
 
 - lounge-workflow.json: 문서 저장소 위치와 계층 진입점. docs_root는 코드 workspace 기준이며 가능한 경우 상대 경로를 사용합니다.
 - .lounge-skills-export.json: exporter가 관리한 파일의 해시. 재실행 때 사용자 변경을 보호합니다.
@@ -65,6 +65,6 @@ exporter는 기존 AGENTS.md·CLAUDE.md를 덮어쓰거나 긴 업무 지침을 
 
 ## 팀의 구축·운영 작업에 적용
 
-같은 카드·명세·결정 기록을 팀원이 사용합니다. 사용하는 모델·도구는 달라도 Ready와 완료 조건은 동일합니다. 작업 담당과 마지막 diff·검증·재개 상태를 기록합니다. 동시 작업은 카드·파일 소유 범위를 나누고 상대 작업을 되돌리지 않습니다.
+같은 카드·결정·GAP 기록을 팀원이 사용합니다. 사용하는 모델·도구는 달라도 Ready와 완료 조건은 동일합니다. 작업 담당과 마지막 diff·검증·재개 상태를 기록합니다. 동시 작업은 카드·파일 소유 범위를 나누고 상대 작업을 되돌리지 않습니다.
 
 자동 발견·모델의 파일 읽기·검증 명령 실행·Native 실기기 확인은 각각 별도 확인합니다. 내보내기 성공만으로 모든 AI에서 올바른 행동을 한다고 보증하지 않습니다.

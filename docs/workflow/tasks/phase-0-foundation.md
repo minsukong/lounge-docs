@@ -13,7 +13,7 @@
 | Ready | Ready-UI — 사용자 요청에 따른 선행 구현·검수용 기본 화면 |
 | API·Bridge | 이번 UI 초안에는 N/A. 실제 서비스 연동 계약은 TBD |
 | 테스트 데이터 | None. 입력과 상태 선택은 지역 UI이며 API Mock·업무 fixture 없음 |
-| 근거 | [선행 개발 범위](../available-work.html), [Phase 0 후보](../progress.md), [React Code Exports](../../guides/ui/react_code_exports.html), [앱 WebView 가이드](../../guides/platform/webview/app_webview_guide.html) |
+| 근거 | 선행 개발 범위(2026-12-14 삭제된 available-work.html, 저장소 이력), [Phase 0 후보](../progress.md), [React Code Exports](../../guides/ui/react_code_exports.html), [앱 WebView 가이드](../../guides/platform/webview/app_webview_guide.html) |
 
 사용자는 별도 브랜치에서 Phase 0을 먼저 만들어 코드와 구현 가능 범위를 확인하도록 요청했고, 이후 검증 실행은 생략하고 우선 코드 작성하도록 지시했습니다. 그 범위에서 기술 기반과 기본 UI를 작성합니다. 확정되지 않은 디자인·메뉴를 실제 서비스 사양으로 표시하지 않습니다.
 

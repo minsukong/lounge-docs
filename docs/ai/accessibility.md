@@ -36,6 +36,16 @@
 - Landmark 구조(`main`, `nav`, `header`, `footer`)를 사용합니다.
 - ARIA 네 가지 규칙을 따릅니다: (1) ARIA 불필요 시 사용 안 함, (2) 표준 속성만 사용, (3) 기능적으로 올바르게 사용, (4) ARIA로 네이티브 위젯 대체 금지.
 
+## 시맨틱 마크업
+
+- 랜드마크: 한 화면에 `main`은 하나(`id="main-content"`도 하나)입니다. 화면 틀(`AppLayout`, `AuthLayout`, `RouteMessage`)이 `main`을 만들고, 바깥 틀(`AppFrame`)과 Storybook 틀은 `main`을 만들지 않습니다. 상단은 공통 `Header`(`header`), 탐색은 `nav`(둘 이상이면 `aria-label`로 구분), `header`·`footer`는 `main` 밖에 둡니다.
+- 제목 계층: 화면마다 `h1`은 하나이며 화면 이름입니다. 공통 `Header`·`SalesChannelHeader` 제목이 기본 `h1`이고, 메인처럼 로고만 보이면 숨김 텍스트 `h1`입니다. 본문 안내 제목(예: `AuthHeading`)은 `h2`, 그 안의 묶음은 `h3`이며 단계를 건너뛰지 않습니다. 크기·굵기는 클래스로 정하고 수준은 문서 구조로 정합니다.
+- 공통 부품 제목: `packages/ui` 부품은 제목 수준을 고정하지 않고 `headingLevel` prop으로 받고 `src/lib/heading.ts`의 `Heading` 컴포넌트(`<Heading level={headingLevel}>`)로 그립니다. 렌더링 중에 태그용 컴포넌트를 새로 만들면 린트 오류이므로 쓰지 않습니다. 기본값은 가장 흔한 쓰임(카드·배너·빈 상태는 `h3`)입니다. 새 부품도 같은 방식을 씁니다.
+- `section`은 보이는 제목이 있을 때만 쓰고, 제목이 없으면 `div`를 씁니다. 독립적으로 의미가 있는 카드(상품, 게시물)는 `article`입니다.
+- 목록·정보: 반복되는 항목은 `ul`/`ol`·`li`, 이름-값 쌍은 `dl`·`dt`·`dd`, 행·열 비교 데이터만 `table`(`th scope`), 날짜·시간 값은 `time dateTime`입니다.
+- 링크와 버튼: 다른 화면·주소로 이동하면 `a`(Next.js `Link`), 현재 화면 안의 동작(열기, 제출, 토글)은 `button`입니다. 모양(`variant="link"`)이 아니라 동작으로 고릅니다. 지금 로그인·회원가입처럼 상위에서 받은 `onAction`으로 화면을 바꾸는 흐름은 `button`으로 두고, 실제 라우팅을 붙일 때 이동은 `Link`로 바꿉니다. `div`·`span`에 `onClick`을 달지 않습니다.
+- `aria-label`은 상호작용 요소, 랜드마크, `role`이 있는 요소에만 씁니다. `p`·`span`·`div`에 단독으로 달면 낭독되지 않으므로 `sr-only` 텍스트를 씁니다. 주소가 바뀌는 메뉴는 `tablist`가 아니라 `nav` + 링크 + `aria-current="page"`입니다.
+
 ## 폼 접근성
 
 - 모든 `input`, `select`, `textarea`에 `label htmlFor`를 연결합니다.

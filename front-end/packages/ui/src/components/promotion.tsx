@@ -1,4 +1,5 @@
 import type { ComponentProps, ReactNode } from "react";
+import { Heading, type HeadingLevel } from "../lib/heading";
 import { cn } from "../lib/utils";
 
 export function Promotion({
@@ -8,6 +9,7 @@ export function Promotion({
   media,
   actions,
   note,
+  headingLevel = 3,
   children,
   className,
   ...props
@@ -18,6 +20,7 @@ export function Promotion({
   media?: ReactNode;
   actions?: ReactNode;
   note?: ReactNode;
+  headingLevel?: HeadingLevel;
 }) {
   return (
     <section
@@ -32,7 +35,7 @@ export function Promotion({
     >
       {variant === "product" && media}
       {heading && (
-        <h3 className="text-lg leading-[1.3] font-bold">{heading}</h3>
+        <Heading level={headingLevel} className="text-lg leading-[1.3] font-bold">{heading}</Heading>
       )}
       {description && (
         <div className="text-sm leading-normal text-muted-foreground">

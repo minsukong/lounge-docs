@@ -1,5 +1,7 @@
 # FO 로그인·회원가입 UI 검수
 
+현재 진행은 기능 묶음 카드 [TASK-MEM](mem.md)에서 이어갑니다. 이 문서는 2026-12-11 UI 구현 기록입니다.
+
 - 범위는 모바일 Figma 프레임 60개입니다. 로그인 6개, SNS 로그인 후 가입 9개, 아이디 찾기 8개, 비밀번호 찾기 9개, 내국인 가입 11개, 외국인 가입 7개, 어린이 가입 10개입니다. [Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5029-45347&m=dev)
 - 상태는 UI 구현 및 로컬 검수 완료입니다. 라우트 구조, API·세션·Flutter Bridge 연동, 약관 전문은 후속 검토 대상입니다.
 

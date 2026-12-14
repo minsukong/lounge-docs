@@ -6,6 +6,7 @@ import { LoungeIcon } from "./icon";
 import { Indicator } from "./indicator";
 import { Banner, BannerArtwork } from "./banner";
 import { Button } from "./button";
+import { Heading, type HeadingLevel } from "../lib/heading";
 
 type RegisteredCard = {
   id: string;
@@ -32,19 +33,24 @@ type Journey = {
   from: string;
   to: string;
   details?: { label: string; value: string }[];
+  /** 출발 당일이면 "today"(Figma 출발 당일: 주황 journey-today). 기본은 항공편 등록 후 ~ 출발 전날(primary). */
+  tone?: "default" | "today";
 };
 
 function CardCollection({
   cards,
   onAddCard,
+  headingLevel,
 }: {
   cards: RegisteredCard[];
   onAddCard: () => void;
+  headingLevel: HeadingLevel;
 }) {
+  const cardHeading = Math.min(headingLevel + 1, 6) as HeadingLevel;
   return (
     <section aria-label="내 카드" className="grid gap-4">
       <header className="flex items-center justify-between">
-        <h3 className="text-lg font-bold">내 카드</h3>
+        <Heading level={headingLevel} className="text-lg font-bold">내 카드</Heading>
         <button
           type="button"
           className="inline-flex items-center gap-1 text-sm font-medium"
@@ -67,7 +73,7 @@ function CardCollection({
                 )}
                 <div className="flex min-w-0 flex-1 flex-col gap-3">
                   <div className="flex flex-col gap-1">
-                    <h4 className="text-base font-medium">{c.name}</h4>
+                    <Heading level={cardHeading} className="text-base font-medium">{c.name}</Heading>
                     {(c.allowance || c.uses) && (
                       <p className="flex flex-wrap gap-x-2 text-sm">
                         {c.allowance && <span>{c.allowance}</span>}
@@ -96,11 +102,11 @@ function CardCollectionDots() {
   );
 }
 
-function EsimSummary({ data }: { data: EsimDetails }) {
+function EsimSummary({ data, headingLevel }: { data: EsimDetails; headingLevel: HeadingLevel }) {
   return (
-    <article className="grid min-h-[7.1875rem] gap-3 rounded-md border bg-card px-5 py-4">
+    <article className="grid min-h-[7.1875rem] gap-4 rounded-md border bg-card px-5 py-4">
       <header className="flex items-center justify-between gap-2">
-        <h3 className="text-base font-bold">{data.title}</h3>
+        <Heading level={headingLevel} className="text-base font-bold">{data.title}</Heading>
         {data.onRefresh ? (
           <button
             type="button"
@@ -115,12 +121,17 @@ function EsimSummary({ data }: { data: EsimDetails }) {
           <small>{data.updated}</small>
         )}
       </header>
-      <progress
+      {/* 브라우저 기본 progress는 색을 바꿀 수 없어(Safari·Chrome 제각각) 막대를 직접 그립니다. */}
+      <div
+        role="progressbar"
         aria-label="잔여 데이터"
-        className="h-2 w-full accent-primary"
-        value={Math.max(0, Math.min(data.fraction, 1))}
-        max={1}
-      />
+        aria-valuemin={0}
+        aria-valuemax={100}
+        aria-valuenow={Math.round(Math.max(0, Math.min(data.fraction, 1)) * 100)}
+        className="h-2 w-full overflow-hidden rounded-full bg-muted"
+      >
+        <div className="h-full rounded-full bg-primary" style={{ width: `${Math.max(0, Math.min(data.fraction, 1)) * 100}%` }} />
+      </div>
       <div className="flex justify-between text-sm">
         <strong>{data.remaining}</strong>
         {data.total}
@@ -131,34 +142,37 @@ function EsimSummary({ data }: { data: EsimDetails }) {
 
 function BoardingPass({ journey }: { journey: Journey }) {
   return (
-    <article className="min-h-[11.0625rem] overflow-hidden rounded-md border bg-card text-card-foreground">
-      <header className="flex items-center justify-between bg-primary px-5 py-2 text-xs text-primary-foreground">
+    <article
+      data-tone={journey.tone ?? "default"}
+      className="group/journey min-h-[11.0625rem] overflow-hidden rounded-md border bg-card text-card-foreground [--journey-color:var(--primary)] data-[tone=today]:[--journey-color:var(--journey-today)]"
+    >
+      <header className="flex h-8 items-center justify-between bg-(--journey-color) px-5 text-sm text-primary-foreground">
         <b>{journey.passenger}</b>{journey.passLabel ?? "탑승권"}
       </header>
       <div className="grid gap-4 px-5 py-4">
         <div className="flex flex-wrap items-center gap-2 text-sm">
           {journey.countdown && (
-            <span className="rounded-full bg-primary px-2 py-1 text-xs text-primary-foreground">
+            <span className="inline-flex h-6 items-center rounded-full bg-(--journey-color) px-2 text-xs font-bold text-primary-foreground">
               {journey.countdown}
             </span>
           )}
           {journey.date}
-          <b className="ml-auto rounded-sm border border-primary px-1.5 text-primary">
+          <b className="ml-auto inline-flex h-6 items-center rounded-sm border border-(--journey-color) px-2 text-xs text-(--journey-color)">
             {journey.flight}
           </b>
         </div>
         <div className="flex items-center justify-around gap-2 text-lg font-bold">
           {journey.from}
-          <LoungeIcon name="boarding-plane" className="size-5" />
+          <LoungeIcon name="boarding-plane" className="size-5 text-(--journey-color)" />
           {journey.to}
         </div>
       </div>
       {journey.details && (
-        <dl className="flex flex-wrap justify-center gap-2 border-t border-dashed px-3 py-3 text-xs">
+        <dl className="flex min-h-10 flex-wrap items-center justify-between gap-y-1 border-t border-dashed px-5 py-2 text-sm">
           {journey.details.map(({ label, value }, index) => (
             <div key={label} className="flex gap-1">
-              <dt className="flex items-center gap-1 text-muted-foreground">{index > 0 && <LoungeIcon name="chevron-right" aria-hidden size={12} />}{label}</dt>
-              <dd>{value}</dd>
+              <dt className="flex items-center gap-1 text-xs text-bottom-menu-foreground">{index > 0 && <LoungeIcon name="chevron-right" aria-hidden size={12} />}{label}</dt>
+              <dd className="font-medium">{value}</dd>
             </div>
           ))}
         </dl>
@@ -175,6 +189,7 @@ export function Personalization({
   onAddCard,
   onDiscoverCards,
   onAddJourney,
+  headingLevel = 3,
 }: {
   card?: string;
   cards?: RegisteredCard[];
@@ -182,13 +197,16 @@ export function Personalization({
   journey?: string | Journey;
   onAddCard: () => void;
   onDiscoverCards?: () => void;
-  onAddJourney: () => void;
+  /** 항공편 등록 안내 버튼 동작. 등록한 여정도 없고 이 값도 없으면(비로그인 등) 항공편 영역을 그리지 않습니다. */
+  onAddJourney?: () => void;
+  /** 영역 제목(내 카드·eSIM) 수준. 화면 본문 바로 아래면 2, 기본 3. */
+  headingLevel?: HeadingLevel;
 }) {
   const registeredCards = cards ?? (card ? [{ id: card, name: card }] : []);
   return (
     <section aria-label="나의 여행" className="grid min-w-0 gap-4">
       {registeredCards.length ? (
-        <CardCollection cards={registeredCards} onAddCard={onAddCard} />
+        <CardCollection cards={registeredCards} onAddCard={onAddCard} headingLevel={headingLevel} />
       ) : (
         <Banner
           variant="actions"
@@ -212,21 +230,21 @@ export function Personalization({
       )}
       {typeof esim === "string" ? (
         <section className="rounded-md border p-5">
-          <h3 className="font-bold">더라운지 eSIM</h3>
+          <Heading level={headingLevel} className="font-bold">더라운지 eSIM</Heading>
           {esim}
         </section>
       ) : (
-        esim && <EsimSummary data={esim} />
+        esim && <EsimSummary data={esim} headingLevel={headingLevel} />
       )}
       {typeof journey === "object" ? (
         <BoardingPass journey={journey} />
       ) : journey ? (
         <article className="rounded-md border bg-card p-5">
-          <h3 className="text-sm font-bold">탑승권</h3>
+          <Heading level={headingLevel} className="text-sm font-bold">탑승권</Heading>
           {journey}
         </article>
       ) : (
-        <button
+        onAddJourney && <button
           type="button"
           onClick={onAddJourney}
           className="flex min-h-[9.375rem] items-center justify-between gap-2 rounded-md border bg-muted/50 p-5 text-left"

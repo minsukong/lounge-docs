@@ -3,7 +3,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "../lib/utils";
 
 const floatingButtonVariants = cva(
-  "inline-flex shrink-0 items-center justify-center gap-1 rounded-full text-base leading-none font-medium whitespace-nowrap shadow-[4px_4px_2px_rgb(0_0_0/0.25)] outline-none select-none focus-visible:ring-(length:--focus-ring-width) focus-visible:ring-(--focus-ring-color) [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "pressable inline-flex shrink-0 items-center justify-center gap-1 rounded-full text-base leading-none font-medium whitespace-nowrap shadow-[4px_4px_2px_rgb(0_0_0/0.25)] outline-none select-none focus-visible:ring-(length:--focus-ring-width) focus-visible:ring-(--focus-ring-color) [&_svg]:pointer-events-none [&_svg]:shrink-0",
   {
     variants: {
       variant: {

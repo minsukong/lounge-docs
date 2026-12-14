@@ -1,4 +1,73 @@
+/*
+ * 공통 모션 값. 디자인 인터랙션 가이드가 없을 때 서비스 전체 기준으로 씁니다(shadcn/ui base-nova·tw-animate-css 기본값 기준).
+ * instant 100ms: 누름 피드백, 작은 팝업(Menu·Popover)
+ * fast    150ms: 색 변화, 토스트, 탭 패널 전환, 닫힘(퇴장)
+ * base    200ms: 모달·시트 열림, 탭 인디케이터 이동, 펼침, 화면 진입
+ * slow    300ms: 큰 면적이 움직이는 강조 전환(필요할 때만)
+ */
+@layer base {
+  :root {
+    --motion-duration-instant: 100ms;
+    --motion-duration-fast: 150ms;
+    --motion-duration-base: 200ms;
+    --motion-duration-slow: 300ms;
+    /* 상태 변화(위치·크기·색) */
+    --motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+    /* 나타남: 빠르게 시작해 부드럽게 멈춤 */
+    --motion-easing-enter: cubic-bezier(0.16, 1, 0.3, 1);
+    /* 사라짐: 천천히 시작해 빠르게 빠짐 */
+    --motion-easing-exit: cubic-bezier(0.4, 0, 1, 1);
+    /* 누름 축소 비율과 화면 진입 이동 거리 */
+    --motion-press-scale: 0.97;
+    --motion-screen-distance: 0.5rem;
+  }
+}
+
+/*
+ * 누름 피드백: 카드·목록 행·아이콘 버튼처럼 Button(shadcn 기본 눌림)이 아닌 누를 수 있는 요소에 붙입니다.
+ * 예: <button className="pressable ...">. 동작 줄이기 설정에서는 축소하지 않습니다.
+ */
 @layer components {
+  /* 중첩 문법 없이 평평하게 둡니다(Safari 15 하한). */
+  .pressable {
+    transition-property: transform, color, background-color, border-color, opacity, box-shadow;
+    transition-duration: var(--motion-duration-instant);
+    transition-timing-function: var(--motion-easing-standard);
+  }
+
+  .pressable:active:not(:disabled, [aria-disabled="true"], [data-disabled]) {
+    transform: scale(var(--motion-press-scale));
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pressable:active:not(:disabled, [aria-disabled="true"], [data-disabled]) {
+      transform: none;
+    }
+  }
+}
+
+@keyframes lounge-screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-screen-distance));
+  }
+}
+
+@keyframes lounge-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@layer components {
+  /*
+   * 화면 진입: 화면 틀의 본문(main)이 새로 그려질 때 한 번 페이드와 함께 살짝 올라옵니다.
+   * 헤더·하단 메뉴는 움직이지 않습니다. 끝나면 transform을 남기지 않아 fixed 자식에 영향이 없습니다.
+   */
+  [data-motion="screen-enter"] {
+    animation: lounge-screen-enter var(--motion-duration-base) var(--motion-easing-enter) backwards;
+  }
+
   :where([data-motion]) {
     --ui-motion-position: translate(0);
     --ui-motion-x: 0px;
@@ -8,13 +77,13 @@
 
   :where([data-motion="fade"], [data-motion="scale"], [data-motion="slide"]) {
     transition-property: opacity, transform;
-    transition-duration: var(--ui-motion-enter-duration, 220ms);
-    transition-timing-function: var(--ui-motion-enter-easing, cubic-bezier(0.16, 1, 0.3, 1));
+    transition-duration: var(--ui-motion-enter-duration, var(--motion-duration-base));
+    transition-timing-function: var(--ui-motion-enter-easing, var(--motion-easing-enter));
   }
 
   :where([data-motion="fade"], [data-motion="scale"], [data-motion="slide"])[data-ending-style] {
-    transition-duration: var(--ui-motion-exit-duration, 160ms);
-    transition-timing-function: var(--ui-motion-exit-easing, ease-in);
+    transition-duration: var(--ui-motion-exit-duration, var(--motion-duration-fast));
+    transition-timing-function: var(--ui-motion-exit-easing, var(--motion-easing-exit));
   }
 
   :where([data-motion="fade"], [data-motion="scale"], [data-motion="slide"]):is([data-starting-style], [data-ending-style]) {
@@ -69,7 +138,7 @@
   [data-motion="disclosure"] {
     overflow: hidden;
     height: var(--accordion-panel-height, var(--collapsible-panel-height, auto));
-    transition: height 200ms ease-out;
+    transition: height var(--motion-duration-base) var(--motion-easing-standard);
   }
 
   [data-motion="disclosure"]:is([data-starting-style], [data-ending-style]) {
@@ -77,6 +146,10 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
+    [data-motion="screen-enter"] {
+      animation-name: lounge-fade-in;
+    }
+
     :where([data-motion="scale"], [data-motion="slide"]):is([data-starting-style], [data-ending-style]) {
       --ui-motion-active-scale: 1;
       --ui-motion-x: 0px;

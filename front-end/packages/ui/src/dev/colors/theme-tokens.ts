@@ -131,6 +131,12 @@ export const themeTokens = [
     "variable": "--bottom-menu-foreground",
     "light": "#4E5968",
     "dark": "#B0B8C1"
+  },
+  {
+    "name": "journey-today",
+    "variable": "--journey-today",
+    "light": "#B05A34",
+    "dark": "#B05A34"
   }
 ] as const;
 export const radiusTokens = [

@@ -1,8 +1,9 @@
 "use client";
 
-import { useRef, useState, type ReactNode } from "react";
+import type { ReactNode } from "react";
+import { cn } from "../lib/utils";
 import { LoungeIcon } from "./icon";
-import "./service-menu.css";
+import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
 
 export type ServiceIcon =
   | "lounge"
@@ -17,7 +18,7 @@ export type ServiceIcon =
   | "airport-coffee"
   | "valet"
   | "hotel";
-type ServiceItem = {
+export type ServiceItem = {
   label: string;
   href: string;
   current?: boolean;
@@ -27,77 +28,79 @@ type ServiceItem = {
   badge?: string;
 };
 
-export function ServiceMenu({ items }: { items: ServiceItem[] }) {
-  const track = useRef<HTMLDivElement>(null);
-  const [page, setPage] = useState(0);
+/**
+ * 서비스 메뉴(3D 아이콘 4열 × 2줄, 8개씩 넘김). 기본 여백은 Figma Service Menu(375 폭, 사방 20px)입니다.
+ * 넘기기는 공통 Swiper(터치·마우스 끌기·키보드 좌우)를 씁니다.
+ * 아이콘은 화면 폭에 따라 56px → 84px(Figma Tablet)로 커지고, 글자 크기는 모바일과 같습니다(아주 좁은 폭만 11px).
+ * 메인처럼 이미 좌우 여백이 있는 본문에 넣을 때는 className으로 여백을 덜어 냅니다(예: "p-0").
+ */
+export function ServiceMenu({ items, className }: { items: ServiceItem[]; className?: string }) {
   const count = Math.ceil(items.length / 8);
-  const current = Math.min(page, count - 1);
   if (!count) return null;
   return (
-    <nav aria-label="서비스" className="w-full bg-background px-5 py-5">
-      <div
-        ref={track}
-        className="lounge-service-track"
-        onScroll={(event) => {
-          const node = event.currentTarget;
-          if (node.clientWidth)
-            setPage(Math.round(node.scrollLeft / node.clientWidth));
-        }}
-      >
-        {Array.from({ length: count }, (_, index) => (
-          <ul
-            key={index}
-            aria-label={`서비스 ${index + 1}페이지`}
-            className="grid min-h-44 min-w-0 flex-[0_0_100%] snap-start grid-cols-4 content-start gap-3"
-          >
-            {items.slice(index * 8, index * 8 + 8).map((item) => (
-              <li key={item.href} className="min-w-0">
-                <a
-                  className="relative flex flex-col items-center pt-2 text-center text-xs leading-normal font-medium"
-                  href={item.href}
-                  aria-current={item.current ? "page" : undefined}
-                >
-                  <span aria-hidden className="grid size-14 place-items-center [&>*]:col-start-1 [&>*]:row-start-1">
-                    {item.service && <LoungeIcon name={`service-${item.service}`} className="size-full" />}
-                    {item.icon}
-                  </span>
-                  {item.label}
-                  {item.badge && (
-                    <span data-tone={item.badgeTone ?? "gold"} className="absolute top-0 left-[63%] rounded-sm bg-[#ba996e] px-1 text-[.625rem] leading-[.9375rem] text-white data-[tone=red]:bg-destructive">
-                      {item.badge}
-                    </span>
-                  )}
-                </a>
-              </li>
-            ))}
-          </ul>
-        ))}
-      </div>
-      {count > 1 && (
-        <div className="mt-4 flex h-1.5 items-center justify-center">
+    <nav aria-label="서비스" className={cn("w-full bg-background px-5 py-5", className)}>
+      <Swiper opts={{ align: "start" }} aria-label="서비스 메뉴">
+        <SwiperContent className="ml-0">
           {Array.from({ length: count }, (_, index) => (
-            <button
-              key={index}
-              type="button"
-              aria-label={`서비스 ${index + 1}페이지`}
-              aria-current={current === index ? "page" : undefined}
-              className="flex h-6 items-center justify-center px-0.5"
-              onClick={() => {
-                const node = track.current;
-                if (node) node.scrollTo({ left: index * node.clientWidth });
-              }}
-            >
-              <span
-                className={
-                  current === index
-                    ? "h-1.5 w-[1.125rem] rounded-full bg-foreground"
-                    : "size-1.5 rounded-full bg-muted-foreground/40"
-                }
-              />
-            </button>
+            <SwiperSlide key={index} className="pl-0" aria-label={`${index + 1} / ${count}`}>
+              <ul
+                aria-label={`서비스 ${index + 1}페이지`}
+                className="grid min-h-(--fluid-service-page-min-h) grid-cols-4 content-start gap-3"
+              >
+                {items.slice(index * 8, index * 8 + 8).map((item) => (
+                  <li key={item.href} className="min-w-0">
+                    <a
+                      className="relative flex flex-col items-center pt-2 text-center text-xs leading-normal font-medium whitespace-nowrap @max-[22.5rem]:text-[0.6875rem] @max-[22.5rem]:tracking-[-0.02em]"
+                      href={item.href}
+                      draggable={false}
+                      aria-current={item.current ? "page" : undefined}
+                    >
+                      <span aria-hidden className="grid size-(--fluid-service-icon) place-items-center [&>*]:col-start-1 [&>*]:row-start-1">
+                        {item.service && <LoungeIcon name={`service-${item.service}`} className="size-full" />}
+                        {item.icon}
+                      </span>
+                      {item.label}
+                      {item.badge && (
+                        <span data-tone={item.badgeTone ?? "gold"} className="absolute top-0 left-[63%] rounded-sm bg-[#ba996e] px-1 text-[.625rem] leading-[.9375rem] text-white data-[tone=red]:bg-destructive">
+                          {item.badge}
+                        </span>
+                      )}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </SwiperSlide>
           ))}
-        </div>
-      )}
+        </SwiperContent>
+        {count > 1 && <ServiceMenuPages count={count} />}
+      </Swiper>
     </nav>
+  );
+}
+
+/** 페이지 점(누르면 해당 페이지로 이동). */
+function ServiceMenuPages({ count }: { count: number }) {
+  const { api, selectedIndex } = useSwiper();
+  return (
+    <div className="mt-4 flex h-1.5 items-center justify-center">
+      {Array.from({ length: count }, (_, index) => (
+        <button
+          key={index}
+          type="button"
+          aria-label={`서비스 ${index + 1}페이지`}
+          aria-current={selectedIndex === index ? "page" : undefined}
+          className="flex h-6 items-center justify-center px-0.5"
+          onClick={() => api?.scrollTo(index)}
+        >
+          <span
+            className={
+              selectedIndex === index
+                ? "h-1.5 w-[1.125rem] rounded-full bg-foreground"
+                : "size-1.5 rounded-full bg-muted-foreground/40"
+            }
+          />
+        </button>
+      ))}
+    </div>
   );
 }

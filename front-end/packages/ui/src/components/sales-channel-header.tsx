@@ -1,6 +1,7 @@
 import type { ComponentProps, ReactNode } from "react";
 import { Button } from "./button";
 import { LoungeIcon } from "./icon";
+import { Heading, type HeadingLevel } from "../lib/heading";
 import { cn } from "../lib/utils";
 
 type SalesChannelHeaderProps = {
@@ -10,6 +11,8 @@ type SalesChannelHeaderProps = {
   variant?: "main" | "member" | "sub" | "checkout";
   surface?: "app" | "desktop";
   homeHref?: string;
+  /** 화면 제목이므로 기본 h1입니다(공통 Header와 같음). */
+  headingLevel?: HeadingLevel;
 };
 
 export function SalesChannelHeader({
@@ -19,13 +22,14 @@ export function SalesChannelHeader({
   variant = "sub",
   surface = "app",
   homeHref,
+  headingLevel = 1,
 }: SalesChannelHeaderProps) {
   const desktop = surface === "desktop";
   const brand = variant === "main" || variant === "member";
   const mark = (
     <span role="img" aria-label={title}
       className={cn("block bg-contain bg-left bg-no-repeat", desktop ? "h-8 w-[2.765625rem]" : "h-[1.875rem] w-[9.375rem]")}
-      style={{backgroundImage: `url("${desktop ? new URL("./assets/sales-logo.png", import.meta.url).href : new URL("./assets/sales-wordmark.svg", import.meta.url).href}")`}}
+      style={{backgroundImage: `url("${desktop ? new URL("./assets/sales-logo.svg", import.meta.url).href : new URL("./assets/sales-wordmark.svg", import.meta.url).href}")`}}
     />
   );
   return (
@@ -48,7 +52,7 @@ export function SalesChannelHeader({
         ) : (
           <>
             <div className="justify-self-start">{leading}</div>
-            <h2 className="truncate text-center text-sm font-bold">{title}</h2>
+            <Heading level={headingLevel} className="truncate text-center text-sm font-bold">{title}</Heading>
           </>
         )}
         <div className={cn("flex items-center justify-end", desktop ? "gap-2.5" : "gap-2")}>{action}</div>

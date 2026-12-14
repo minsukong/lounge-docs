@@ -3,6 +3,7 @@
 import { useId } from "react";
 import { useForm } from "react-hook-form";
 import { Button } from "@lounge/ui/button";
+import { cn } from "@lounge/ui/utils";
 import { AuthField } from "./auth-fields";
 import { AuthActions, AuthHeading } from "./auth-layout";
 import { VerificationCodeField } from "./verification-code";
@@ -10,11 +11,12 @@ import type { AuthActionHandler, AuthView, ProfileDetails } from "./auth.types";
 
 type Detail = { label: string; value?: string };
 
-function ProfileDetailsList({ rows, openEnd = false }: { rows: Detail[]; openEnd?: boolean }) {
+// Figma: 내국인(SNS 포함) 인증 정보만 행 사이 점선이 있고, 보호자·어린이·외국인 정보는 위아래 실선만 있다.
+function ProfileDetailsList({ rows, dividers = false, bordered = true }: { rows: Detail[]; dividers?: boolean; bordered?: boolean }) {
   const visibleRows = rows.filter(({ value }) => value);
   if (!visibleRows.length) return null;
   return (
-    <dl className={openEnd ? "border-t border-border text-sm" : "divide-y divide-dashed divide-border border-y border-border text-sm"}>
+    <dl className={cn("text-sm", bordered && "border-y border-border", dividers && "divide-y divide-dashed divide-border")}>
       {visibleRows.map(({ label, value }) => (
         <div className="flex gap-2 py-2.5" key={label}>
           <dt className="shrink-0">{label}</dt><dd className="min-w-0 break-all">: <strong className="ml-1">{value}</strong></dd>
@@ -91,15 +93,15 @@ export function ProfileScreen({ view, onAction }: {
           </section>
         )}
         {member === "child" && <h3 className="-mb-4 text-sm leading-normal font-medium">어린이 정보</h3>}
-        <div>
-          <ProfileDetailsList rows={accountRows} openEnd={member !== "domestic"} />
-          {member !== "domestic" && (
+        {member === "domestic" ? <ProfileDetailsList rows={accountRows} dividers /> : (
+          <div className="border-y border-border">
+            <ProfileDetailsList rows={accountRows} bordered={false} />
             <AuthField label="이름 :" inlineLabel placeholder="이름을 입력하세요." autoComplete="name" form={detailsForm}
-              className="border-y border-dashed border-border py-1"
+              className="py-1"
               {...register("name", { required: "이름을 입력하세요." })} error={errors.name?.message}
             />
-          )}
-        </div>
+          </div>
+        )}
       </div>
       <h3 className={member === "child" ? "mb-2 text-base font-bold" : "text-base font-bold"}>회원정보 추가 입력</h3>
       <ProfileEmail child={member === "child"} initialEmail={guardian?.email} verifiedEmail={verifiedEmail} onAction={onAction} />

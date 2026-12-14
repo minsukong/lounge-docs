@@ -16,8 +16,13 @@ SHEETS = (APP, "TO-BE  FO_판매채널", "TO-BE  PO-PO-K", "TO-BE  OO", "TO-BE  
 FIELDS = (
     "source_sheet", "source_row", "source_no", "screen_id", "category",
     "depth_1", "depth_2", "depth_3", "depth_4", "page_type",
-    "native", "webview", "api", "app", "pc", "mo", "app_view", "source_sha256",
+    "native", "webview", "api", "app", "pc", "mo", "app_view",
+    "description", "planner", "review", "screen_design", "design", "fe", "be", "plan_date", "note",
+    "source_sha256",
 )
+# FO APP/WEB 시트의 기획·디자인·개발 진행 열(3행 머리글 기준). W·X열(두 번째 B/E·APP)은 의미가 확인되지 않아 읽지 않습니다.
+APP_PROGRESS = {"M": "기능 설명", "P": "기획 담당", "Q": "리뷰", "R": "화면설계", "S": "디자인",
+                "T": "F/E", "U": "B/E", "Y": "설계예정일", "Z": "비고"}
 SCREEN_ID = re.compile(r"[A-Z]{2}-[A-Z]{3}-[A-Z][0-9]{6}")
 SHEET_NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 REL_ID = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
@@ -31,7 +36,7 @@ def read_cells(row, shared):
     values = {}
     for cell in row.iterfind(SHEET_NS + "c"):
         column = cell.attrib["r"].rstrip("0123456789")
-        if len(column) != 1 or column not in "ABCDEFGHIJKLM":
+        if len(column) != 1:
             continue
         value = cell.findtext(SHEET_NS + "v", "")
         data_type = cell.get("t")
@@ -70,6 +75,8 @@ def extract(source):
             expected = ("Native", "Web view") if name == APP else ("APP view", "Web view")
             if tuple(header.get(column) for column in view_columns) != expected:
                 raise ValueError(f"{name}: 구현 표시 열을 확인하세요.")
+            if name == APP and any(header.get(column) != label for column, label in APP_PROGRESS.items()):
+                raise ValueError(f"{name}: 진행 열(M·P~U·Y·Z) 머리글을 확인하세요.")
             for row in rows:
                 number = row.attrib["r"]
                 if int(number) < 4:
@@ -80,9 +87,11 @@ def extract(source):
                 values = [cells.get(column, "") for column in "AGBCDEFH"]
                 if name == APP:
                     flags = [cells.get(column, "") for column in "IJK"] + ["", "", "", ""]
+                    flags += [cells.get(column, "") for column in APP_PROGRESS]
                 else:
                     flags = ["", cells.get("M", ""), ""]
                     flags += [cells.get(column, "") for column in "IJKL"]
+                    flags += [""] * len(APP_PROGRESS)
                 records.append(dict(zip(FIELDS, (name, number, *values, *flags, digest), strict=True)))
     return records
 

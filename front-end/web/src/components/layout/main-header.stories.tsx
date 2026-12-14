@@ -17,6 +17,8 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = { name: "기본(라운지 선택)" };
 export const OtherMenu: Story = { name: "다른 메뉴 선택", args: { currentMenu: mainMenuItems[2].href } };
+/** 비로그인: 주문조회·검색·장바구니. 태블릿(md) 이상에서는 알림·로그인 아이콘이 더 나옵니다. */
+export const Guest: Story = { name: "비로그인", args: { signedIn: false, ticketCount: 0, unread: true } };
 /** 가로 스크롤·끌기·오른쪽 흐림 검수용. 추가한 메뉴 이름은 예시입니다. */
 export const ManyMenus: Story = {
   name: "메뉴가 많을 때(스크롤 검수)",
@@ -37,3 +39,4 @@ export const FewMenus: Story = {
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["6467-33908", "메인 헤더"]) };
+Guest.parameters = { ...Guest.parameters, design: figmaDesign(["6151-20457", "비로그인 헤더"], ["7213-26783", "태블릿 헤더"]) };

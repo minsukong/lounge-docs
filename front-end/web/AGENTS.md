@@ -14,7 +14,7 @@ PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되�
 - 화면이나 공통 UI를 작성하기 전에 [lounge 디자인 가이드](../../docs/ai/lounge-design-guide.md)와 해당 Figma 원본을 확인합니다. 토큰을 추가하거나 바꿀 때는 [디자인 토큰 기준](../../docs/ai/design-tokens.md)을 적용합니다.
 - 화면·Feature 작성과 확장에는 [TSX 구조 기준](../../docs/guides/frontend/component-structure.md)을 적용합니다. 화면은 주요 영역과 표시 흐름을 조합하고, 필요한 데이터·변환·상태 처리·UI는 기능 가까이에서 분리합니다. 상태 소유권과 Server/Client 경계, 제품/개발 코드 경계를 유지합니다.
 - 라우트·레이아웃과 로딩·오류 경계를 작성하거나 수정할 때는 [App Router 화면 구성](../../docs/ai/project.md)도 적용합니다.
-- 공통 UI, 독립 검수 가치가 있는 Feature와 사용자 노출 Screen은 Storybook 대상을 함께 확인합니다.
+- 공통 UI, 독립 검수 가치가 있는 Feature와 사용자 노출 Screen은 Storybook 대상을 함께 확인합니다. `Screens/` Story에는 IA 화면 ID(`parameters.ia`)를 답니다. 기준은 [Storybook 핵심 규칙](../../docs/ai/storybook.md)입니다.
 - 기획과 승인된 Backend·Native 계약이 없는 API, 인증, 세션, Bridge, fixture와 Mock은 구현하지 않습니다. 공개 페이지와 개인·회원 페이지의 검색 노출·metadata 기준은 승인 전까지 현재 noindex를 유지하며 일괄 해제하지 않습니다.
 - 실제 반복과 같은 변경 이유가 확인되기 전에는 Wrapper, Adapter, 공통 Store와 package를 선행하지 않습니다.
 

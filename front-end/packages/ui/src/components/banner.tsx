@@ -13,13 +13,22 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
+import { Heading, type HeadingLevel } from "../lib/heading";
 import { cn } from "../lib/utils";
 import { Indicator } from "./indicator";
 import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
 
+/*
+ * 배너 글자·여백 기준: 모바일(375px) 값에서 태블릿(768px) 값까지 화면 폭에 따라 부드럽게 커집니다(fluid.css).
+ * 태블릿 값은 모바일의 약 1.5배(Figma Tablet 7213-26768).
+ * - 메인 타이틀(제목·CTA 본문): 16px → 24px, 히어로 문구 22px → 32px
+ * - 서브(설명 문구): 12px → 18px
+ * - 그림 56px → 84px, 안내 배너 안쪽 여백 24·16px → 36·24px, 높이 84px → 132px
+ */
 type BannerProps = ComponentProps<"aside"> & {
   variant?: "actions" | "info";
   heading?: ReactNode;
+  headingLevel?: HeadingLevel;
   artwork?: ReactNode;
   actions?: ReactNode;
 };
@@ -27,6 +36,7 @@ type BannerProps = ComponentProps<"aside"> & {
 export function Banner({
   variant = "info",
   heading,
+  headingLevel = 3,
   artwork,
   actions,
   children,
@@ -40,21 +50,21 @@ export function Banner({
       className={cn(
         "relative w-full rounded-md bg-muted/50 text-foreground",
         centered
-          ? "flex min-h-[12.875rem] flex-col items-center justify-center gap-2 border border-border p-5 text-center"
-          : "flex min-h-[5.25rem] items-center justify-between gap-3 px-6 py-4",
+          ? "flex min-h-[12.875rem] flex-col items-center justify-center gap-2 border border-transparent p-(--fluid-banner-cta-pad) text-center @min-[48rem]:gap-3"
+          : "flex min-h-(--fluid-banner-min-h) items-center justify-between gap-3 px-(--fluid-banner-pad-x) py-(--fluid-banner-pad-y) @min-[48rem]:gap-5",
         className,
       )}
     >
       {centered && artwork}
       <div className={cn("min-w-0", centered ? "w-full" : "flex-1")}>
         {heading && (
-          <h3 className="text-base leading-normal font-bold">{heading}</h3>
+          <Heading level={headingLevel} className="text-(length:--fluid-banner-title) leading-normal font-bold">{heading}</Heading>
         )}
         <div
           className={
             centered
-              ? "text-base leading-normal"
-              : "text-xs leading-normal text-muted-foreground"
+              ? "text-(length:--fluid-banner-title) leading-normal"
+              : "text-(length:--fluid-banner-sub) leading-normal text-muted-foreground @min-[48rem]:mt-1"
           }
         >
           {children}
@@ -79,7 +89,7 @@ export function BannerArtwork({
     location: new URL("./assets/banner-location.png", import.meta.url).href,
   };
   return (
-    <span aria-hidden className="block size-14 shrink-0 bg-contain bg-center bg-no-repeat"
+    <span aria-hidden className="block size-(--fluid-banner-art) shrink-0 bg-contain bg-center bg-no-repeat"
       style={{ backgroundImage: `url("${images[kind]}")` }}
     />
   );
@@ -215,6 +225,8 @@ type BannerImageSlide = BannerSlideBase & {
   variant: "image";
   /** 배너 전체 이미지(글자 포함). 디자인 글꼴(Gmarket Sans 등)이 필요한 배너는 이 방식으로 넣습니다. */
   src: string;
+  /** 앱 틀 폭 640px 이상에서 쓸 이미지. 광고 배너는 비율이 달라(336:180 → 688:270) 따로 받으면 잘리지 않습니다. 없으면 src. */
+  tabletSrc?: string;
   /** 이미지 속 문구를 그대로 옮긴 대체 텍스트. 광고 배너에서는 "광고," 접두어가 붙어 읽힙니다. */
   alt: string;
   /** 이미지 바깥(넓은 화면 등)을 채울 색. 이미지 배경색과 맞춥니다. */
@@ -226,27 +238,39 @@ export type BannerSlideProps = BannerCodeSlide | BannerImageSlide;
 /** BannerSwiper 안의 슬라이드: 코드형(배경색+글자+그림) 또는 이미지형(배너 전체 이미지). */
 export function BannerSlide(props: BannerSlideProps) {
   const type = useContext(BannerSwiperContext);
-  const frame = type === "ad" ? "aspect-[336/180]" : "h-40";
+  // 히어로 높이는 160px → 240px(Figma Tablet)로 폭에 따라 커집니다. 광고는 앱 틀 폭 640px부터 태블릿 비율 688:270과 tabletSrc를 씁니다.
+  const frame = type === "ad" ? "aspect-[336/180] @min-[40rem]:aspect-[688/270]" : "h-(--fluid-banner-hero-h)";
   const body =
     props.variant === "image" ? (
       <span
         role="img"
         aria-label={type === "ad" ? `광고, ${props.alt}` : props.alt}
-        className={cn("block w-full bg-center bg-no-repeat", frame, type === "ad" ? "bg-cover" : "bg-contain", props.className)}
-        style={{ backgroundImage: `url("${props.src}")`, backgroundColor: props.background }}
+        className={cn(
+          "block w-full bg-center bg-no-repeat [background-image:var(--banner-src)] @min-[40rem]:[background-image:var(--banner-src-md,var(--banner-src))]",
+          frame,
+          type === "ad" ? "bg-cover" : "bg-contain",
+          props.className,
+        )}
+        style={
+          {
+            "--banner-src": `url("${props.src}")`,
+            "--banner-src-md": props.tabletSrc ? `url("${props.tabletSrc}")` : undefined,
+            backgroundColor: props.background,
+          } as CSSProperties
+        }
       />
     ) : (
       <div
         className={cn("relative w-full overflow-hidden", frame, props.className)}
         style={{ backgroundColor: props.background, color: props.foreground ?? "#131920", "--banner-accent": props.accent } as CSSProperties}
       >
-        <p className="absolute top-1/2 left-5 z-10 -translate-y-1/2 text-[1.375rem] leading-[1.2] tracking-[-0.02em] [&_b]:font-bold">
+        <p className="absolute top-1/2 left-(--fluid-banner-hero-left) z-10 -translate-y-1/2 text-(length:--fluid-banner-hero-title) leading-[1.2] tracking-[-0.02em] [&_b]:font-bold">
           {props.title}
         </p>
         {props.artwork && (
           <span
             aria-hidden
-            className="absolute top-[0.3125rem] right-1 aspect-[150/140] w-[min(9.375rem,calc(100%-13.5rem))] bg-contain bg-center bg-no-repeat"
+            className="absolute top-[0.3125rem] right-(--fluid-banner-hero-art-right) aspect-[150/140] w-[min(var(--fluid-banner-hero-art),calc(100%-13.5rem))] bg-contain bg-center bg-no-repeat @min-[48rem]:top-2"
             style={{ backgroundImage: `url("${props.artwork}")` }}
           />
         )}

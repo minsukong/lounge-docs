@@ -18,8 +18,8 @@ def plan(workspace, agent):
     if not workspace.is_dir():
         raise ValueError("Workspace must already exist")
     sources = sorted((SOURCE / "docs/workflow/skills").glob("lounge-*/SKILL.md"))
-    if len(sources) != 9:
-        raise ValueError("Expected nine canonical skills")
+    if len(sources) != 6:
+        raise ValueError("Expected six canonical skills")
     desired = {}
     for source in sources:
         rel = LOCATIONS[agent] + "/" + source.parent.name + "/SKILL.md"

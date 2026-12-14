@@ -15,7 +15,7 @@ export const Domestic: Story = {
   args: {
     view: {screen: "login", audience: "domestic"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26269&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26269&m=dev)" } } },
 };
 
 export const Foreign: Story = {
@@ -23,7 +23,7 @@ export const Foreign: Story = {
   args: {
     view: {screen: "login", audience: "foreign"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26450&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5397-26450&m=dev)" } } },
 };
 
 export const NoAccount: Story = {
@@ -36,7 +36,7 @@ export const NoAccount: Story = {
       notice: { message: "가입된 회원정보가 없습니다.\n회원가입을 진행하시겠습니까?", cancelLabel: "취소", closable: true, onConfirmAction: "start-social-signup" },
     },
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-552&m=dev)" } } },
+  parameters: { ia: { pending: "SNS 로그인 후 가입정보 없음 알림. 로그인 기본화면(FO-MEM-A010000)과 SNS 토큰 인증(FO-MEM-A010300) 중 어디에 속하는지 IA 대응 확인 필요(GAP-MEM-001)" }, docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-552&m=dev)" } } },
 };
 
 export const Identity: Story = {
@@ -44,7 +44,7 @@ export const Identity: Story = {
   args: {
     view: {screen: "identity", social: true},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-649&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-649&m=dev)" } } },
 };
 
 export const IdentityExisting: Story = {
@@ -53,7 +53,7 @@ export const IdentityExisting: Story = {
     view: {screen: "identity", social: true},
     height: 808,
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5318-37336&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010200"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5318-37336&m=dev)" } } },
 };
 
 export const Terms: Story = {
@@ -61,7 +61,7 @@ export const Terms: Story = {
   args: {
     view: {screen: "terms", member: "domestic", social: true, accepted: ["service", "privacy", "third-party", "overseas"], highlightedTerm: "overseas", documents: {overseas: "개인정보 해외 제3자 제공 동의\n약관 내용"}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-749&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010500"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-749&m=dev)" } } },
 };
 
 export const TermsDetails: Story = {
@@ -69,7 +69,7 @@ export const TermsDetails: Story = {
   args: {
     view: {screen: "terms", member: "domestic", social: true, accepted: ["service", "privacy", "third-party", "overseas"], highlightedTerm: "overseas", documents: {overseas: "개인정보 해외 제3자 제공 동의\n약관 내용"}, detail: "overseas"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5337-4078&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010501"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5337-4078&m=dev)" } } },
 };
 
 export const Profile: Story = {
@@ -78,7 +78,7 @@ export const Profile: Story = {
     view: {screen: "profile", member: "domestic", details: {accountId: "thelounge@thelounge.co.kr", name: "홍길동", sex: "여", phone: "010-1234-5678"}},
     height: 893,
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5359-18454&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010600"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5359-18454&m=dev)" } } },
 };
 
 export const Complete: Story = {
@@ -86,5 +86,5 @@ export const Complete: Story = {
   args: {
     view: {screen: "signup-complete", social: true, member: "domestic", name: "[#회원명]"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-866&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010700"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-866&m=dev)" } } },
 };

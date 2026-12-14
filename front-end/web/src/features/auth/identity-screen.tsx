@@ -1,9 +1,8 @@
 "use client";
 
-import { LoungeIcon } from "@lounge/ui/icon";
+import { LoungeIcon, type LoungeIconName } from "@lounge/ui/icon";
 import { AuthHeading } from "./auth-layout";
 import type { AuthActionHandler, IdentityMethod } from "./auth.types";
-import styles from "./identity-screen.module.css";
 
 const identityMethods = [
   { method: "certificate", label: "금융인증서 인증" },
@@ -13,24 +12,22 @@ const identityMethods = [
   { method: "toss", label: "토스 인증" },
 ] as const;
 
+// Figma(본인확인 타일): 모든 수단이 같은 연보라 배경(primary-hover)에 단색 아이콘이다.
+const identityIcons = {
+  certificate: { name: "identity-certificate", size: 100 },
+  phone: { name: "identity-phone", size: 100 },
+  card: { name: "identity-card", size: 100 },
+  "kakao-bank": { name: "identity-kakao-bank", size: 100 },
+  toss: { name: "identity-toss", size: 60 },
+} as const satisfies Record<IdentityMethod, { name: LoungeIconName; size: number }>;
+
 function IdentityMark({ method }: { method: IdentityMethod }) {
-  switch (method) {
-    case "certificate":
-    case "phone":
-      return <LoungeIcon name={`identity-${method}`} size={100} className="max-w-full h-auto" />;
-    case "card":
-      return (
-        <span className="grid size-full place-items-center rounded-lg bg-secondary" aria-hidden>
-          <span className="grid h-11 w-[1.875rem] place-items-center rounded-sm border-[0.1875rem] border-current">
-            <LoungeIcon name="identity-fingerprint" size={16} />
-          </span>
-        </span>
-      );
-    case "kakao-bank":
-      return <span className={"grid size-full place-items-center rounded-lg " + styles.kakao}><LoungeIcon name="identity-kakao" size={78} /></span>;
-    case "toss":
-      return <span className={"grid size-full place-items-center rounded-lg " + styles.toss}><LoungeIcon name="identity-toss" size={60} /></span>;
-  }
+  const { name, size } = identityIcons[method];
+  return (
+    <span className="grid size-full place-items-center rounded-lg bg-primary-hover text-foreground">
+      <LoungeIcon name={name} size={size} className={size === 100 ? "size-full" : "size-3/5"} />
+    </span>
+  );
 }
 
 export function IdentityScreen({ subject = "member", onAction }: {
@@ -45,7 +42,7 @@ export function IdentityScreen({ subject = "member", onAction }: {
           <li key={method} className="w-[calc((100%-1rem)/3)] max-w-[6.25rem]">
             <button
               type="button"
-              className="flex w-full flex-col items-center gap-2 rounded-lg text-center text-sm font-medium focus-visible:outline-2 focus-visible:outline-ring"
+              className="flex w-full flex-col items-center gap-2 rounded-lg text-center text-sm focus-visible:outline-2 focus-visible:outline-ring"
               onClick={() => onAction({ type: "verify-identity", method, subject })}
             >
               <span className="block aspect-square w-full"><IdentityMark method={method} /></span>

@@ -10,6 +10,8 @@ Storybook 설정과 개발 검수 환경을 만들거나 바꿀 때는 [앱·개
 
 공통 설정은 `front-end/packages/ui/.storybook/`에 있습니다. `front-end/`에서 `npm run storybook` 또는 `npm run build-storybook`을 실행합니다. 공통 UI와 웹 애플리케이션의 Feature·Screen Story를 함께 수집하며 결과물은 `front-end/packages/ui/storybook-static/`입니다.
 
+개발 서버(`npm run storybook`)에서는 `code-inspector-plugin`이 켜져 있어 Canvas에서 Alt+Shift(Mac은 Option+Shift)를 누른 채 요소에 마우스를 올리면 그 요소를 그린 소스 파일과 줄이 표시되고, 클릭하면 VS Code에서 열립니다. 컴포넌트의 가장 바깥 요소는 그 컴포넌트를 사용한 위치를 가리킵니다. 정적 Build에는 들어가지 않습니다(`.storybook/main.ts`의 `viteFinal`).
+
 ## 목적
 
 Storybook은 공통 컴포넌트만 제작하거나 전시하는 곳이 아닙니다. 실제 코드로 구현된 Component, Feature와 사용자에게 노출되는 Screen을 한곳에서 탐색하고, Application 전체를 실행하지 않아도 주요 UI 상태를 고정된 조건으로 재현·검수하는 환경입니다.
@@ -48,6 +50,7 @@ Storybook은 실제 Routing, Backend 연동과 권한, Native App 기능, 배포
 - Storybook의 `Design` 탭에서 연결된 Figma Embed를 확인합니다.
 - 모든 컴포넌트 Story는 `Design` 탭에 Figma가 연결돼 있어야 합니다. 컴포넌트 meta의 `parameters.design`에 Figma 컴포넌트 가이드 노드(`figmaFrame`)를 기본으로 두고, 예시별 노드는 Story마다 `figmaDesign`으로 덮어씁니다. `catalog-review.test.tsx`가 연결이 빠진 Story를 실패로 잡으며, 원본이 아직 없는 Story만 `designPending` 목록에 둡니다.
 - 컴포넌트는 부모 폭을 꽉 채우게(w-full) 만들고, Story 안에서 고정 폭 래퍼(`maxWidth: 335`, `w-[335px]` 등)를 쓰지 않습니다. 검수용 기본 폭은 `parameters.contentWidth`(px 숫자 또는 "full")로만 정하고, 툴바 '콘텐츠 폭'으로 모든 Story의 폭을 바꿔 확인합니다. 상태별 열을 나란히 보이는 Story는 `contentWidthLayout: "columns"`와 `--storybook-content-width` 변수를 씁니다.
+- `Screens/` Story에는 IA 화면 ID를 `parameters.ia: ["FO-MEM-A010000"]`처럼 답니다(meta 또는 Story별). IA 원본에 대응 행이 없거나 확인이 필요하면 `parameters.ia: { pending: "이유" }`로 남기고 추측해서 ID를 붙이지 않습니다. `front-end/web`의 `ia-coverage.test.ts`가 빠진 연결과 IA 목록에 없는 ID를 잡고, Storybook `검수/IA 진행률`이 IA 대비 진행을 보여 줍니다. 연결을 바꾸면 `python docs/workflow/scripts/ia_progress.py`로 progress 표를 갱신합니다.
 - Autodocs는 실제 타입과 Story에서 생성하고 Props 목록을 별도 문서에 중복 작성하지 않습니다.
 - Story 파일은 실제 Component, Feature 또는 Screen UI 구현 가까이에 둡니다.
 

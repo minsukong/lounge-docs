@@ -16,7 +16,7 @@ export const Domestic: Story = {
   args: {
     view: {screen: "login", audience: "domestic"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-212&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-212&m=dev)" } } },
 };
 
 export const Foreign: Story = {
@@ -24,7 +24,7 @@ export const Foreign: Story = {
   args: {
     view: {screen: "login", audience: "foreign"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-359&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-359&m=dev)" } } },
 };
 
 export const Password: Story = {
@@ -32,7 +32,7 @@ export const Password: Story = {
   args: {
     view: {screen: "password-login"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-3&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-3&m=dev)" } } },
 };
 
 export const PasswordAlert: Story = {
@@ -44,7 +44,7 @@ export const PasswordAlert: Story = {
     const input = within(canvasElement).getByLabelText("비밀번호", { selector: "input" });
     await fireEvent.input(input, { target: { value: "Review1!" } });
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-59&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010100"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-59&m=dev)" } } },
 };
 
 export const Pin: Story = {
@@ -52,7 +52,7 @@ export const Pin: Story = {
   args: {
     view: {screen: "pin", mode: "login", filledSlots: 3},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-125&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010400"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-125&m=dev)" } } },
 };
 
 export const Recent: Story = {
@@ -60,5 +60,5 @@ export const Recent: Story = {
   args: {
     view: {screen: "login", audience: "domestic", recent: "apple"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-286&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-A010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-286&m=dev)" } } },
 };

@@ -15,7 +15,7 @@ export const MemberType: Story = {
   args: {
     view: {screen: "member-type"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-22722&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010000"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-22722&m=dev)" } } },
 };
 
 export const Method: Story = {
@@ -23,7 +23,7 @@ export const Method: Story = {
   args: {
     view: {screen: "signup-method", member: "foreign"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-22978&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010300"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-22978&m=dev)" } } },
 };
 
 export const Credentials: Story = {
@@ -31,7 +31,7 @@ export const Credentials: Story = {
   args: {
     view: {screen: "credentials", member: "foreign", accountId: "hongildong@gmail.com"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-2709&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010400"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5032-2709&m=dev)" } } },
 };
 
 export const Terms: Story = {
@@ -39,7 +39,7 @@ export const Terms: Story = {
   args: {
     view: {screen: "terms", member: "foreign", social: false, accepted: ["service", "privacy", "third-party", "overseas"], highlightedTerm: "overseas", documents: {overseas: "개인정보 해외 제3자 제공 동의\n약관 내용"}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23136&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010500"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23136&m=dev)" } } },
 };
 
 export const TermsDetails: Story = {
@@ -47,7 +47,7 @@ export const TermsDetails: Story = {
   args: {
     view: {screen: "terms", member: "foreign", social: false, accepted: ["service", "privacy", "third-party", "overseas"], highlightedTerm: "overseas", documents: {overseas: "개인정보 해외 제3자 제공 동의\n약관 내용"}, detail: "overseas"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5403-27953&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010501"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5403-27953&m=dev)" } } },
 };
 
 export const Profile: Story = {
@@ -55,7 +55,7 @@ export const Profile: Story = {
   args: {
     view: {screen: "profile", member: "foreign", details: {accountId: "thelounge@thelounge.co.kr"}},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23406&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010600"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23406&m=dev)" } } },
 };
 
 export const Complete: Story = {
@@ -63,5 +63,5 @@ export const Complete: Story = {
   args: {
     view: {screen: "signup-complete", member: "foreign", name: "[#회원명]"},
   },
-  parameters: { docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23803&m=dev)" } } },
+  parameters: { ia: ["FO-MEM-B010700"], docs: { description: { story: "[Figma 원본](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=5392-23803&m=dev)" } } },
 };

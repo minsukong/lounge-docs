@@ -17,8 +17,8 @@ def validate(source=None):
     files += list((WF / "skills").glob("lounge-*/SKILL.md"))
     files += [ROOT / "AGENTS.md", ROOT / "docs/AGENTS.md", WF / "skills/AGENTS.md", WF / "scripts/AGENTS.md"]
     skills = list((WF / "skills").glob("lounge-*/SKILL.md"))
-    if len(skills) != 9:
-        errors.append("Expected nine canonical skills")
+    if len(skills) != 6:
+        errors.append("Expected six canonical skills")
     for canonical in skills:
         if ".clinerules/" in canonical.read_text(encoding="utf-8"):
             errors.append("Tool-specific discovery dependency in canonical skill")

@@ -39,6 +39,7 @@ UI를 먼저 만들고 기능별로 묶는 과정에서 다음 기준으로 파�
 - 부품을 조합한 기능 블록(예: '내 카드'의 등록 전·1개 등록·여러 개 등록)은 해당 기능 폴더에 두고, 상태별 화면은 그 블록의 Story에 모읍니다.
 - 비슷한 조합이 두세 곳 이상에서 반복되는 것이 확인되면 그때 공통 UI로 올립니다. 한 곳에서만 쓰는 조합을 미리 공통화하지 않습니다.
 - 같은 종류의 UI는 이름을 정리해 한 곳에 둡니다. 예를 들어 배너(기본·CTA·히어로·광고)는 `banner.tsx` 하나에 `Banner`, `BannerSwiper`, `BannerSlide`처럼 부품으로 모으고, Storybook도 한 곳(`Components/B/Banner`)에 종류별 Story로 둡니다. `hero-banner`, `ad-banner`처럼 종류마다 파일이나 Story를 따로 만들지 않습니다.
+- 탭은 `packages/ui`의 `Tabs` 하나를 씁니다(`variant` underline/default, 목록 폭을 나눠 채우면 `fill`, 제어형은 `value`·`onValueChange`). 로그인 유형 선택처럼 화면마다 탭을 따로 만들지 않습니다. 주소가 바뀌는 메뉴는 탭이 아니라 `nav` 링크로 만듭니다([접근성 기준](accessibility.md#시맨틱-마크업)).
 - 이름은 큰 개념을 앞에 둡니다(`BannerSwiper` O, `HeroBanner` X). 부득이 파일을 나눌 때도 `banner-*.tsx`처럼 같은 접두어로 시작해 목록에서 나란히 보이게 합니다.
 - 새 컴포넌트를 만들기 전에 같은 종류의 기존 컴포넌트와 Storybook 폴더(Components/A, B, H–I 등)를 먼저 찾고, 있으면 그 파일에 변형이나 부품으로 추가합니다. Storybook 폴더를 새로 만들지 않습니다.
 - 가로로 잘리는 콘텐츠(가로 스크롤 목록, 다음 카드가 걸쳐 보이는 Swiper, 화살표 Carousel)에는 공통 끝 흐림을 넣습니다. 더 볼 내용이 오른쪽에 남아 있을 때만 그라데이션이 보이고 끝에 닿으면 사라집니다. 직접 `after:` 그라데이션을 만들지 말고 `ScrollAreaHorizontal`(기본 켜짐), `<Swiper fade>`, 또는 `edge-fade.css`의 `lounge-edge-fade` 클래스 + `data-edge-fade-end`를 씁니다. 바탕색이 배경과 다르면 `--scroll-fade` 변수로 맞춥니다. 한 장씩 꽉 차게 넘기는 배너 Swiper(히어로·광고·안내)는 잘리는 콘텐츠가 없으므로 넣지 않습니다.
@@ -117,6 +118,17 @@ UI를 먼저 만들고 기능별로 묶는 과정에서 다음 기준으로 파�
 - 화면과 공통 컴포넌트를 구현할 때 [TLDS Components](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55)에서 시작·종료 상태, 트리거와 방향을 확인합니다. 별도 모션 명세가 없으면 `components.json`에 지정된 shadcn/ui `base-nova`의 같은 부품을 기준으로 기본 전환을 함께 구현합니다. 화면에서 공통 부품을 조합하면 해당 부품의 모션을 그대로 사용합니다.
 - Accordion·Collapsible은 본문 높이를 펼치고 접습니다. 패널 내부에 여백을 두어 닫힘 끝에 빈 공간이 남지 않게 하고 Accordion 화살표는 펼침 상태와 함께 회전시킵니다. Menu·Popover·Hover Card·Tooltip 계열은 트리거 쪽을 원점으로 짧게 나타나고 사라집니다. [shadcn Accordion](https://ui.shadcn.com/r/styles/base-nova/accordion.json) · [shadcn Popover](https://ui.shadcn.com/r/styles/base-nova/popover.json)
 - Carousel은 슬라이드 이동, Sidebar는 접힘 너비, Switch와 Tabs는 선택 위치, Toast는 표시와 해제를 실제 상태와 연결합니다. Storybook에서 열기와 닫기, 빠른 재조작, 키보드로 조작했을 때의 포커스, 동작 줄이기 설정에서의 최종 상태를 확인합니다.
+
+### 공통 인터랙션과 모션 값
+
+- 디자인 인터랙션 가이드가 없는 동안에는 shadcn/ui `base-nova`·`tw-animate-css` 기본 모션을 기준으로 아래 공통 값을 서비스 전체에 씁니다. 모션 라이브러리는 추가하지 않습니다. 값은 Figma 연결 토큰이 아니라 [공통 모션 스타일](../../front-end/packages/ui/src/motion.css)의 `--motion-*` 변수로 관리하고, 컴포넌트에 ms·cubic-bezier 숫자를 새로 적지 않습니다. 검수는 Storybook `검수/모션`에서 합니다.
+- 시간: `--motion-duration-instant`(100ms, 누름·작은 팝업), `--motion-duration-fast`(150ms, 색 변화·토스트·탭 패널·닫힘), `--motion-duration-base`(200ms, 모달·시트 열림·탭 인디케이터·펼침·화면 진입), `--motion-duration-slow`(300ms, 큰 면적 강조 전환에만). 곡선: `--motion-easing-standard`(상태 변화), `--motion-easing-enter`(나타남), `--motion-easing-exit`(사라짐). 닫힘은 열림보다 짧게 합니다.
+- Tailwind에서는 `duration-(--motion-duration-fast)`, `ease-(--motion-easing-standard)`처럼 변수로 씁니다. `animate-in`·`fade-in-0` 같은 tw-animate 클래스도 같은 `duration-(--motion-*)`로 길이를 맞춥니다.
+- 누름: `Button`은 shadcn 기본 눌림(1px 내려감)을 그대로 씁니다. 카드·목록 행·아이콘처럼 Button이 아닌 누를 수 있는 요소는 `pressable` 클래스(살짝 축소, 비활성 제외)를 붙이고, 필요하면 `active:bg-muted` 같은 배경 변화를 함께 둡니다. `FloatingButton`은 `pressable`이 들어 있고 하단 메뉴는 Ripple을 씁니다. 모바일·웹뷰 기본 탭 하이라이트는 전역에서 끕니다(`styles.css`). `pressable`은 transition-property를 정하므로 같은 요소에 `transition-colors` 같은 transition 유틸리티를 겹쳐 쓰지 않습니다.
+- 탭: 공통 `Tabs`의 밑줄 인디케이터가 선택 위치로 이동하고(`base`), 패널은 바뀔 때 짧게 페이드인합니다(`fast`). 좌우 슬라이드 패널은 기획·디자인 확정 전까지 넣지 않습니다.
+- 화면(링크) 이동: 화면 틀의 본문 `main`에 `data-motion="screen-enter"`를 두면 새로 그려질 때 한 번 페이드와 함께 `--motion-screen-distance`만큼 올라옵니다. 헤더·하단 메뉴는 움직이지 않습니다. `AppLayout`·`AuthLayout`에 적용돼 있고, 새 화면 틀을 만들면 같은 속성을 씁니다. 화면 틀을 `layout.tsx`로 올려 여러 화면이 공유하면 본문을 경로 값 `key`로 감싸야 다시 재생됩니다. 앞/뒤 방향 슬라이드(View Transitions 등)는 앱 쉘·뒤로 가기 제스처와 함께 정할 때까지 넣지 않습니다(kong, 2026-12-14 우선 페이드인으로 시작).
+- 목록 항목 순차 등장, 숫자 증가, 스크롤 연동 효과 같은 장식 모션은 기본으로 넣지 않고 디자인 요청이 있을 때 추가합니다.
+- 동작 줄이기(`prefers-reduced-motion: reduce`)에서는 이동·확대를 빼고 결과 상태만 보여 줍니다. 공통 스타일이 처리하므로 새 모션도 `motion-safe:` 또는 공통 변수·속성으로 만듭니다. 웹뷰 성능을 위해 `opacity`·`transform`만 움직이고 `width`·`height`·`top` 애니메이션은 펼침처럼 꼭 필요한 곳에만 씁니다.
 
 ### 모달·시트·드로어
 

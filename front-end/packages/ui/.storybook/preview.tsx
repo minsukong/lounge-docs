@@ -35,7 +35,7 @@ function ContentWidthRoot({ width, columns, children }: { width: ContentWidth | 
   return (
     <div
       data-storybook-content-width={width}
-      style={{ "--storybook-content-width": size, width: "100%", maxWidth: columns ? undefined : size } as React.CSSProperties}
+      style={{ "--storybook-content-width": size, width: "100%", maxWidth: columns ? undefined : size, containerType: columns ? undefined : "inline-size" } as React.CSSProperties}
     >
       {children}
     </div>

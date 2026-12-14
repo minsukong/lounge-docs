@@ -1,7 +1,6 @@
 import Image from "next/image";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { useState } from "react";
-import { LoungeIcon } from "./icon";
+import { FavoriteButton } from "./favorite-button";
 import {
   Card,
   CardContent,
@@ -13,67 +12,54 @@ import {
 import { Button } from "./button";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
+const unit = (amount: string, suffix: string) => <>{amount}<span className="font-normal">{suffix}</span></>;
 const samples = [
   {
     name: "전세계 라운지 이용권",
-    price: "35,000원부터",
+    price: unit("35,000", "부터"),
     photo: new URL("../dev/assets/world-lounge.jpg", import.meta.url).href,
   },
   {
     name: "마티나 골드 이용권",
-    price: "45,000원",
+    price: unit("45,000", "원"),
     original: "77,000원",
     discount: "42%",
     photo: new URL("../dev/assets/matina.jpg", import.meta.url).href,
   },
   {
     name: "공항 직통열차 예매권",
-    price: "12,000원",
+    price: unit("12,000", "원"),
     original: "13,000원",
     discount: "8%",
     photo: new URL("../dev/assets/express-train.jpg", import.meta.url).href,
   },
   {
     name: "더라운지 eSIM",
-    price: "4,600원부터",
-    description: "최대 37% 할인",
+    price: unit("4,600", "부터"),
+    badge: "최대 37% 할인",
     photo: new URL("../dev/assets/esim.jpg", import.meta.url).href,
   },
   {
     name: "국내라운지 이용권",
     original: "89,000원",
     discount: "42%",
-    price: "35,000원",
+    price: unit("35,000", "원"),
     photo: new URL("../dev/assets/lounge.jpg", import.meta.url).href,
   },
 ];
 function Sample({ item }: { item: (typeof samples)[number] }) {
-  const [liked, setLiked] = useState(false);
   return (
     <ThumbnailCard
       title={item.name}
       price={item.price}
-      description={item.description}
+      badge={"badge" in item ? item.badge : undefined}
       discount={item.discount}
       originalPrice={item.original}
       image={<Image unoptimized width={162} height={162} alt="" src={item.photo} />}
-      favorite={
-        <button
-          type="button"
-          aria-label={item.name + " 찜"}
-          aria-pressed={liked}
-          onClick={() => setLiked(!liked)}
-        >
-          <LoungeIcon name="heart"
-            size={24}
-            fill={liked ? "currentColor" : "none"}
-            className="text-white drop-shadow"
-          />
-        </button>
-      }
+      favorite={<FavoriteButton label={item.name} />}
       actions={
-        item.description ? (
-          <Button size="xs">구매 / 충전하기</Button>
+        "badge" in item ? (
+          <Button size="xs">구매 / 충전 하기</Button>
         ) : (
           <>
             <Button size="xs" variant="secondary">

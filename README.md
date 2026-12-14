@@ -10,7 +10,7 @@ Front-end 개발 가이드·팀 업무 지침과 Front-end 소스를 한 저장�
 
 - 실제 애플리케이션: [`front-end`](./front-end/README.md)
 - 팀 업무 지침: [업무 지침 안내](./docs/workflow/index.html) · [AI 작업 진입](./docs/workflow/AGENTS.md)
-- 선행 개발 범위: [현재 기준 작업 가능한 내용](./docs/workflow/available-work.html) — 구현 위치·근거·순서·완료 조건
+- 현재 진행: [진행 현황](./docs/workflow/progress.md) — 기능 묶음 카드와 IA 화면별 FE 진행
 - 스킬 선택과 사용: [공용 스킬 안내](./docs/workflow/skills/AGENTS.md) · [출처와 적용 의도](./docs/workflow/index.html#workflow-skill-origin)
 - 개발 가이드·업무 지침 목록: [`docs/index.html`](./docs/index.html) · [`docs/README.md`](./docs/README.md)
 - AI 구현 지침: [`AGENTS.md`](./AGENTS.md)

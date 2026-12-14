@@ -10,8 +10,9 @@
 
 개발 가이드는 기술·구조·품질 기준을 설명하고, workflow는 그 기준을 실제 요청의 근거 확인·범위 결정·구현·검증·기록으로 연결합니다. skills는 요청 종류에 맞는 확인·판단·결과 작성 방법을 제공하는 실행 지침입니다. 이번 작업에 필요한 문서와 스킬만 선택하며 모든 지침을 매번 읽지는 않습니다.
 
-- 먼저 할 수 있는 구현 범위: [현재 기준 작업 가능한 내용](available-work.html)
-- 질문·명세·구현·리뷰의 실행 지침: [공용 스킬 선택과 사용](skills/AGENTS.md)
+- 현재 진행: [진행 현황](progress.md)
+- 기획·IA 문제 기록: [GAP 기록](gaps/README.md)
+- 질문·카드·구현·리뷰의 실행 지침: [공용 스킬 선택과 사용](skills/AGENTS.md)
 - 스킬의 배경: [Matt 원본 출처와 프로젝트 적용 의도](index.html#workflow-skill-origin)
 
 ### 사람은 여기서 시작
@@ -25,14 +26,13 @@
 
 ### 문서 간 연결
 
-업무 요청·기획 확인 → 필요한 결정·계약 협의 → 기능 명세(필요할 때) → 실제 작업 카드 → 진행 현황으로 연결합니다. 모든 자료를 복사하지 않고 기존 ID와 근거 링크를 이어갑니다.
+업무 요청·기획 확인 → 필요한 결정·계약 협의 → 기능 묶음 작업 카드 → 진행 현황으로 연결합니다. 모든 자료를 복사하지 않고 기존 ID와 근거 링크를 이어갑니다.
 
 | 문서 | 연결할 기록 |
 | --- | --- |
 | [결정 기록](decisions.md) | 실제 협의 대상으로 정한 질문을 DEC로 관리한다. 질문의 출처와 답변·결정 근거를 남긴다. |
-| [API·Bridge 계약 검토](contract-review.md) | 관련 결정·명세·카드를 연결하고 Backend·앱 전달 계약을 확인한다. 검토 체크와 계약 합의는 구분한다. |
-| [기능 명세 양식](spec-template.md) | 여러 카드에 걸친 기능의 합의된 흐름·정책·계약을 묶고, 남은 결정 ID와 연결한다. |
-| [작업 카드 양식](task-card.md) | 실제 카드에 명세·DEC·IA·계약 근거와 허용 범위·Ready·검증을 기록한다. |
+| [API·Bridge 계약 검토](contract-review.md) | 관련 결정·카드를 연결하고 Backend·앱 전달 계약을 확인한다. 검토 체크와 계약 합의는 구분한다. |
+| [작업 카드 양식](task-card.md) | 기능 묶음당 한 장. IA 범위·기획서·디자인·WBS·Ready·막힌 GAP/DEC·작업 기록을 모은다. 화면 ID는 Story가 기준이다. |
 | [진행 현황](progress.md) | 실제 카드의 Ready·진행 상태·차단 조건만 요약한다. 상세 근거는 카드에 두며 IA 후보를 자동으로 작업으로 바꾸지 않는다. |
 | [IA 기준](ia-baseline.md) | 원본 시트·행과 IA ID를 확인하고 WBS ID·DEC·카드를 연결한다. |
 
@@ -78,21 +78,13 @@
 
 AI 도구별 선택적 연결 안내. 직접 파일 읽기가 기본이며 스킬 내보내기는 선택 사항입니다.
 
-### [docs/workflow/implementation-report.md](implementation-report.md)
-
-생성·변경 이유와 적용·검증 이력. 초기 Cline 구성부터 도구 중립 전환과 전용 폴더 제거까지 기록합니다. 과거 검사 수치는 당시 결과입니다.
-
 ## 4. 작업 양식과 실제 기록
 
 템플릿은 양식이며 실제 업무 기록과 구분합니다. TASK-모듈-번호와 IA 화면 ID는 서로 다른 식별자입니다. 하나의 화면이 여러 카드로 나뉠 수 있습니다.
 
 ### [docs/workflow/task-card.md](task-card.md)
 
-생성 이유: 한 작업의 범위와 완료 조건을 검토 가능하게 하기 위해서입니다. 내용: 근거·담당·실제 코드 위치·Ready·차단 조건·영향·완료 조건·검증·재개 지점. 사용: 필요할 때 tasks/에 실제 카드를 만들고 작업자가 갱신합니다.
-
-### [docs/workflow/spec-template.md](spec-template.md)
-
-생성 이유: 여러 카드에 걸친 큰 기능의 합의를 묶기 위해서입니다. 내용: 흐름·정책·계약·책임·검증·연결 카드. 사용: 필요할 때 specs/에 실제 명세를 만듭니다. 작은 수정은 생략합니다.
+생성 이유: 기능 묶음의 범위·근거·진행을 한곳에서 이어가기 위해서입니다. 내용: IA 범위·기획서·디자인·WBS·Ready·계약 상태·막힌 GAP/DEC·작업 기록·다음 행동. 사용: 기능 묶음(IA 분류)당 한 장을 tasks/에 만들고 lounge-card로 갱신합니다. 2026-12-14 명세 양식을 없애고 이 카드로 합쳤습니다.
 
 ### [docs/workflow/decisions.md](decisions.md)
 
@@ -143,7 +135,11 @@ AI 도구별 선택적 연결 안내. 직접 파일 읽기가 기본이며 스�
 
 ### [docs/workflow/progress.md](progress.md)
 
-생성 이유: 팀의 현재 작업과 다음 행동을 보여주기 위해서입니다. 실제 카드 요약과 기존 IA 후보를 구분합니다. 시작·차단·리뷰·완료 시 갱신합니다. 기존 135개 후보는 승인된 개발량이나 완료 목록이 아닙니다.
+생성 이유: 팀의 현재 작업과 다음 행동을 보여주기 위해서입니다. 실제 카드 요약과 IA v0.8 화면별 FE 진행 표를 구분합니다. 카드는 시작·차단·리뷰·완료 시 갱신하고, 진행 표는 Story의 `parameters.ia`에서 `scripts/ia_progress.py`로 생성합니다. 표의 Story 연결은 화면 UI가 있다는 뜻이며 승인된 개발량이나 완료 목록이 아닙니다.
+
+### [docs/workflow/gaps/README.md](gaps/README.md)
+
+생성 이유: 기획서·IA의 빈칸·모순·FE 대응 불가를 추측으로 메우지 않고 모아 두기 위해서입니다. 내용: 분류별 GAP 항목(유형·근거·내용·FE 현재 처리·상태). 사용: 발견할 때 기록하고, 결정이 필요하면 DEC로 옮깁니다.
 
 ## 5. IA 자료의 역할과 신뢰도
 
@@ -163,46 +159,42 @@ IA 활용 범위·원본·충돌 처리·추출 제한을 설명합니다. 기�
 
 원본 역할: 00_FO 메뉴구조도는 메뉴 구조, MO_WEB은 모바일 웹 후보, APP은 Native·웹뷰 후보, WEB은 FO 웹(PC WEB·반응형 홈페이지), 판매채널은 추가 협의가 필요한 범위입니다. PO는 파트너오피스, OO는 현장운영시스템 후보로 담당과 과업 포함 여부를 확인합니다. 화면ID_규격·표지·승인내역은 배경 자료이며 개별 API 계약 승인을 대신하지 않습니다.
 
-## 6. 공용 스킬 9개: 선택 기준
+## 6. 공용 스킬 6개: 선택 기준
 
-출처는 [Matt Pocock의 skills 저장소](https://github.com/mattpocock/skills)입니다. 원본 README는 작은 지침을 필요에 따라 조합하고 프로젝트에 맞게 수정하는 방향을 설명합니다. 더라운지는 이 방향과 일부 스킬의 역할을 참고해 `lounge-*` 아홉 개를 재작성했습니다. Matt 원본 번들 설치본이나 이름만 바꾼 동일 파일이 아니며, 공식 호환·검증을 받은 구성이라는 뜻도 아닙니다.
+출처는 [Matt Pocock의 skills 저장소](https://github.com/mattpocock/skills)입니다. 원본 README는 작은 지침을 필요에 따라 조합하고 프로젝트에 맞게 수정하는 방향을 설명합니다. 더라운지는 이 방향과 일부 스킬의 역할을 참고해 `lounge-*` 아홉 개를 재작성했고, 2026-12-14에 여섯 개로 합쳤습니다. Matt 원본 번들 설치본이나 이름만 바꾼 동일 파일이 아니며, 공식 호환·검증을 받은 구성이라는 뜻도 아닙니다.
 
-도입 의도는 AI가 기획의 빈칸을 추측한 채 구현하거나, 문서 작성·UI 완료를 계약 합의·기능 통합 완료로 오인하는 일을 줄이는 것입니다. 필요한 시점에 질문 → 명세 → 작업 분해 → 착수 판단 → 구현 → 리뷰를 연결하고, 남은 계약과 다음 행동을 사람이 추적하도록 합니다. 작은 수정에 모든 단계와 스킬을 강제하는 목적은 아닙니다.
+도입 의도는 AI가 기획의 빈칸을 추측한 채 구현하거나, 문서 작성·UI 완료를 계약 합의·기능 통합 완료로 오인하는 일을 줄이는 것입니다. 필요한 시점에 질문 → 카드(범위·착수 판단) → 구현(착수·영향 체크) → 리뷰를 연결하고, 남은 계약과 다음 행동을 사람이 추적하도록 합니다. 작은 수정에 모든 단계와 스킬을 강제하는 목적은 아닙니다.
 
-원본 출처와 아래 대응 관계는 기존 [적용 보고서](implementation-report.md)의 근거 링크와 현재 공개 원본, 로컬 스킬을 대조한 설명입니다. 최초 참고 시점의 upstream commit·원문 스냅샷은 기록되어 있지 않아 당시 버전의 완전한 재현은 확인할 수 없습니다. `main` 링크는 변경될 수 있으며, 이 저장소가 원본의 최신 변경을 자동으로 반영하지도 않습니다.
+원본 출처와 아래 대응 관계는 초기 적용 당시의 근거 링크(저장소 이력)와 현재 공개 원본, 로컬 스킬을 대조한 설명입니다. 최초 참고 시점의 upstream commit·원문 스냅샷은 기록되어 있지 않아 당시 버전의 완전한 재현은 확인할 수 없습니다. `main` 링크는 변경될 수 있으며, 이 저장소가 원본의 최신 변경을 자동으로 반영하지도 않습니다.
 
 ### 원본과 프로젝트 스킬 대응
 
 | 프로젝트 스킬 | 참고한 Matt 원본 | 유지한 의도 | 프로젝트 보완과 이유 |
 | --- | --- | --- | --- |
 | [lounge-grill](skills/lounge-grill/SKILL.md) | [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) · [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | 질문으로 요구와 용어를 구체화하고 결정 이유를 남긴다. | IA 파일·행·ID, 정책 결정자와 BE·Native 협의 범위를 연결한다. 합의된 용어와 필요한 큰 결정만 기록한다. 미완성 기획을 AI가 임의 정책으로 채우는 일을 줄이기 위해. |
-| [lounge-spec](skills/lounge-spec/SKILL.md) | [to-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md) | 이미 논의한 사용자 목표·범위·구현 및 검증 결정을 명세로 정리한다. | 프로젝트 명세 양식과 로컬 기록을 사용한다. 미정 계약은 TBD로 남기며 명세 작성만으로 Ready·게시·구현을 부여하지 않는다. 문서가 만들어졌다는 사실과 계약 합의·착수 가능 여부를 구분하기 위해. |
-| [lounge-tickets](skills/lounge-tickets/SKILL.md) | [to-tickets](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md) | 검수 가능한 작은 결과와 실제 blocking dependency를 기준으로 작업을 나눈다. | FE·BE·Native 책임을 연결하고, 계약 미정 시 독립 UI와 후속 통합을 별도 카드로 구분한다. Ready는 따로 판단한다. FE가 타 팀의 구현과 계약을 대신 확정하지 않으면서 가능한 범위를 진행하기 위해. |
-| [lounge-implement](skills/lounge-implement/SKILL.md) | [implement](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement/SKILL.md) · [tdd](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md) | 명세·티켓 범위를 구현하고 관찰 가능한 행동을 테스트한 뒤 리뷰한다. | Ready와 실제 코드 위치를 확인한다. 필요한 행동 테스트, Storybook·앱 build와 미검증 환경·재개 기록을 연결한다. commit은 자동 수행하지 않는다. UI 완료를 전체 기능 완료로 처리하지 않기 위해. |
+| [lounge-card](skills/lounge-card/SKILL.md) | [to-spec](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-spec/SKILL.md) · [to-tickets](https://github.com/mattpocock/skills/blob/main/skills/engineering/to-tickets/SKILL.md) | 합의된 범위를 기능 묶음(IA 분류) 카드 한 장에 정리하고 착수 범위(Ready)를 판단한다. | 명세·카드·Ready를 각각 쓰던 lounge-spec·lounge-tickets·lounge-ready를 2026-12-14에 합쳤다. 계약 미정 시 UI는 진행하고 연동은 같은 카드의 상태로 남긴다. 문서가 많아 실제로 쓰이지 않던 부담을 줄이고 IA 화면 ID를 공통 키로 쓰기 위해. |
+| [lounge-implement](skills/lounge-implement/SKILL.md) | [implement](https://github.com/mattpocock/skills/blob/main/skills/engineering/implement/SKILL.md) · [tdd](https://github.com/mattpocock/skills/blob/main/skills/engineering/tdd/SKILL.md) | 카드 범위를 구현하고 관찰 가능한 행동을 테스트한 뒤 리뷰한다. | 착수 체크(기존 lounge-ready)와 영향 체크(기존 lounge-impact)를 포함한다. 화면 Story에 IA ID를 단다. 필요한 행동 테스트, Storybook·앱 build와 미검증 환경·재개 기록을 연결한다. commit은 자동 수행하지 않는다. UI 완료를 전체 기능 완료로 처리하지 않기 위해. |
 | [lounge-review](skills/lounge-review/SKILL.md) | [code-review](https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md) | 저장소 규칙 적합성과 요청 명세 충족을 두 관점으로 나누어 검토한다. | API·Bridge·실기기 검증 경계를 추가하고, 병렬 에이전트 없이 순차 검토할 수 있게 한다. 명세가 없으면 해당 검토 한계를 남긴다. 기술 규칙을 지켰어도 요청을 잘못 구현한 변경을 별도로 찾기 위해. |
-| [lounge-ready](skills/lounge-ready/SKILL.md) | 프로젝트 추가: 1:1 참고 원본 지정 없음 | 이번 카드에서 착수 가능한 범위와 증거를 판단한다. | Ready-UI와 Ready-Integration을 구분하고 카드와 무관한 프로젝트 전체 미정을 blocker로 만들지 않는다. 기획·계약이 일부 미정이어도 독립 작업은 진행하고 필수 연동은 기다리기 위해. |
 | [lounge-api-review](skills/lounge-api-review/SKILL.md) | 프로젝트 추가: 1:1 참고 원본 지정 없음 | 실제 API 계약의 누락·충돌과 FE 영향을 검토한다. | 필드 의미·인증·오류·중복 처리 등 필요한 계약을 검토한다. 검토를 승인으로 처리하거나 endpoint·Mock을 발명하지 않는다. 서버 계약을 FE의 추측으로 대체하지 않기 위해. |
 | [lounge-bridge-review](skills/lounge-bridge-review/SKILL.md) | 프로젝트 추가: 1:1 참고 원본 지정 없음 | Flutter와 WebView의 책임·메시지 계약·기기 검증을 확인한다. | 플랫폼 차이·복귀·권한·뒤로가기 등 실제 흐름을 검토하고 Story와 실기기 검증을 구분한다. 하이브리드 앱의 Native 경계를 웹 화면 구현만으로 완료 처리하지 않기 위해. |
-| [lounge-impact](skills/lounge-impact/SKILL.md) | 프로젝트 추가: 1:1 참고 원본 지정 없음 | 변경이 실제 소비자·상태·계약·플랫폼에 미치는 영향을 확인한다. | 관련 호출자·카드·Story·검증을 연결한다. 반복 비용이나 결함 없이 공통화·아키텍처 개편을 시작하지 않는다. 공통 변경의 누락을 줄이되 사전 추상화로 작업 범위를 늘리지 않기 위해. |
-
 ### 원본에서 참고한 것과 프로젝트에서 바꾼 것
 
 | 구분 | 참고한 원본의 방식 | 더라운지의 적용과 이유 |
 | --- | --- | --- |
 | 도구 호출 | grill-with-docs·implement 등은 다른 Skill tool 호출을 연결한다. | 같은 역할을 독립 Markdown으로 수행할 수 있게 재작성했다. Cline·Codex·Claude Code에서 전용 호출 지원을 공통 전제로 삼지 않는다. |
 | 질문·결정 기록 | grill-with-docs는 질문과 domain-modeling을 연결하고 용어·ADR을 기록한다. | IA 출처·담당·합의 범위를 붙이고, 문서 정리는 요청 범위에서 수행한다. 모든 질문을 정책 결정이나 ADR로 만들지 않는다. |
-| 명세·티켓과 Ready | to-spec·to-tickets에는 설정한 tracker 게시와 ready-for-agent 표시가 포함된다. | 로컬 명세·카드와 Ready 판단을 분리한다. 기록 생성만으로 계약 합의나 구현 권한이 생기지 않는다. 외부 게시에는 사용자 요청이 필요하다. |
+| 명세·티켓과 Ready | to-spec·to-tickets에는 설정한 tracker 게시와 ready-for-agent 표시가 포함된다. | 로컬 카드 한 장에 범위와 Ready 판단을 함께 둔다. 기록 생성만으로 계약 합의나 구현 권한이 생기지 않는다. 외부 게시에는 사용자 요청이 필요하다. |
 | 작업 분해 | to-tickets는 여러 계층을 관통하는 작은 완성 흐름과 blocker를 중시한다. | 검수 가능한 결과와 실제 선행 조건을 유지한다. 계약 미정 시 UI와 통합을 분리하되, UI 완료가 end-to-end 완료라고 기록하지 않는다. |
 | 테스트·구현 | implement는 tdd·code-review를 연결하고 마지막에 현재 브랜치에 commit하도록 한다. | 중요한 행동의 필요한 테스트와 리뷰를 유지한다. 단순 표시·클래스 테스트는 늘리지 않고, Story·앱 build·미실행 환경을 기록한다. commit·push·배포는 요청 권한을 따른다. |
 | 리뷰 | code-review는 규칙·명세 관점을 병렬 sub-agent로 검토한다. | 두 관점은 유지하되 순차 수행도 가능하다. 계약 근거와 미검증 환경을 확인하며 자동 수정 권한으로 확대하지 않는다. |
 
-### 프로젝트에서 추가한 네 스킬의 의미
+### 프로젝트에서 추가한 스킬의 의미
 
-`lounge-ready`, `lounge-api-review`, `lounge-bridge-review`, `lounge-impact`는 이번 참고 원본에 대한 1:1 이식으로 설명하지 않습니다. 더라운지의 미완성 기획, FE·BE·Flutter 의존성과 계약 경계를 다루기 위해 프로젝트에서 보완한 지침입니다. AI는 누락과 착수 범위를 정리할 수 있지만 기획·Backend·Native 담당의 합의를 대신하지 않습니다.
+`lounge-api-review`, `lounge-bridge-review`는 이번 참고 원본에 대한 1:1 이식으로 설명하지 않습니다. 처음 추가한 lounge-ready·lounge-impact는 2026-12-14에 각각 lounge-card와 lounge-implement에 합쳤습니다. 더라운지의 미완성 기획, FE·BE·Flutter 의존성과 계약 경계를 다루기 위해 프로젝트에서 보완한 지침입니다. AI는 누락과 착수 범위를 정리할 수 있지만 기획·Backend·Native 담당의 합의를 대신하지 않습니다.
 
 ### 실제 사용 예: 제휴카드 등록
 
-IA에 화면 후보가 있더라도 등록 정책·검증·API·Native 책임이 확정되었다는 뜻은 아닙니다. 모호한 요구는 lounge-grill로 질문하고, 합의된 범위를 lounge-spec·lounge-tickets로 정리합니다. 계약이 없는 동안 디자인과 동작이 확인된 입력 UI만 독립 검수할 수 있다면 lounge-ready는 그 범위를 Ready-UI로 판단합니다. API·Bridge는 관련 계약 검토 후 연결합니다. lounge-implement는 허용된 카드만 구현하고, lounge-review는 규칙과 명세를 따로 검토합니다. UI 카드의 Done을 카드 등록 기능 전체의 Done으로 표시하지 않습니다. 이는 사용 예시이며 등록 정책 자체를 확정하지 않습니다.
+IA에 화면 후보가 있더라도 등록 정책·검증·API·Native 책임이 확정되었다는 뜻은 아닙니다. 모호한 요구는 lounge-grill로 질문하고, 합의된 범위를 lounge-card로 카드 한 장에 정리합니다. 계약이 없는 동안 디자인과 동작이 확인된 입력 UI만 독립 검수할 수 있다면 lounge-card는 그 범위를 Ready-UI로 판단합니다. API·Bridge는 관련 계약 검토 후 연결합니다. lounge-implement는 허용된 카드만 구현하고, lounge-review는 규칙과 카드 범위를 따로 검토합니다. UI 진행 완료를 카드 등록 기능 전체의 Done으로 표시하지 않습니다. 이는 사용 예시이며 등록 정책 자체를 확정하지 않습니다.
 
 ### 원본과 프로젝트 지침을 유지하는 방법
 
@@ -214,17 +206,9 @@ IA에 화면 후보가 있더라도 등록 정책·검증·API·Native 책임이
 
 기획이 모호할 때 질문·용어·결정 후보를 정리합니다. grill-with-docs와 domain-modeling의 역할입니다.
 
-### [docs/workflow/skills/lounge-spec/SKILL.md](skills/lounge-spec/SKILL.md)
+### [docs/workflow/skills/lounge-card/SKILL.md](skills/lounge-card/SKILL.md)
 
-큰 기능의 합의된 흐름·정책을 개발 가능한 명세로 묶습니다. to-spec의 역할입니다.
-
-### [docs/workflow/skills/lounge-tickets/SKILL.md](skills/lounge-tickets/SKILL.md)
-
-검증 가능한 작은 작업과 실제 선행 조건·담당을 나눕니다. to-tickets의 역할입니다.
-
-### [docs/workflow/skills/lounge-ready/SKILL.md](skills/lounge-ready/SKILL.md)
-
-이번 카드의 근거·계약·차단 조건을 확인하고 착수 범위를 판단합니다.
+기능 묶음 카드 한 장에 범위·근거·막힌 것·Ready를 정리합니다. to-spec·to-tickets의 역할에 착수 판정을 더했습니다.
 
 ### [docs/workflow/skills/lounge-api-review/SKILL.md](skills/lounge-api-review/SKILL.md)
 
@@ -234,17 +218,13 @@ API 필드·인증·오류·캐시·중복 요청 등 계약 누락을 검토합
 
 웹뷰·Flutter 메시지·책임·생명주기·권한·플랫폼별 검증을 확인합니다.
 
-### [docs/workflow/skills/lounge-impact/SKILL.md](skills/lounge-impact/SKILL.md)
-
-변경이 화면·상태·API·Bridge·플랫폼과 검증에 미치는 영향을 찾습니다.
-
 ### [docs/workflow/skills/lounge-implement/SKILL.md](skills/lounge-implement/SKILL.md)
 
-Ready가 확인된 카드 범위를 `front-end/`의 해당 앱에서 구현·검증하고 재개 기록을 남깁니다. 필요한 행동 테스트에 TDD를 적용합니다.
+착수 체크·영향 체크 후 카드 범위를 `front-end/`의 해당 앱에서 구현·검증하고 재개 기록을 남깁니다. 필요한 행동 테스트에 TDD를 적용합니다.
 
 ### [docs/workflow/skills/lounge-review/SKILL.md](skills/lounge-review/SKILL.md)
 
-저장소 규칙과 카드·명세 충족을 각각 검토합니다. 리뷰만 요청하면 임의 수정하지 않습니다.
+저장소 규칙과 카드 범위 충족을 각각 검토합니다. 리뷰만 요청하면 임의 수정하지 않습니다.
 
 improve-codebase-architecture는 별도 상시 스킬로 추가하지 않았습니다. 실제 코드에서 반복되는 문제가 확인될 때 검토 범위를 정하며 미사용 추상화를 미리 만들지 않습니다.
 
@@ -258,7 +238,7 @@ Ready는 착수 가능한 범위이고 진행 상태는 현재 위치입니다. 
 
 아래 순서는 사용 방법의 예시이며 확정된 회원가입 정책이 아닙니다.
 
-① IA 파일·행·ID와 플랫폼 경계를 확인합니다. ② lounge-grill로 본인인증·약관·실패·재가입 질문을 decisions에 기록합니다. ③ API·Bridge 담당과 계약을 검토합니다. ④ 큰 흐름이면 명세를 만듭니다. ⑤ UI·협의·연동·검증을 실제 카드로 나눕니다. ⑥ 변경 영향을 확인합니다. ⑦ 카드별 Ready를 판단합니다. ⑧ `front-end/`의 해당 앱에서 구현합니다. ⑨ 필요한 검사·테스트·기기 검증과 리뷰를 수행합니다. ⑩ 카드·progress에 결과와 다음 행동을 남깁니다.
+① IA 파일·행·ID와 플랫폼 경계를 확인합니다. ② lounge-grill로 본인인증·약관·실패·재가입 질문을 decisions에 기록합니다. ③ API·Bridge 담당과 계약을 검토합니다. ④ lounge-card로 회원·로그인 카드 한 장에 범위·막힌 것·Ready를 정리합니다. ⑤ 착수 체크·영향 체크 후 `front-end/`의 해당 앱에서 구현합니다. ⑥ 필요한 검사·테스트·기기 검증과 리뷰를 수행합니다. ⑦ 카드·progress에 결과와 다음 행동을 남깁니다.
 
 ## 9. AI에게 요청하기
 
@@ -271,7 +251,7 @@ AGENTS.md → docs/AGENTS.md → docs/workflow/AGENTS.md를 읽어줘.
 회원가입 IA 근거를 확인하고 lounge-grill로 미정 질문을 정리해줘.
 정책·API·Bridge를 추측해서 구현하지 마.
 
-구현 요청 시: 실제 카드 경로를 제공하고 lounge-ready로 착수 범위를 확인한 뒤 lounge-implement로 구현·검증·재개 지점을 기록해줘.
+구현 요청 시: 실제 카드 경로를 제공하고 lounge-implement로 착수 체크 후 구현·검증하고 카드 작업 기록을 남겨줘.
 ```
 
 ## 10. 보조 스크립트와 선택적 연결
@@ -280,7 +260,11 @@ AGENTS.md → docs/AGENTS.md → docs/workflow/AGENTS.md를 읽어줘.
 
 ### [docs/workflow/scripts/refresh_ia.py](scripts/refresh_ia.py)
 
-IA XLSX의 TO-BE 원본 행으로 inventory와 audit를 재생성합니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.
+IA XLSX의 TO-BE 원본 행으로 inventory와 audit를 재생성합니다. FO APP/WEB 행에는 기획·디자인·개발 진행 열도 담습니다. IA 변경 시 실행하며 원본은 수정하지 않습니다.
+
+### [docs/workflow/scripts/ia_progress.py](scripts/ia_progress.py)
+
+Story의 `parameters.ia`를 읽어 progress의 IA 화면별 FE 진행 표를 다시 만듭니다. `--check`는 표가 최신인지 확인만 합니다.
 
 ### [docs/workflow/scripts/validate_workflow.py](scripts/validate_workflow.py)
 

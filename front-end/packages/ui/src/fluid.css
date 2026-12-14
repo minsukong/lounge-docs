@@ -1,0 +1,26 @@
+/*
+ * 화면 폭에 따라 부드럽게 커지는 크기(모바일 375px 값 → 태블릿 768px 값).
+ * 단위는 cqi(가장 가까운 @container 폭, 앱에서는 AppLayout 화면 틀)이고, 컨테이너가 없으면 화면 폭을 씁니다.
+ * 375px 이하는 모바일 값 그대로, 768px(앱 wrap 최대 폭) 이상은 태블릿 값에서 멈춥니다.
+ * 태블릿 값은 Figma Tablet 시안(7213-26768) 기준입니다. 새 값은 같은 식으로 추가합니다:
+ *   b = (태블릿 - 모바일) / 393 * 100 (cqi), a = 모바일 - b * 3.75 (px) → clamp(모바일, a + b cqi, 태블릿)
+ */
+:root {
+  --fluid-gutter: clamp(1.25rem, 0.0573rem + 5.0891cqi, 2.5rem); /* 본문 좌우 여백 20→40px */
+  --fluid-banner-title: clamp(1rem, 0.5229rem + 2.0356cqi, 1.5rem); /* 배너 메인 타이틀 16→24px */
+  --fluid-banner-sub: clamp(0.75rem, 0.3922rem + 1.5267cqi, 1.125rem); /* 배너 서브 12→18px */
+  --fluid-banner-hero-title: clamp(1.375rem, 0.7786rem + 2.5445cqi, 2rem); /* 히어로 문구 22→32px */
+  --fluid-banner-art: clamp(3.5rem, 1.8302rem + 7.1247cqi, 5.25rem); /* 배너 그림 56→84px */
+  --fluid-banner-pad-x: clamp(1.5rem, 0.7844rem + 3.0534cqi, 2.25rem); /* 24→36px */
+  --fluid-banner-pad-y: clamp(1rem, 0.5229rem + 2.0356cqi, 1.5rem); /* 16→24px */
+  --fluid-banner-min-h: clamp(5.25rem, 2.3874rem + 12.2137cqi, 8.25rem); /* 84→132px */
+  --fluid-banner-cta-pad: clamp(1.25rem, 0.5344rem + 3.0534cqi, 2rem); /* 20→32px */
+  --fluid-banner-hero-h: clamp(10rem, 5.229rem + 20.3562cqi, 15rem); /* 160→240px */
+  --fluid-banner-hero-left: clamp(1.25rem, 0.0573rem + 5.0891cqi, 2.5rem); /* 20→40px */
+  --fluid-banner-hero-art: clamp(9.375rem, 4.9022rem + 19.084cqi, 14.0625rem); /* 150→225px */
+  --fluid-banner-hero-art-right: clamp(0.25rem, -1.8969rem + 9.1603cqi, 2.5rem); /* 4→40px */
+  --fluid-service-icon: clamp(3.5rem, 1.8302rem + 7.1247cqi, 5.25rem); /* 서비스 아이콘 56→84px */
+  --fluid-service-page-min-h: clamp(11rem, 5.7519rem + 22.3919cqi, 16.5rem); /* 176→264px */
+  --fluid-info-label: clamp(0.875rem, 0.5172rem + 1.5267cqi, 1.25rem); /* 정보 메뉴 라벨 14→20px */
+  --fluid-info-icon: clamp(1.5rem, 0.7844rem + 3.0534cqi, 2.25rem); /* 정보 메뉴 아이콘 24→36px */
+}

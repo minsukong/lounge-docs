@@ -1,0 +1,10 @@
+# IA·WBS 원본 XLSX: 담당자 이름이 들어 있고 용량이 커서 로컬에만 둡니다.
+docs/workflow/documents/
+
+# Python 실행 캐시
+__pycache__/
+
+# 스킬 내보내기 결과: 원본은 docs/workflow/skills/ (export_skills.py로 다시 만듦)
+.claude/skills/
+lounge-workflow.json
+.lounge-skills-export.json
