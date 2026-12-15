@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   sync:
-    if: github.repository == 'THLV3FOFE/THL_V3_FO_FE' && github.ref == 'refs/heads/main'
+    if: github.repository_id == '1369484928' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -25,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           source_url='https://github.com/minsukong/lounge-docs.git'
-          target_url='https://github.com/THLV3FOFE/THL_V3_FO_FE.git'
+          target_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
           auth_header="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
           echo "::add-mask::${auth_header}"
           git init sync
