@@ -12,12 +12,11 @@ PC·모바일 브라우저와 Flutter 앱 내부 WebView에서 함께 실행되�
 
 Node.js 22.12 이상에서 의존성 설치는 `front-end/`의 `npm ci`로 수행합니다. 잠금 파일은 `front-end/package-lock.json` 하나로 관리합니다. Next.js와 eslint-config-next는 Storybook App Router 호환성을 위해 16.2.12로 고정했습니다. workspace 루트의 Storybook 의존성도 같은 Next.js를 사용합니다.
 
-이 앱 폴더에서는 `npm run dev`를 실행합니다. 앱은 http://127.0.0.1:3000, 검수 화면은 http://127.0.0.1:3000/preview 입니다. Storybook은 `front-end/`에서 `npm run storybook`으로 실행하며 http://127.0.0.1:6006 에서 공통 UI와 앱의 Story를 확인합니다.
+이 앱 폴더에서는 `npm run dev`를 실행합니다. http://127.0.0.1:3000/ 에서 여정 등록 후 메인을 확인합니다. Storybook은 `front-end/`에서 `npm run storybook`으로 실행하며 http://127.0.0.1:6006 에서 공통 UI와 앱의 Story를 확인합니다.
 
-## Phase 0에서 작성한 범위
+## 화면 구성
 
-- `/`: 앱 기본 진입 화면
-- `/preview`: 개발 전용 공통 UI 검수 화면. 버튼, 배지, 입력, 체크박스, 팝업을 확인합니다.
+- `/`에서 Storybook의 `Screens/메인/홈 → 여정 등록 후`와 같은 `HomeScreen`과 예시 데이터를 사용합니다.
 - 공통 레이아웃, 로딩·라우트 오류·전역 오류·404 화면과 viewport·Safe Area 기본 스타일
 - Storybook의 `Foundations/Preview`와 `Foundations/Tokens`에서 공통 UI와 변수를 확인하고, `App/Routes`에서 운영 기본 화면을 확인합니다.
 
@@ -35,7 +34,7 @@ npm run build-storybook --prefix ..
 npm run build
 ```
 
-최신 검증은 [공통 UI·앱 재구성 카드](../../docs/workflow/tasks/phase-0-lounge-ui.md)에서 확인합니다. 운영의 `/preview`는 404로 응답하며, 공통 UI 동작 테스트는 팝업을 닫은 뒤 포커스가 돌아오는지 확인합니다.
+최신 검증은 [공통 UI·앱 재구성 카드](../../docs/workflow/tasks/phase-0-lounge-ui.md)에서 확인합니다. 공통 UI 동작 테스트는 팝업을 닫은 뒤 포커스가 돌아오는지 확인합니다.
 
 작업 범위와 재개 기록은 [공통 UI 이전 작업 카드](../../docs/workflow/tasks/common-ui-workspaces.md)와 [웹 애플리케이션 통합 작업 카드](../../docs/workflow/tasks/phase-0-web-integration.md)에 있습니다. 앱과 Storybook은 `docs/`를 제품 자산으로 복사하지 않습니다.
 
@@ -65,4 +64,4 @@ web/
 
 ## 앱 전용 운영 빌드
 
-`npm run build`는 앱 전용 운영 결과물을 생성하며, 배포 폴더는 `dist/runtime/`입니다. 개발 화면은 `/preview`에서만 사용하고 운영 라우트에서 제외합니다. [앱 빌드와 배포 범위](BUILD.md)를 따릅니다.
+`npm run build`는 앱 전용 운영 결과물을 생성하며, 배포 폴더는 `dist/runtime/`입니다. 정적 검수용 메인은 `npm run build:preview`로 `dist/preview/`에 생성합니다. [앱 빌드와 배포 범위](BUILD.md)를 따릅니다.

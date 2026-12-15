@@ -1,5 +1,8 @@
-import { RouteMessage } from "./_components/route-message";
+"use client";
+
+import { journeyHome } from "../features/home/home-content";
+import { HomeScreen } from "../features/home/home-screen";
 
 export default function HomePage() {
-  return <RouteMessage title="더라운지" description="서비스를 준비하고 있습니다." />;
+  return <HomeScreen {...journeyHome} className="pt-[env(safe-area-inset-top)]" />;
 }

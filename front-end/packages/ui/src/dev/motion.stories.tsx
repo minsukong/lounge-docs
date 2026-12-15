@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { Button } from "../components/button";
 import { FloatingButton } from "../components/floating-button";
 import { LoungeIcon } from "../components/icon";
@@ -33,11 +33,11 @@ const tokens = [
 ] as const;
 
 function TokenTable() {
-  const [values, setValues] = useState<Record<string, string>>({});
-  useEffect(() => {
+  const [values] = useState<Record<string, string>>(() => {
+    if (typeof document === "undefined") return {};
     const style = getComputedStyle(document.documentElement);
-    setValues(Object.fromEntries(tokens.map(([name]) => [name, style.getPropertyValue(name).trim()])));
-  }, []);
+    return Object.fromEntries(tokens.map(([name]) => [name, style.getPropertyValue(name).trim()]));
+  });
   return (
     <table className="w-full text-sm">
       <thead><tr className="border-b text-start text-muted-foreground"><th className="py-2 text-start font-medium">변수</th><th className="py-2 text-start font-medium">값</th><th className="py-2 text-start font-medium">용도</th></tr></thead>

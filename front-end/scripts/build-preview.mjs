@@ -12,7 +12,7 @@ const require = createRequire(import.meta.url);
 const child = spawn(process.execPath, [require.resolve("next/dist/bin/next"), "build"], { cwd: appRoot, env: { ...process.env, LOUNGE_PREVIEW_BUILD: "1" }, stdio: "inherit" });
 const code = await new Promise((resolve, reject) => { child.on("error", reject); child.on("exit", (code) => resolve(code ?? 1)); });
 if (code !== 0) process.exit(code);
-await stat(path.join(appRoot, "dist", "preview", "preview", "index.html"));
+await stat(path.join(appRoot, "dist", "preview", "index.html"));
 // Next.js 16.2.12 exports nested segment names with Windows separators.
 // The browser requests flat __next.*.txt names. Keep originals and add aliases.
 async function repairWindowsSegmentNames(directory, routeRoot = null, segments = []) {

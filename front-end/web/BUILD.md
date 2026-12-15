@@ -36,20 +36,19 @@ node dist/runtime/server.js
 | --- | --- |
 | 실제 앱 라우트 | `src/app/`의 일반 `page.tsx`, `layout.tsx`, `route.ts` 등 |
 | 공통 UI·일반 앱 코드 | `../packages/ui/src/`의 공통 UI와 앱의 `src/features/`, `src/lib/`. 사용하는 모듈만 연결 |
-| 개발용 검수 화면 | `src/app/preview/`의 `page.dev.tsx`. 개발 서버와 정적 검수 빌드에서 라우트 인식 |
+| 정적 검수 빌드 | 앱과 같은 메인 화면을 `dist/preview/`에 생성 |
 | Storybook | `../packages/ui/.storybook/`와 공통 UI·앱의 `*.stories.tsx`. 별도의 개발·검수 결과물 |
 | 테스트 | `*.test.tsx`, `src/test/`, Vitest 설정. 운영 검사·배포에서 제외 |
 | 문서·지침 | `docs/`, `AGENTS.md`, `README.md`, `LINT.md`, `BUILD.md`. 배포에서 제외 |
 
-개발 검수 화면은 `npm run dev` 실행 후 `/preview`에서 확인합니다. Storybook에서는 `Foundations/Preview`의 공통 UI와 `App/Routes`의 단독 경로 화면을 검수합니다. 운영 빌드에서 `/preview`는 제외됩니다.
+`npm run dev` 실행 후 `/`에서 여정 등록 후 메인을 확인합니다. Storybook의 `Screens/메인/홈`에서 회원·카드·여정 상태별 화면을 확인하고 `Foundations/Preview`에서 공통 UI를 검수합니다.
 
-운영의 `/`는 더라운지 기본 진입 화면입니다. 운영 앱은 공통 레이아웃에 로딩·오류·404를 표시하며, 공통 UI 검수는 개발 전용 `/preview`와 Storybook에서 확인합니다.
+앱과 Storybook은 `src/features/home/`의 화면과 예시 데이터를 공유합니다. 회원·카드·항공편 API는 연결 전입니다.
 
 ## 제외 방법
 
-- Next.js 설정은 개발 서버와 정적 검수 빌드에서 `dev.tsx` 확장자를 등록합니다. 운영 라우트에 notFound 조건만 붙여 숨기는 방식이 아니라 라우트 생성부터 제외합니다.
 - 운영 타입 검사는 `tsconfig.build.json`을 사용합니다. Story·테스트·개발 화면을 검사 입력에서 제외하며 타입 오류를 무시하지 않습니다.
-- 운영 Tailwind 검색에서도 개발 화면·Story·테스트를 제외합니다. 개발용 스타일은 `src/app/preview/preview.dev.css`에 두고 해당 프리뷰에서 가져옵니다.
+- 운영 Tailwind 검색에서도 개발 화면·Story·테스트를 제외합니다.
 - 앱 코드가 개발 영역·Story·테스트·개발 도구를 정적으로 import하면 린트 오류로 처리합니다. 검수용 코드를 운영 앱에 직접 가져오지 않습니다.
 - standalone 파일 추적과 배포 패키징에서 문서·지침·개발 도구·테스트·환경변수 파일을 제외합니다. `public/`에는 실제 앱 정적 자산만 둡니다.
 - `../scripts/package-runtime.mjs`는 standalone 실행 파일과 `.next/static`, 필요한 `public` 자산만 배포 폴더에 복사합니다. 빌드 캐시는 복사하지 않습니다.
@@ -57,14 +56,14 @@ node dist/runtime/server.js
 
 일반 `typecheck`는 `tsconfig.check.json`으로 앱·개발 화면·테스트 소스를 검사하고 자동 생성된 개발/운영 라우트 validator를 혼합하지 않습니다. 운영 빌드는 `tsconfig.build.json`으로 실제 운영 라우트 타입과 제품 소스를 별도로 검사합니다. 오류를 무시하는 설정은 사용하지 않습니다.
 
-## 확인 결과
+## 확인 범위
 
-2026-12-08 기준으로 운영·개발 검수 빌드와 정적 Storybook을 확인했습니다. 운영 빌드에는 홈과 기본 404가 있으며 개발 검수 빌드에는 `/preview` 한 개가 추가됩니다. Storybook에는 Story 30개와 Docs 7개가 있습니다.
+운영·정적 검수 빌드에서 홈과 기본 404를 확인합니다. Storybook은 별도로 빌드합니다.
 
 검증 명령, 브라우저 확인 범위, 실기기 미검증 항목은 [공통 UI·앱 재구성 카드](../../docs/workflow/tasks/phase-0-lounge-ui.md)에 기록합니다. 과거 통합 검증은 [통합 카드](../../docs/workflow/tasks/phase-0-web-integration.md)에서 봅니다.
 
 ## 정적 검수 빌드
 
-`npm run build:preview`를 실행하면 `dist/preview/`에 개발 검수 화면 `/preview`를 포함한 정적 결과물이 생성됩니다. 검수 환경이 하위 경로를 사용하면 빌드 전에 `LOUNGE_PREVIEW_BASE_PATH`를 해당 경로로 지정합니다.
+`npm run build:preview`를 실행하면 `dist/preview/index.html`을 첫 화면으로 사용하는 정적 결과물이 생성됩니다. 검수 환경이 하위 경로를 사용하면 빌드 전에 `LOUNGE_PREVIEW_BASE_PATH`를 해당 경로로 지정합니다.
 
 Windows에서 Next.js 16.2.12가 생성한 중첩 RSC segment 경로는 브라우저 요청 파일명과 다를 수 있습니다. preview 빌드 스크립트가 원본을 보존하고 점 구분 파일명 alias를 추가하며, 충돌한 기존 파일은 덮어쓰지 않습니다.

@@ -6,7 +6,7 @@ Lounge 프로젝트의 모든 웹 Front-end를 관리하는 폴더입니다.
 - `packages/ui/` — 웹 애플리케이션이 사용하는 공통 스타일·토큰·기본 UI·Storybook
 - PO(파트너오피스), OO(현장운영시스템) — 구체적인 영역 구성·담당은 IA와 작업 카드에서 확인
 
-Front-end 애플리케이션의 package, 설정과 source는 각 폴더에서 관리합니다. `web/`에는 Next.js 실행 기반과 개발용 preview가 있습니다. 공통 UI는 `packages/ui/`의 독립 패키지로 유지하며, 의존성·잠금 파일은 이 폴더의 npm workspace에서 함께 관리합니다. Flutter Native 앱은 별도 위치에서 관리합니다.
+Front-end 애플리케이션의 package, 설정과 source는 각 폴더에서 관리합니다. `web/`에는 Next.js 앱과 여정 등록 후 메인 화면이 있습니다. 공통 UI는 `packages/ui/`의 독립 패키지로 유지하며, 의존성·잠금 파일은 이 폴더의 npm workspace에서 함께 관리합니다. Flutter Native 앱은 별도 위치에서 관리합니다.
 
 과거 `webview/`와 `website/`로 분리돼 있던 두 웹 애플리케이션은 하나의 `web/` 앱으로 통합됐습니다. 화면 너비에 따른 반응형 배치와 앱 실행 환경 판별은 별개의 기준이며, 환경 판별과 Native 기능 사용 기준은 [프로젝트 핵심 정보](../docs/ai/project.md)와 [통합 작업 카드](../docs/workflow/tasks/phase-0-web-integration.md)를 확인합니다.
 
@@ -27,7 +27,7 @@ npm run dev
 npm run storybook
 ```
 
-각 개발 서버는 별도 터미널에서 실행합니다. 웹 앱은 http://127.0.0.1:3000, 개발용 preview는 http://127.0.0.1:3000/preview, 공통 Storybook은 http://127.0.0.1:6006 입니다.
+각 개발 서버는 별도 터미널에서 실행합니다. 웹 앱 메인은 http://127.0.0.1:3000/, 공통 Storybook은 http://127.0.0.1:6006 입니다.
 
 ```bash
 npm run typecheck
@@ -37,7 +37,7 @@ npm run build-storybook
 npm run build
 ```
 
-`web/` 폴더에서도 `npm run dev`, `npm run build`, `npm run start`를 사용할 수 있습니다. 배포 대상은 `web/dist/runtime/`이며 개발용 preview·Storybook은 포함하지 않습니다.
+`web/` 폴더에서도 `npm run dev`, `npm run build`, `npm run start`를 사용할 수 있습니다. 배포 대상은 `web/dist/runtime/`이며 정적 검수 빌드와 Storybook은 포함하지 않습니다.
 
 ## 작업 시작과 검증
 

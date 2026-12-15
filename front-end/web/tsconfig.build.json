@@ -22,7 +22,6 @@
     "coverage",
     "src/dev",
     "src/test",
-    "src/app/preview",
     "**/*.stories.ts",
     "**/*.stories.tsx",
     "**/*.test.ts",

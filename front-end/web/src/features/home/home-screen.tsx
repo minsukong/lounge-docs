@@ -5,6 +5,10 @@ import { Banner, BannerArtwork, BannerSlide, BannerSwiper, type BannerSlideProps
 import { InfoMenu } from "@lounge/ui/info-menu";
 import { Personalization } from "@lounge/ui/personalization";
 import { ServiceMenu, type ServiceItem } from "@lounge/ui/service-menu";
+import { BottomMenu } from "@lounge/ui/bottom-menu";
+import { AppLayout } from "../../components/layout/app-layout";
+import { MainHeader } from "../../components/layout/main-header";
+import { QuickMenu } from "../../components/layout/quick-menu";
 import { HomeProducts, type HomeProduct } from "./home-products";
 
 /** 안내 배너 한 장(포인트·라운지 위치). 그림은 공통 BannerArtwork 종류에서 고릅니다. */
@@ -45,12 +49,32 @@ function InfoBanners({ label, banners }: { label: string; banners: HomeInfoBanne
   );
 }
 
+/** 앱과 Storybook이 함께 쓰는 메인 화면(FO-MAI-A010000). */
+export function HomeScreen({ className, ...props }: HomeScreenProps & { className?: string }) {
+  return (
+    <AppLayout
+      className={className}
+      header={<MainHeader currentMenu="#home" signedIn={Boolean(props.member)} ticketCount={props.member ? 1 : 0} unread />}
+      footer={<BottomMenu items={[
+        { label: "홈", href: "#home", kind: "home", current: true },
+        { label: "사용처 탐색", href: "#locations", kind: "locations" },
+        { label: "이용권 구매", href: "#ticket", kind: "ticket" },
+        { label: "마이", href: "#account", kind: "account" },
+        { label: "전체 메뉴", href: "#more", kind: "more" },
+      ]} />}
+      floating={<QuickMenu />}
+    >
+      <HomeBody {...props} />
+    </AppLayout>
+  );
+}
+
 /**
- * 메인(홈) 본문(Figma Main Page, IA FO-MAI-A010000). 화면 틀(AppLayout·MainHeader·하단 메뉴)은 라우트에서 감쌉니다.
+ * 메인(홈) 본문.
  * 히어로 배너는 화면 폭을 채우고, 나머지 구역은 좌우 20px 여백 안에서 36px 간격으로 쌓습니다.
  * 로그인하면 개인화(내 카드·eSIM·항공편)가 서비스 메뉴보다 위로 올라갑니다.
  */
-export function HomeScreen({
+function HomeBody({
   member,
   heroBanners,
   services,

@@ -27,12 +27,12 @@ Storybook과 preview는 실제 앱에서 사용하는 UI를 가져와 확인합�
 | --- | --- |
 | 실제 앱 | front-end/web/src/app/의 일반 page.tsx·layout.tsx·route.ts |
 | 공통 UI·기능 | front-end/packages/ui/src/와 앱의 src/features/·src/lib/. 실제 사용하는 모듈 연결 |
-| 개발용 preview | src/dev/와 src/app/preview/. 개발 서버에서만 *.dev.tsx·*.dev.ts 라우트 인식 |
+| 개발용 preview | npm run build:preview로 앱의 메인을 web/dist/preview/에 정적 출력 |
 | Storybook | front-end/packages/ui/.storybook/와 공통 UI·앱의 *.stories.tsx |
 | 테스트 | src/test/와 *.test.*·*.spec.*. 제품 실행 코드에서 제외 |
 | 제품 배포 | npm run build 후 dist/runtime/. Next.js 서버와 필요한 정적 자산 포함 |
 
-웹 애플리케이션의 개발 화면은 npm run dev 실행 후 /preview에서 확인합니다. Storybook은 front-end/에서 npm run storybook으로 실행합니다. 운영의 기본 페이지는 실제 서비스 진입점이며 검수 화면 목록으로 사용하지 않습니다.
+웹 애플리케이션의 여정 등록 후 메인은 npm run dev 실행 후 /에서 확인합니다. Storybook은 front-end/에서 npm run storybook으로 실행합니다. 운영의 기본 페이지는 실제 서비스 진입점이며 검수 화면 목록으로 사용하지 않습니다.
 
 구체적인 명령과 배포 방법은 [웹 애플리케이션 BUILD.md](../../../front-end/web/BUILD.md)를 확인합니다. 실제 제외 설정은 [Next 설정](../../../front-end/web/next.config.ts), [운영 TypeScript 설정](../../../front-end/web/tsconfig.build.json), [런타임 패키징](../../../front-end/scripts/package-runtime.mjs), [실행 명령](../../../front-end/web/package.json)에 있습니다. 경로·명령이 바뀌면 이 표와 앱 안내를 같은 변경에서 갱신합니다.
 
@@ -66,7 +66,7 @@ Storybook과 preview는 실제 앱에서 사용하는 UI를 가져와 확인합�
 - 운영 라우트 목록에 preview·검수 화면이 없는지 확인합니다.
 - 운영 import, 타입 검사 입력과 CSS 입력에 개발 전용 코드가 섞이지 않는지 확인합니다.
 - 최종 배포 폴더에 문서·지침·Story·테스트·개발 전용 도구가 포함되지 않는지 확인합니다.
-- 개발 서버의 preview와 Storybook에서 필요한 UI를 계속 확인할 수 있는지 확인합니다.
+- 개발 서버의 메인과 Storybook에서 필요한 UI를 계속 확인할 수 있는지 확인합니다.
 
 설정 변경은 운영 빌드와 최종 결과물 확인이 필요합니다. 문서만 바꾸는 작업은 링크·문서 구조·검색 색인을 확인합니다. 실행하지 않은 검사는 완료 근거로 적지 않습니다.
 

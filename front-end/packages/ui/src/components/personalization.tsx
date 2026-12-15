@@ -43,7 +43,7 @@ function CardCollection({
   headingLevel,
 }: {
   cards: RegisteredCard[];
-  onAddCard: () => void;
+  onAddCard?: () => void;
   headingLevel: HeadingLevel;
 }) {
   const cardHeading = Math.min(headingLevel + 1, 6) as HeadingLevel;
@@ -195,7 +195,7 @@ export function Personalization({
   cards?: RegisteredCard[];
   esim?: string | EsimDetails;
   journey?: string | Journey;
-  onAddCard: () => void;
+  onAddCard?: () => void;
   onDiscoverCards?: () => void;
   /** 항공편 등록 안내 버튼 동작. 등록한 여정도 없고 이 값도 없으면(비로그인 등) 항공편 영역을 그리지 않습니다. */
   onAddJourney?: () => void;

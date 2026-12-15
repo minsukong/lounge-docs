@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { sampleCards } from "./home-media";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { fn } from "storybook/test";
 import { ArrowRight, Download } from "lucide-react";
@@ -11,7 +12,7 @@ const cards = [
   {
     id: "sh",
     name: "신한카드 The BEST-F (SKYPASS)",
-    image: new URL("../dev/assets/card-sh-best.png", import.meta.url).href,
+    image: sampleCards.shinhan,
     allowance: "회수 제한 없음",
     uses: "사용 5회",
     cta: "전세계 라운지 받기",
@@ -20,7 +21,7 @@ const cards = [
   {
     id: "samsung",
     name: "메리어트 본보이 더 프레스티지™ 삼성카드",
-    image: new URL("../dev/assets/card-marriott.png", import.meta.url).href,
+    image: sampleCards.marriott,
     allowance: "월 6회 / 연 12회",
     uses: "사용 3회",
     cta: "이용권 보기",
@@ -29,7 +30,7 @@ const cards = [
   {
     id: "woori",
     name: "우리카드 다이너스클럽 포인트",
-    image: new URL("../dev/assets/card-diners.png", import.meta.url).href,
+    image: sampleCards.diners,
     allowance: "월 6회 / 연 12회",
     uses: "사용 3회",
     cta: "이용권 받기",

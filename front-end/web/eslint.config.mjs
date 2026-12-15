@@ -50,7 +50,7 @@ export default defineConfig([
   {
     name: "lounge/production-import-boundary",
     files: ["src/**/*.{ts,tsx}"],
-    ignores: ["src/dev/**", "src/test/**", "src/app/preview/**", "src/**/*.stories.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
+    ignores: ["src/dev/**", "src/test/**", "src/**/*.stories.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
     rules: {
       "no-restricted-imports": ["error", {
         patterns: [{

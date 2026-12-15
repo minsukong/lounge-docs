@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { sampleProducts } from "./home-media";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { FavoriteButton } from "./favorite-button";
 import {
@@ -17,34 +18,34 @@ const samples = [
   {
     name: "전세계 라운지 이용권",
     price: unit("35,000", "부터"),
-    photo: new URL("../dev/assets/world-lounge.jpg", import.meta.url).href,
+    photo: sampleProducts.worldLounge,
   },
   {
     name: "마티나 골드 이용권",
     price: unit("45,000", "원"),
     original: "77,000원",
     discount: "42%",
-    photo: new URL("../dev/assets/matina.jpg", import.meta.url).href,
+    photo: sampleProducts.matina,
   },
   {
     name: "공항 직통열차 예매권",
     price: unit("12,000", "원"),
     original: "13,000원",
     discount: "8%",
-    photo: new URL("../dev/assets/express-train.jpg", import.meta.url).href,
+    photo: sampleProducts.expressTrain,
   },
   {
     name: "더라운지 eSIM",
     price: unit("4,600", "부터"),
     badge: "최대 37% 할인",
-    photo: new URL("../dev/assets/esim.jpg", import.meta.url).href,
+    photo: sampleProducts.esim,
   },
   {
     name: "국내라운지 이용권",
     original: "89,000원",
     discount: "42%",
     price: unit("35,000", "원"),
-    photo: new URL("../dev/assets/lounge.jpg", import.meta.url).href,
+    photo: sampleProducts.lounge,
   },
 ];
 function Sample({ item }: { item: (typeof samples)[number] }) {
