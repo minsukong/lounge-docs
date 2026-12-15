@@ -20,7 +20,7 @@ export function SocialButtons({ providers, intent, recent, onSelect }: {
   onSelect: (provider: SocialProvider) => void;
 }) {
   return (
-    <div className="flex w-full flex-col gap-3">
+    <div className="flex w-full flex-col gap-2">
       {providers.map((provider) => (
         <SocialLoginButton
           key={provider}

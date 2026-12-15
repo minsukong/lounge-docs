@@ -66,7 +66,7 @@ export function PinScreen({ mode, filledSlots = 0, onAction }: {
             {digit}
           </button>
         ))}
-        <button type="button" className={keyClass} onKeyDown={handleKeys} onClick={() => setPin("")}>전체삭제</button>
+        <button type="button" className={cn(keyClass, "font-medium")} onKeyDown={handleKeys} onClick={() => setPin("")}>전체삭제</button>
         <button type="button" className={cn(keyClass, "font-medium")} onKeyDown={handleKeys} onClick={() => enter("0")}>0</button>
         <button type="button" aria-label="한 자리 삭제" className={cn(keyClass, "grid place-content-center")} onKeyDown={handleKeys} onClick={() => setPin((current) => current?.slice(0, -1) ?? "")}>
           <LoungeIcon name="delete" className="size-6" aria-hidden />

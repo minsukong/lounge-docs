@@ -41,7 +41,7 @@ export function MemberTypeScreen({ onAction }: { onAction: AuthActionHandler }) 
 export function SignupMethod({ member, onAction }: { member: MemberType; onAction: AuthActionHandler }) {
   return (
     <div className="flex flex-col gap-9 py-5">
-      <AuthHeading className={member === "foreign" ? "text-left" : undefined}>가입 방법을 선택해주세요.</AuthHeading>
+      <AuthHeading>가입 방법을 선택해주세요.</AuthHeading>
       <SocialButtons
         providers={member === "foreign" ? internationalProviders : allProviders}
         intent="signup"
@@ -110,7 +110,7 @@ export function ExistingAccount({ joinedAt, maskedId, onAction }: {
         {joinedAt && <div className="flex gap-1"><dt>가입일</dt><dd>: <strong>{joinedAt}</strong></dd></div>}
         <div className="flex gap-1"><dt>아이디</dt><dd>: <strong className="break-all">{maskedId}</strong></dd></div>
       </dl>
-      <div className="flex flex-col gap-3">
+      <div className="flex flex-col gap-2">
         <Button type="button" onClick={() => onAction({ type: "back-to-login" })}>로그인하러가기</Button>
         <Button type="button" variant="secondary" onClick={() => onAction({ type: "show-recovery", kind: "reset-password" })}>비밀번호 찾기 &gt;</Button>
       </div>

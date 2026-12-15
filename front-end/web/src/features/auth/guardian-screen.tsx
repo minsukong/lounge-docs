@@ -38,7 +38,7 @@ export function GuardianScreen({ view, onAction }: {
             {limits.map(({ value, label }) => (
               <label key={value} htmlFor={limitId + "-" + value} className="relative cursor-pointer">
                 <input id={limitId + "-" + value} type="radio" name="monthlyLimit" value={value} checked={limit === value} onChange={() => setLimit(value)} className="peer sr-only" />
-                <span className="grid h-10 place-items-center rounded-sm border border-primary text-primary peer-checked:bg-primary/10 peer-focus-visible:outline-2 peer-focus-visible:outline-ring">{label}</span>
+                <span className="grid h-10 place-items-center rounded-sm border border-primary font-medium text-primary peer-checked:bg-primary/10 peer-focus-visible:outline-2 peer-focus-visible:outline-ring">{label}</span>
               </label>
             ))}
           </div>

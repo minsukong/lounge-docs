@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { Button } from "@lounge/ui/button";
 import { AuthField, PasswordPair, passwordRules } from "./auth-fields";
-import { AuthActions, AuthTabs, AuthTextButton } from "./auth-layout";
+import { AuthActions, AuthHeading, AuthTabs, AuthTextButton } from "./auth-layout";
 import { RecoveryResult } from "./recovery-result";
 import { useCountdown, VerificationCodeField } from "./verification-code";
 import type { AuthActionHandler, AuthView, Channel, ContactFields, RecoveryKind, VerificationView } from "./auth.types";
@@ -56,12 +56,11 @@ function RecoveryContactForm({ kind, channel, verification, onAction }: Recovery
   }
 
   const stacked = isRequest && (verification.stacked ?? channel === "email");
-  const compact = isPassword && channel === "email" && verification.step === "verify";
   const contactAction = isRequest && !stacked ? <Button type="submit" variant="secondary">인증번호 발송</Button> : undefined;
   return (
     <>
       <p className="pt-5 text-center font-bold">{intro}<br className="hidden min-[21.875rem]:block" />{" "}{description}</p>
-      <form className={compact ? "mt-7 flex flex-col gap-2" : "mt-9 flex flex-col gap-2"} noValidate onSubmit={handleSubmit(({ code, ...destination }) => {
+      <form className="mt-9 flex flex-col gap-2" noValidate onSubmit={handleSubmit(({ code, ...destination }) => {
         if (isRequest) sendCode(destination);
         else if (remaining !== 0) onAction({ type: "confirm-code", purpose: kind, channel, code, destination });
       })}>
@@ -103,15 +102,14 @@ function RecoveryContactForm({ kind, channel, verification, onAction }: Recovery
   );
 }
 
-function ResetPassword({ accountId, channel, onAction }: { accountId: string; channel: Channel; onAction: AuthActionHandler }) {
+function ResetPassword({ accountId, onAction }: { accountId: string; onAction: AuthActionHandler }) {
   const { register, handleSubmit, getValues, formState: { errors } } = useForm<{ password: string; confirmation: string }>();
   return (
     <form className="flex flex-1 flex-col" noValidate onSubmit={handleSubmit(({ password }) => onAction({ type: "reset-password", password }))}>
-      <div className="mt-5 text-center leading-[1.625rem]">
-        <p className="font-bold">{accountId}</p>
-        <p>새 비밀번호를 입력해주세요.</p>
-      </div>
-      <div className={channel === "email" ? "mt-7" : "mt-9"}>
+      <AuthHeading className="mt-5 leading-[1.3] font-normal">
+        <strong>{accountId}</strong><br />새 비밀번호를 입력해주세요.
+      </AuthHeading>
+      <div className="mt-9">
         <PasswordPair
           password={register("password", passwordRules)}
           confirmation={register("confirmation", { validate: (value) => value === getValues("password") || "비밀번호가 일치하지 않습니다." })}
@@ -141,7 +139,7 @@ export function RecoveryScreen({ view, onAction }: {
       content = <RecoveryResult accounts={verification.step === "found" ? verification.accounts : undefined} onAction={onAction} />;
       break;
     case "reset":
-      content = <ResetPassword channel={channel} accountId={verification.accountId} onAction={onAction} />;
+      content = <ResetPassword accountId={verification.accountId} onAction={onAction} />;
       break;
     default:
       content = <RecoveryContactForm key={channel + verification.step} verification={verification} channel={channel} kind={view.kind} onAction={onAction} />;

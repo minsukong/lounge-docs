@@ -26,7 +26,7 @@ export function LoginPicker({ view, onAction }: {
     <div className="flex flex-1 flex-col pt-5">
       <AuthTabs label="로그인 유형" options={audienceOptions} value={audience} onChange={setAudience}>
         <div className="flex flex-col gap-9 pt-5 pb-5">
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-2">
             <Button type="button" variant="secondary" className="relative" onClick={() => onAction({ type: "biometric", intent: "login" })}>
               <LoungeIcon name="fingerprint" className="absolute left-5 size-4" aria-hidden />
               생체인증

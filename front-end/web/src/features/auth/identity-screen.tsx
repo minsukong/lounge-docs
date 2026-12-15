@@ -36,7 +36,7 @@ export function IdentityScreen({ subject = "member", onAction }: {
 }) {
   return (
     <div className="flex flex-col gap-9 py-5">
-      <AuthHeading className={subject === "guardian" ? "-mb-2" : undefined}>본인확인을 해주세요.</AuthHeading>
+      <AuthHeading>본인확인을 해주세요.</AuthHeading>
       <ul className="flex flex-wrap justify-center gap-x-2 gap-y-7">
         {identityMethods.map(({ method, label }) => (
           <li key={method} className="w-[calc((100%-1rem)/3)] max-w-[6.25rem]">
