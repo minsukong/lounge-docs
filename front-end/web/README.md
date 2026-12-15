@@ -18,7 +18,7 @@ Node.js 22.12 이상에서 의존성 설치는 `front-end/`의 `npm ci`로 수�
 
 - `/`에서 Storybook의 `Screens/메인/홈 → 여정 등록 후`와 같은 `HomeScreen`과 예시 데이터를 사용합니다.
 - 공통 레이아웃, 로딩·라우트 오류·전역 오류·404 화면과 viewport·Safe Area 기본 스타일
-- Storybook의 `Foundations/Preview`와 `Foundations/Tokens`에서 공통 UI와 변수를 확인하고, `App/Routes`에서 운영 기본 화면을 확인합니다.
+- Storybook의 `Foundations/Preview`와 `Foundations/Tokens`에서 공통 UI와 변수를 확인하고, `App/Routes`에서 로딩·오류·404를 확인합니다.
 
 인계된 서비스 화면의 메뉴·폼 흐름과 인증·API·Native Bridge는 관련 화면과 계약의 작업 카드에서 진행합니다.
 
