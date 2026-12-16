@@ -60,8 +60,9 @@ function CardCollection({
           카드등록
         </button>
       </header>
-      {/* 카드가 한 장씩 맞춰 멈추는 넘기기 목록(공통 Swiper). 다음 카드가 살짝 보이도록 카드 폭을 18.75rem(최대 94%)로 둡니다. */}
-      <Swiper fade opts={{ align: "start", containScroll: "trimSnaps" }} aria-label="등록한 카드" className="grid gap-4">
+      {/* 카드가 한 장씩 맞춰 멈추는 넘기기 목록(공통 Swiper). 다음 카드가 살짝 보이도록 카드 폭을 18.75rem(최대 94%)로 둡니다.
+          처음과 끝은 본문 여백에 맞춰 멈추고, 넘기는 동안에는 양옆 카드가 화면 끝까지 보이고, 남은 쪽 끝은 흰색으로 흐려집니다(Swiper bleed·fade). */}
+      <Swiper fade bleed opts={{ align: "start", containScroll: "trimSnaps" }} aria-label="등록한 카드" className="grid min-w-0 gap-4">
         <SwiperContent className="-ml-3">
           {cards.map((c, index) => (
             <SwiperSlide key={c.id} aria-label={`${index + 1} / ${cards.length}`} className="w-[18.75rem] max-w-[94%] basis-auto pl-3">
@@ -247,7 +248,7 @@ export function Personalization({
         onAddJourney && <button
           type="button"
           onClick={onAddJourney}
-          className="flex min-h-[9.375rem] items-center justify-between gap-2 rounded-md border bg-muted/50 p-5 text-left"
+          className="flex min-h-[9.375rem] items-center justify-between gap-2 rounded-md bg-muted/50 p-5 text-left"
         >
           <span className="flex min-w-0 flex-col gap-3 text-base">
             <span>항공편 등록하시면,</span>

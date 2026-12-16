@@ -42,7 +42,7 @@ UI를 먼저 만들고 기능별로 묶는 과정에서 다음 기준으로 파�
 - 탭은 `packages/ui`의 `Tabs` 하나를 씁니다(`variant` underline/default, 목록 폭을 나눠 채우면 `fill`, 제어형은 `value`·`onValueChange`). 로그인 유형 선택처럼 화면마다 탭을 따로 만들지 않습니다. 주소가 바뀌는 메뉴는 탭이 아니라 `nav` 링크로 만듭니다([접근성 기준](accessibility.md#시맨틱-마크업)).
 - 이름은 큰 개념을 앞에 둡니다(`BannerSwiper` O, `HeroBanner` X). 부득이 파일을 나눌 때도 `banner-*.tsx`처럼 같은 접두어로 시작해 목록에서 나란히 보이게 합니다.
 - 새 컴포넌트를 만들기 전에 같은 종류의 기존 컴포넌트와 Storybook 폴더(Components/A, B, H–I 등)를 먼저 찾고, 있으면 그 파일에 변형이나 부품으로 추가합니다. Storybook 폴더를 새로 만들지 않습니다.
-- 가로로 잘리는 콘텐츠(가로 스크롤 목록, 다음 카드가 걸쳐 보이는 Swiper, 화살표 Carousel)에는 공통 끝 흐림을 넣습니다. 더 볼 내용이 오른쪽에 남아 있을 때만 그라데이션이 보이고 끝에 닿으면 사라집니다. 직접 `after:` 그라데이션을 만들지 말고 `ScrollAreaHorizontal`(기본 켜짐), `<Swiper fade>`, 또는 `edge-fade.css`의 `lounge-edge-fade` 클래스 + `data-edge-fade-end`를 씁니다. 바탕색이 배경과 다르면 `--scroll-fade` 변수로 맞춥니다. 한 장씩 꽉 차게 넘기는 배너 Swiper(히어로·광고·안내)는 잘리는 콘텐츠가 없으므로 넣지 않습니다.
+- 좌우로 스크롤되며 옆 콘텐츠가 살짝 걸쳐 보여 "더 있다"는 힌트를 주는 곳(GNB 같은 가로 스크롤 목록, 다음 카드가 걸쳐 보이는 Swiper, 화살표 Carousel)에는 공통 그라데이션(양쪽 흐림)을 넣습니다. 그라데이션 색은 상황에 따라 그 영역의 바탕색에 맞춥니다(기본은 배경색, 바탕이 다르면 `--scroll-fade`로 지정). 더 볼 내용이 왼쪽·오른쪽에 남아 있을 때만 그쪽 그라데이션이 보이고 끝에 닿으면 사라집니다. 직접 `before:`/`after:` 그라데이션을 만들지 말고 `ScrollAreaHorizontal`(기본 켜짐), `<Swiper fade>`, 또는 `edge-fade.css`의 `lounge-edge-fade` 클래스 + `data-edge-fade-start`/`data-edge-fade-end`를 씁니다. 본문 여백 밖까지 카드를 그리는 목록(메인 내 카드)은 `<Swiper fade bleed>`로 두고, 바깥 본문 틀에 `overflow-x-clip`과 `--bleed-inset`(좌우 여백 값)을 줍니다. 그러면 처음과 끝은 여백에 맞춰 멈추고, 넘기는 동안 카드와 흐림이 화면 끝까지 갑니다. 한 장씩 꽉 차게 넘기는 배너 Swiper(히어로·광고·안내)는 잘리는 콘텐츠가 없으므로 넣지 않습니다.
 
 ## 화면 폭과 반응형
 

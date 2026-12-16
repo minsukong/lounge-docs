@@ -97,8 +97,8 @@ function HomeBody({
           ))}
         </BannerSwiper>
       )}
-      {/* 아래 여백은 화면 틀(AppLayout)이 플로팅 버튼 기준으로 둡니다. 좌우 여백은 화면 폭에 따라 20px → 40px(Figma Tablet)로 넓어집니다(@lounge/ui fluid.css). */}
-      <div className="flex flex-col gap-9 px-(--fluid-gutter) pt-5">
+      {/* 아래 여백은 화면 틀(AppLayout)이 플로팅 버튼 기준으로 둡니다. 좌우 여백은 화면 폭에 따라 20px → 40px(Figma Tablet)로 넓어집니다(@lounge/ui fluid.css). 내 카드처럼 여백 밖까지 그리는 넘기기 목록은 이 틀의 가로 overflow-x-clip이 화면 끝에서 잘라 내고, 흐림은 --bleed-inset(좌우 여백)만큼 바깥 화면 끝에 놓입니다. */}
+      <div className="flex flex-col gap-9 overflow-x-clip px-(--fluid-gutter) pt-5 [--bleed-inset:var(--fluid-gutter)]">
         {member ? <>{myTravel}{serviceMenu}</> : <>{serviceMenu}{myTravel}</>}
         <HomeProducts
           heading={member ? <><span className="text-primary">{member.name}</span>님께 추천하는 서비스</> : "더라운지 BEST 상품"}

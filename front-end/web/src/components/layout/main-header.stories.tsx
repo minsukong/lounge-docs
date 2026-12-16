@@ -15,7 +15,7 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-export const Default: Story = { name: "기본(라운지 선택)" };
+export const Default: Story = { name: "기본(홈 선택)" };
 export const OtherMenu: Story = { name: "다른 메뉴 선택", args: { currentMenu: mainMenuItems[2].href } };
 /** 비로그인: 주문조회·검색·장바구니. 태블릿(md) 이상에서는 알림·로그인 아이콘이 더 나옵니다. */
 export const Guest: Story = { name: "비로그인", args: { signedIn: false, ticketCount: 0, unread: true } };

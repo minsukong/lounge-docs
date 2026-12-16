@@ -53,9 +53,10 @@ export function Carousel({ slides, orientation = "horizontal", spacing = "defaul
         <LoungeIcon name={vertical ? "arrow-up" : "arrow-left"} />
       </Button>
       <div className="min-w-0 flex-1">
-        {/* 가로형은 뒤에 슬라이드가 남아 있으면 공통 끝 흐림을 보여 줍니다. */}
+        {/* 가로형은 앞뒤에 슬라이드가 남아 있으면 공통 양쪽 흐림을 보여 줍니다. */}
         <div
           className={vertical ? undefined : "lounge-edge-fade relative"}
+          data-edge-fade-start={!vertical && position > 0 ? "" : undefined}
           data-edge-fade-end={!vertical && !atEnd ? "" : undefined}
         >
           <div

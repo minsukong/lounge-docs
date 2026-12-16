@@ -92,7 +92,7 @@ function ScrollBar({ orientation }: { orientation: "vertical" | "horizontal" }) 
 }
 
 type ScrollAreaHorizontalProps = Omit<ScrollAreaProps, "scrollbars" | "dragScroll"> & {
-  /** 오른쪽에 더 볼 내용이 남아 있을 때 끝을 흐리게 처리합니다. 바탕색이 다르면 --scroll-fade 변수로 맞춥니다. */
+  /** 왼쪽·오른쪽에 더 볼 내용이 남아 있을 때 그쪽 끝을 흐리게 처리합니다. 바탕색이 다르면 --scroll-fade 변수로 맞춥니다. */
   fade?: boolean;
 };
 
