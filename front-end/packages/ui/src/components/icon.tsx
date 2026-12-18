@@ -182,6 +182,7 @@ const assetIcons = {
   "support": styles.art,
   "ticket": styles.mask,
   "ticket-active": styles.mask,
+  "ticket-fill": styles.mask,
 };
 
 export type LoungeIconName = keyof typeof lineIcons | keyof typeof assetIcons;

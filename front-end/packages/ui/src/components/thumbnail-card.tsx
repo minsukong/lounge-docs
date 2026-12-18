@@ -38,7 +38,8 @@ export function ThumbnailCard({
         {image}
         {badge && (
           <span className="absolute top-2 right-2 inline-flex h-[1.375rem] items-center rounded-sm bg-[#a98a62] px-2 text-[0.6875rem] leading-normal font-medium text-white">
-            {badge}
+            {/* 글꼴 줄 높이(OS마다 다름) 대신 대문자 높이~기준선으로 잘라 가운데 맞춤합니다. Windows에서 글자가 위로 뜨던 문제 */}
+            <span className="[text-box:trim-both_cap_alphabetic]">{badge}</span>
           </span>
         )}
         {favorite && <div className="absolute right-2 bottom-2 flex">{favorite}</div>}

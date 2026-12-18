@@ -60,7 +60,8 @@ export function AppLayout({ header, footer, floating, children, className, width
         />
       </main>
       <div className={cn("relative shrink-0", !footer && "pb-[env(safe-area-inset-bottom)]")}>
-        <div ref={floatingStack} className="absolute right-5 bottom-full mb-3 flex flex-col items-end gap-2">
+        {/* 플로팅 버튼은 본문 위 요소(가로 스크롤 흐림 z-1 등)보다 위에 둡니다. */}
+        <div ref={floatingStack} className="absolute right-5 bottom-full z-20 mb-3 flex flex-col items-end gap-2">
           {floating}
           {scrolled && (
             <FloatingButton

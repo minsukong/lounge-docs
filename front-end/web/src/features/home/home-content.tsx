@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight, Download } from "lucide-react";
+import { Download, QrCode } from "lucide-react";
 import { BannerHighlight, bannerHeroBackgrounds } from "@lounge/ui/banner";
 import { Button } from "@lounge/ui/button";
 import { LoungeIcon } from "@lounge/ui/icon";
@@ -45,12 +45,12 @@ const recommendedProducts: HomeScreenProps["products"] = [
 
 function TicketAction({ label, issued }: { label: string; issued?: boolean }) {
   return (
-    <Button size="xs" variant="outline" className="w-full justify-between bg-muted/50 text-sm">
+    <Button size="xs" variant="ghost" className="w-full justify-between bg-sidebar px-3 text-sm [&_svg:not([class*='size-'])]:size-[1.125rem]">
       <span className="inline-flex items-center gap-1">
-        <LoungeIcon name="ticket" size={18} aria-hidden className="text-primary" />
+        <LoungeIcon name="ticket-fill" size={18} aria-hidden className="text-primary" />
         {label}
       </span>
-      {issued ? <ArrowRight aria-hidden /> : <Download aria-hidden />}
+      {issued ? <QrCode aria-hidden strokeWidth={1.5} /> : <Download aria-hidden strokeWidth={1.5} />}
     </Button>
   );
 }

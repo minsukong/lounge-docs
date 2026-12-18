@@ -65,4 +65,5 @@
 .search { --glyph: url("./assets/header/IconSearch.svg"); }
 .ticket { --glyph: url("./assets/bottom-ticket.svg"); }
 .ticket-active { --glyph: url("./assets/bottom-ticket-active.svg"); }
+.ticket-fill { --glyph: url("./assets/ticket-fill.svg"); }
 :global(.dark) .notice, :global(.dark) .partner, :global(.dark) .support, :global(.dark) .guide { filter: invert(1); }
