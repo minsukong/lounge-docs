@@ -25,12 +25,14 @@ type DatePickerProps = Omit<ComponentPropsWithRef<"input">, "type" | "value" | "
   defaultTime?: string;
   onTimeChange?: (time: string) => void;
   captionLayout?: "label" | "dropdown";
+  /** field는 입력칸 모양(2026.12.16)입니다. 기간 조회처럼 두 칸을 나란히 놓을 때 부모 폭을 채웁니다. */
+  appearance?: "button" | "field";
 };
 
 export function DatePicker({
   value, defaultValue = "", label, defaultMonth, defaultOpen = false, locale = "ko-KR",
   mode = "single", range, defaultRange, onRangeChange, endName, timeLabel = "시간", timeName,
-  time, defaultTime, onTimeChange, captionLayout, placeholder = "날짜 선택",
+  time, defaultTime, onTimeChange, captionLayout, appearance = "button", placeholder = "날짜 선택",
   onChange, className, min, max, disabled, readOnly, id, ref, ...inputProps
 }: DatePickerProps) {
   const autoId = useId();
@@ -60,6 +62,7 @@ export function DatePicker({
   }, [defaultValue, defaultRange, inputProps.form]);
 
   function format(date: string) {
+    if (appearance === "field") return date.replaceAll("-", ".");
     const day = new Date(date + "T12:00:00");
     return Number.isNaN(day.getTime()) ? placeholder : new Intl.DateTimeFormat(locale, { dateStyle: "long" }).format(day);
   }
@@ -87,8 +90,8 @@ export function DatePicker({
   }
 
   return (
-    <div className="flex max-w-full flex-wrap items-start gap-5">
-      <div className="grid min-w-0 max-w-full gap-2">
+    <div className={cn("flex max-w-full flex-wrap items-start gap-5", appearance === "field" && "w-full")}>
+      <div className={cn("grid min-w-0 max-w-full gap-2", appearance === "field" && "flex-1")}>
         {label && <label htmlFor={fieldId} className="text-sm font-medium">{label}</label>}
         {isRange ? <>
           <input ref={input} type="hidden" name={inputProps.name} form={inputProps.form} value={interval?.from || ""} disabled={disabled} />
@@ -102,7 +105,7 @@ export function DatePicker({
           <Popover.Trigger id={fieldId} aria-label={inputProps["aria-label"]} aria-labelledby={inputProps["aria-labelledby"]}
             aria-describedby={inputProps["aria-describedby"]} aria-invalid={inputProps["aria-invalid"]}
             disabled={disabled || readOnly} render={<Button type="button" variant="secondary" />}
-            className={cn("flex max-w-full justify-start", isRange ? "min-w-60" : withTime ? "w-[13.25rem] justify-between" : "min-w-44", className)}>
+            className={cn("flex max-w-full justify-start", isRange ? "min-w-60" : withTime ? "w-[13.25rem] justify-between" : appearance === "field" ? "w-full min-w-0 border-ring aria-invalid:border-destructive bg-background px-2.5 text-sm font-normal text-foreground" : "min-w-44", className)}>
             {isRange && <LoungeIcon name="calendar-days" size={16} aria-hidden />}{text}{withTime && <LoungeIcon name="chevron-down" size={16} aria-hidden />}
           </Popover.Trigger>
           <Popover.Portal><Popover.Positioner align="start" sideOffset={3} className="z-50">

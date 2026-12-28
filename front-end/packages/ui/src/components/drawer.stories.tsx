@@ -3,7 +3,7 @@ import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription, D
 import { Field } from "./field";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { Button } from "./button";
-import { Drawer, DrawerBody, DrawerClose, DrawerDescription, DrawerPanel, DrawerTitle, DrawerTrigger } from "./drawer";
+import { Drawer, DrawerSheet, DrawerBody, DrawerClose, DrawerDescription, DrawerPanel, DrawerTitle, DrawerTrigger } from "./drawer";
 import { DrawerExample } from "../dev/overlay-examples";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 const meta = { title: "Components/D–F/Drawer", component: Drawer, tags: ["autodocs"], args: { swipeDirection: "right", children: <>
@@ -55,6 +55,9 @@ function subscribeToWidth(notify: () => void) {
   query.addEventListener("change", notify);
   return () => query.removeEventListener("change", notify);
 }
+
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const Sheet: StoryObj<typeof meta> = { name: "앱 하단 시트", tags: ["open-state"], render: () => <DrawerSheet open onClose={() => {}} title="조회 기간" description="기간을 골라 주세요." footer={<><Button size="lg" variant="secondary">취소</Button><Button size="lg">확인</Button></>}><p className="text-sm">시트 본문</p></DrawerSheet>, parameters: { design: figmaDesign(["8475-563", "앱 하단 시트"]) } };
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-3059", "Sheet"]) };

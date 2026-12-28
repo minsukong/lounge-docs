@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { useCallback, useState } from "react";
 import { Button } from "./button";
-import { Toast } from "./toast";
+import { Snackbar, Toast } from "./toast";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 function Example({status}: {status?: "success" | "error" | "info" | "warning"}) {
@@ -41,6 +41,9 @@ export const PromiseResult: Story = {
     <Toast status={status ?? undefined} message={status === "pending" ? "이벤트 생성 중…" : status === "success" ? "이벤트가 생성됐습니다." : ""} onDismiss={close} /></>;
   },
 };
+
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const SnackbarStatus: Story = { name: "스낵바 (화면 아래 알림)", render: () => <div className="grid gap-3"><Snackbar status="success">카드를 삭제했어요.</Snackbar><Snackbar status="error">잠시 후 다시 시도해 주세요.</Snackbar></div>, parameters: { design: figmaDesign(["8903-5057", "스낵바 (화면 아래 알림)"]) } };
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7669", "Toast"]) };

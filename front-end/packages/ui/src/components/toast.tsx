@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { LoungeIcon } from "./icon";
 import { Button } from "./button";
+import { cn } from "../lib/utils";
 
 const icons = { success: "circle-check", info: "info", warning: "triangle-alert", error: "octagon-x", pending: "loader-circle" } as const;
 
@@ -35,6 +36,26 @@ export function Toast({ message, title, status, onDismiss, duration = 5000 }: {
           <Button variant="ghost" size="icon-sm" aria-label="닫기" className="shrink-0" onClick={onDismiss}><LoungeIcon name="x" aria-hidden className="size-4 text-muted-foreground" /></Button>
         </div>
       )}
+    </div>
+  );
+}
+
+/**
+ * 화면 아래쪽 버튼 위에 잠깐 띄우는 어두운 안내 줄(Figma Snackbar). 놓을 자리는 화면이 정합니다(SubLayout의 notice).
+ * 스스로 사라지는 시간은 기획 확정 전이라 화면에서 정합니다.
+ */
+export function Snackbar({ children, status, action, className }: {
+  children: ReactNode;
+  status?: "success" | "error";
+  /** 오른쪽 글자 버튼(예: 재시도) */
+  action?: { label: string; onClick?: () => void };
+  className?: string;
+}) {
+  return (
+    <div role={status === "error" ? "alert" : "status"} className={cn("flex w-full items-center gap-2 rounded-sm bg-[#333d4b] px-4 py-2 text-sm leading-normal font-medium text-white shadow-lg motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-2", className)}>
+      {status === "success" && <span aria-hidden className="grid size-4 shrink-0 place-items-center rounded-full bg-[#79c98b] text-accent-foreground"><LoungeIcon name="check" size={12} strokeWidth={3} /></span>}
+      <p className="min-w-0 flex-1">{children}</p>
+      {action && <button type="button" onClick={action.onClick} className="shrink-0 rounded-sm px-2 py-1.5 underline underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-white">{action.label}</button>}
     </div>
   );
 }

@@ -8,6 +8,7 @@
 :root {
   --fluid-gutter: clamp(1.25rem, 0.0573rem + 5.0891cqi, 2.5rem); /* 본문 좌우 여백 20→40px */
   --fluid-banner-title: clamp(1rem, 0.5229rem + 2.0356cqi, 1.5rem); /* 배너 메인 타이틀 16→24px */
+  --fluid-banner-info-title: clamp(1.125rem, 0.7672rem + 1.5267cqi, 1.5rem); /* 안내 배너 제목 18→24px */
   --fluid-banner-sub: clamp(0.75rem, 0.3922rem + 1.5267cqi, 1.125rem); /* 배너 서브 12→18px */
   --fluid-banner-hero-title: clamp(1.375rem, 0.7786rem + 2.5445cqi, 2rem); /* 히어로 문구 22→32px */
   --fluid-banner-art: clamp(3.5rem, 1.8302rem + 7.1247cqi, 5.25rem); /* 배너 그림 56→84px */

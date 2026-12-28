@@ -5,7 +5,8 @@ import { useForm } from "react-hook-form";
 import { Button } from "@lounge/ui/button";
 import { AuthField } from "./auth-fields";
 import { AuthActions, AuthHeading } from "./auth-layout";
-import { useCountdown, VerificationCodeField } from "./verification-code";
+import { useCountdown } from "@lounge/ui/use-countdown";
+import { VerificationCodeField } from "./verification-code";
 import type { AuthActionHandler, AuthView, ProfileDetails } from "./auth.types";
 
 type Detail = { label: string; value?: ReactNode };

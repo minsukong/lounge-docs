@@ -34,7 +34,7 @@ export function SalesChannelHeader({
   );
   return (
     <header
-      className={cn("bg-background text-foreground", !brand && "border-b")}
+      className={cn("bg-background text-foreground", !brand && desktop && "border-b")}
     >
       <div
         className={cn(
@@ -42,7 +42,7 @@ export function SalesChannelHeader({
           desktop ? "h-20 max-w-[90rem]" : "h-12 px-5",
           brand
             ? "grid-cols-[minmax(0,1fr)_auto]"
-            : "grid-cols-[1fr_minmax(0,auto)_1fr]",
+            : desktop ? "grid-cols-[1fr_minmax(0,auto)_1fr]" : "grid-cols-[auto_minmax(0,1fr)_auto]",
         )}
       >
         {brand ? (
@@ -51,8 +51,8 @@ export function SalesChannelHeader({
           </div>
         ) : (
           <>
-            <div className="justify-self-start">{leading}</div>
-            <Heading level={headingLevel} className="truncate text-center text-sm font-bold">{title}</Heading>
+            <div className={cn("justify-self-start", !desktop && leading && "-ms-1")}>{leading}</div>
+            <Heading level={headingLevel} className={cn("truncate font-bold", desktop ? "text-center text-sm" : "text-lg leading-tight", !desktop && leading && "ps-1")}>{title}</Heading>
           </>
         )}
         <div className={cn("flex items-center justify-end", desktop ? "gap-2.5" : "gap-2")}>{action}</div>
@@ -67,7 +67,7 @@ export function SalesChannelCartButton({ countLabel, className, ...props }: Omit
 }) {
   return (
     <Button variant="ghost" size="icon-sm" {...props} className={cn("relative", className)}>
-      <LoungeIcon name="shopping-cart" className="size-6" />
+      <LoungeIcon name="cart-bag" className="size-6" />
       {countLabel && (
         <span aria-hidden className="absolute top-0 left-(--sales-header-cart-count-offset) grid size-(--sales-header-cart-count-size) place-items-center rounded-full bg-(--sales-header-cart-count-background) text-(length:--sales-header-action-font-size) leading-none font-semibold text-white">
           {countLabel}

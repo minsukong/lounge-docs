@@ -17,6 +17,8 @@ export type HomeInfoBanner = {
   text: string;
   artwork: "points" | "location";
   href?: string;
+  /** 배경색(운영 콘텐츠 값) */
+  background?: string;
 };
 
 type PersonalizationProps = Omit<ComponentProps<typeof Personalization>, "headingLevel">;
@@ -41,7 +43,7 @@ function InfoBanners({ label, banners }: { label: string; banners: HomeInfoBanne
   return (
     <BannerSwiper type="info" aria-label={label}>
       {banners.map((banner) => (
-        <Banner key={banner.heading} variant="info" heading={banner.heading} headingLevel={2} artwork={<BannerArtwork kind={banner.artwork} />}>
+        <Banner key={banner.heading} variant="info" heading={banner.heading} headingLevel={2} background={banner.background} artwork={<BannerArtwork kind={banner.artwork} />}>
           {banner.text}
         </Banner>
       ))}

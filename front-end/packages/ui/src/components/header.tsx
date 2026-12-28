@@ -24,12 +24,12 @@ export function Header({ title, leading, action, variant = "sub", headingLevel =
   );
 }
 
-/** 헤더 아이콘 버튼 종류 → 아이콘. cart·account는 Figma 공통 Header의 lucide shopping-bag·user-round(선 1.5)입니다. */
+/** 헤더 아이콘 버튼 종류 → 아이콘. cart는 Figma 새 장바구니 가방, account는 lucide user-round(선 1.5)입니다. */
 const headerActionIcons = {
   qr: "qr",
   search: "search",
   bell: "bell",
-  cart: "shopping-bag",
+  cart: "cart-bag",
   account: "user-round",
 } satisfies Record<string, LoungeIconName>;
 
@@ -50,7 +50,7 @@ export function HeaderAction({ icon, label, count, unread, ...props }: Omit<Reac
   </button>;
 }
 
-/** 헤더 오른쪽 글자 버튼(예: 비회원 주문조회). Figma Button Variant=Third·Size=xs에 회색 배경(muted)을 덮은 모양입니다. */
+/** 헤더 오른쪽 글자 버튼(예: 비회원 주문조회). Figma Button Variant=Third·Size=xs(흰 배경, 회색 테두리)입니다. */
 export function HeaderTextAction({ className, ...props }: Omit<React.ComponentProps<typeof Button>, "variant" | "size">) {
-  return <Button type="button" variant="outline" size="xs" {...props} className={cn("bg-muted hover:bg-muted", className)} />;
+  return <Button type="button" variant="outline" size="xs" {...props} className={cn("bg-background", className)} />;
 }

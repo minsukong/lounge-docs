@@ -6,18 +6,20 @@ import { cn } from "../lib/utils";
 
 type SwitchProps = Pick<Primitive.Root.Props, "disabled" | "checked" | "defaultChecked" | "name"> & {
   label: string;
+  /** 이름을 줄(ItemRow)에서 따로 보여 줄 때 숨기고 스크린 리더에만 읽힙니다. */
+  hideLabel?: boolean;
   description?: string;
   size?: "default" | "small";
   invalid?: boolean;
   onChange?: (value: boolean) => void;
 };
 
-export function Switch({ label, description, size = "default", invalid, onChange, ...props }: SwitchProps) {
+export function Switch({ label, hideLabel = false, description, size = "default", invalid, onChange, ...props }: SwitchProps) {
   const id = useId();
   const small = size === "small";
   return (
     <div className={cn("flex items-start justify-between gap-2 text-sm leading-normal", props.disabled && "opacity-50")}>
-      <div className="min-w-0 flex-1">
+      <div className={hideLabel ? "sr-only" : "min-w-0 flex-1"}>
         <label htmlFor={id} className="font-medium">{label}</label>
         {description && <p id={id + "-detail"} className="mt-0.5 text-muted-foreground">{description}</p>}
       </div>

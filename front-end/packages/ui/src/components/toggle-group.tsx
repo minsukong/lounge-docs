@@ -35,4 +35,30 @@ export function ToggleOptions({ options, icons, multiple = false, size, variant,
   );
 }
 
+/**
+ * 떨어져 놓인 알약·버튼 모양 선택지(검색 추천어, 상세검색 조건, 기간 선택). 좁으면 줄을 바꿉니다.
+ * multiple이 아니면 하나만 고를 수 있습니다. fill은 한 줄을 같은 폭으로 나눕니다.
+ */
+export function ToggleChips({ label, options, value, onChange, multiple = false, fill = false, size = "default", className, chipClassName }: {
+  label: string;
+  options: (string | { value: string; label: React.ReactNode })[];
+  value: string[];
+  onChange?: (value: string[]) => void;
+  multiple?: boolean;
+  fill?: boolean;
+  size?: keyof typeof sizes;
+  className?: string;
+  chipClassName?: string;
+}) {
+  return (
+    <ToggleGroup aria-label={label} multiple={multiple} value={value} onValueChange={(next) => onChange?.(next as string[])}
+      className={cn("flex gap-2", !fill && "flex-wrap", className)}>
+      {options.map((option) => {
+        const item = typeof option === "string" ? { value: option, label: option } : option;
+        return <Toggle key={item.value} value={item.value} size={size} className={cn(fill && "min-w-0 flex-1", chipClassName)}>{item.label}</Toggle>;
+      })}
+    </ToggleGroup>
+  );
+}
+
 export { ToggleGroup };

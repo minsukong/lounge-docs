@@ -28,6 +28,9 @@ export const Card: Story = { render: () => <section className="grid w-full max-w
   <Accordion items={[{"title":"어떤 구독 요금제가 있나요?","content":"입문형, 전문가형, 기업형 요금제가 있습니다. 요금제에 따라 저장공간, API 접근, 우선 지원 및 협업 기능이 달라집니다."},{"title":"요금은 어떻게 청구되나요?","content":"월간 및 연간 요금제를 제공합니다. 요금은 결제 주기 시작일에 청구되며 언제든 해지할 수 있습니다. 모든 요금제에 자동 백업과 연중무휴 지원, 무제한 팀원이 포함됩니다."},{"title":"구독을 어떻게 해지하나요?","content":"구독 설정에서 확인할 수 있습니다."}]} defaultValue={["어떤 구독 요금제가 있나요?"]} />
 </section> };
 
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const Section: Story = { name: "화면 폭 구역", args: { appearance: "section", multiple: true, defaultValue: ["이용안내"], items: [{ title: "이용안내", content: "라운지 이용시간은 각 라운지의 규정에 따릅니다." }, { title: "라운지 위치보기", content: "인천공항 제1여객터미널" }] }, parameters: { design: figmaDesign(["7996-55721", "화면 폭 구역"]) } };
+
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-451", "Accordion"]) };
 Multiple.parameters = { ...Multiple.parameters, design: figmaDesign(["5851-3932", "여러 항목"]) };

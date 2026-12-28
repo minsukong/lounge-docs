@@ -22,7 +22,7 @@ import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
 /*
  * 배너 글자·여백 기준: 모바일(375px) 값에서 태블릿(768px) 값까지 화면 폭에 따라 부드럽게 커집니다(fluid.css).
  * 태블릿 값은 모바일의 약 1.5배(Figma Tablet 7213-26768).
- * - 메인 타이틀(제목·CTA 본문): 16px → 24px, 히어로 문구 22px → 32px
+ * - 메인 타이틀(CTA 본문): 16px → 24px, 안내 배너 제목 18px → 24px, 히어로 문구 22px → 32px
  * - 서브(설명 문구): 12px → 18px
  * - 그림 56px → 84px, 안내 배너 안쪽 여백 24·16px → 36·24px, 높이 84px → 132px
  */
@@ -32,6 +32,8 @@ type BannerProps = ComponentProps<"aside"> & {
   headingLevel?: HeadingLevel;
   artwork?: ReactNode;
   actions?: ReactNode;
+  /** 배경색(운영 콘텐츠 값). 없으면 기본 회색. bannerInfoBackgrounds 예시 참고. */
+  background?: string;
 };
 
 export function Banner({
@@ -40,14 +42,17 @@ export function Banner({
   headingLevel = 3,
   artwork,
   actions,
+  background,
   children,
   className,
+  style,
   ...props
 }: BannerProps) {
   const centered = variant === "actions";
   return (
     <aside
       {...props}
+      style={background ? { backgroundColor: background, ...style } : style}
       className={cn(
         "relative w-full rounded-md bg-muted/50 text-foreground",
         centered
@@ -59,7 +64,7 @@ export function Banner({
       {centered && artwork}
       <div className={cn("min-w-0", centered ? "w-full" : "flex-1")}>
         {heading && (
-          <Heading level={headingLevel} className="text-(length:--fluid-banner-title) leading-normal font-bold">{heading}</Heading>
+          <Heading level={headingLevel} className={cn("leading-normal font-bold", centered ? "text-(length:--fluid-banner-title)" : "text-(length:--fluid-banner-info-title)")}>{heading}</Heading>
         )}
         <div
           className={
@@ -82,15 +87,16 @@ export function Banner({
 export function BannerArtwork({
   kind,
 }: {
-  kind: "affiliate" | "points" | "location";
+  kind: "affiliate" | "points" | "location" | "kakaopay";
 }) {
   const images = {
     affiliate: new URL("./assets/affiliate.png", import.meta.url).href,
     points: new URL("./assets/banner-points.png", import.meta.url).href,
     location: new URL("./assets/banner-location.png", import.meta.url).href,
+    kakaopay: new URL("./assets/banner-kakaopay.png", import.meta.url).href,
   };
   return (
-    <span aria-hidden className="block size-(--fluid-banner-art) shrink-0 bg-contain bg-center bg-no-repeat"
+    <span aria-hidden className={cn("block h-(--fluid-banner-art) shrink-0 bg-contain bg-center bg-no-repeat", kind === "kakaopay" ? "aspect-[4/3]" : "aspect-square")}
       style={{ backgroundImage: `url("${images[kind]}")` }}
     />
   );
@@ -102,6 +108,9 @@ export function BannerArtwork({
 
 /** Figma 히어로 배너(Banner_hero)에 쓰인 배경색 예시입니다. 배너마다 운영에서 정하는 콘텐츠 색입니다. */
 export const bannerHeroBackgrounds = ["#DDD9ED", "#E4D3D1", "#D8E4F3", "#D2DECA", "#DCE0E4"] as const;
+
+/** Figma 라운지 위치 배너에 쓰인 배경색 예시입니다. 운영에서 정하는 콘텐츠 색입니다. */
+export const bannerInfoBackgrounds = ["#F4F5F7", "#FDEFEC", "#FFF3DB", "#EAF6EC", "#F0FDFA"] as const;
 
 type BannerSwiperType = "hero" | "ad" | "info";
 const BannerSwiperContext = createContext<BannerSwiperType>("hero");

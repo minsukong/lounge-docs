@@ -67,6 +67,9 @@ export const Examples: Story = {
   ),
 };
 
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const InfoBox: Story = { name: "파란 안내 상자", render: () => <Alert variant="info" title="안내">등록한 카드는 마이페이지에서 관리할 수 있어요.</Alert>, parameters: { design: figmaDesign(["7996-54009", "파란 안내 상자"]) } };
+
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-546", "Alert"]) };
 Destructive.parameters = { ...Destructive.parameters, design: figmaDesign(["5851-3964", "위험 동작"]) };

@@ -49,6 +49,9 @@ export const WithInputGroup: StoryObj<typeof meta> = {
   ),
 };
 
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const Page: Story = { name: "화면 전체 빈 상태", render: () => <Empty variant="default"><EmptyHeader size="page" title="검색 결과가 없어요" icon={<LoungeIcon name="search" aria-hidden />}>다른 검색어로 다시 찾아보세요.</EmptyHeader></Empty>, parameters: { design: figmaDesign(["7332-66181", "화면 전체 빈 상태"]) } };
+
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-3160", "Outline"]) };
 Background.parameters = { ...Background.parameters, design: figmaDesign(["5851-11355", "배경"]) };

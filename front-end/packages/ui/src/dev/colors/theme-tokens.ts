@@ -137,6 +137,18 @@ export const themeTokens = [
     "variable": "--journey-today",
     "light": "#B05A34",
     "dark": "#B05A34"
+  },
+  {
+    "name": "info",
+    "variable": "--info",
+    "light": "#2578F8",
+    "dark": "#6BA6FF"
+  },
+  {
+    "name": "info-muted",
+    "variable": "--info-muted",
+    "light": "#E7F1FF",
+    "dark": "#1C2B45"
   }
 ] as const;
 export const radiusTokens = [
@@ -375,7 +387,7 @@ export const componentTokens = [
   {
     "name": "components.sales-header.cart-count-background",
     "variable": "--sales-header-cart-count-background",
-    "value": "#FF3636"
+    "value": "#BD2C0F"
   },
   {
     "name": "components.sales-header.action-font-size",

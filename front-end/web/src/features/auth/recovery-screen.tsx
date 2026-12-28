@@ -6,7 +6,8 @@ import { Button } from "@lounge/ui/button";
 import { AuthField, PasswordPair, passwordRules } from "./auth-fields";
 import { AuthActions, AuthHeading, AuthTabs, AuthTextButton } from "./auth-layout";
 import { RecoveryResult } from "./recovery-result";
-import { useCountdown, VerificationCodeField } from "./verification-code";
+import { useCountdown } from "@lounge/ui/use-countdown";
+import { VerificationCodeField } from "./verification-code";
 import type { AuthActionHandler, AuthView, Channel, ContactFields, RecoveryKind, VerificationView } from "./auth.types";
 
 const channels = [

@@ -6,7 +6,7 @@ import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const back = (
   <Button variant="ghost" size="icon-sm" aria-label="뒤로">
-    <LoungeIcon name="arrow-left" className="size-6" />
+    <LoungeIcon name="chevron-left" className="size-6" />
   </Button>
 );
 const home = (

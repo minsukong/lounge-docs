@@ -86,6 +86,9 @@ export const NaturalLanguagePicker: StoryObj<typeof meta> = { tags: ["open-state
   },
 };
 
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const FieldAppearance: Story = { name: "입력칸 모양", args: { appearance: "field", defaultValue: "2026-12-16", "aria-label": "시작일" }, parameters: { design: figmaDesign(["8475-563", "입력칸 모양"]) } };
+
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Opened.parameters = { ...Opened.parameters, design: figmaDesign(["5843-2926", "Group"]) };
 Range.parameters = { ...Range.parameters, design: figmaDesign(["5851-9618", "범위 선택"]) };

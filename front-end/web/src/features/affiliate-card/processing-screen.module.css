@@ -1,0 +1,23 @@
+/* 카드 위를 훑는 줄(Figma 승인 대기 루프 8333:451) */
+.card {
+  position: relative;
+  width: 3.25rem;
+  height: 2rem;
+  border-radius: 0.25rem;
+  background:
+    linear-gradient(var(--ring), var(--ring)) 0.5rem 0.75rem / 0.5rem 0.375rem no-repeat,
+    linear-gradient(var(--ring), var(--ring)) 0.5rem 1.5rem / 1rem 0.125rem no-repeat,
+    linear-gradient(var(--ring), var(--ring)) 1.75rem 1.5rem / 0.5rem 0.125rem no-repeat,
+    var(--primary-hover);
+}
+.line {
+  position: absolute;
+  inset: 0 -0.25rem auto;
+  height: 0.125rem;
+  border-radius: 1rem;
+  background: var(--primary);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .line { animation: scan 1.2s ease-in-out infinite alternate; }
+}
+@keyframes scan { to { transform: translateY(1.875rem); } }

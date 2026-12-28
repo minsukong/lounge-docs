@@ -11,12 +11,15 @@
 }
 .avatar-body { background-image: url("./assets/avatar-body.svg"); }
 .avatar-head { background-image: url("./assets/avatar-head.svg"); }
+.benefit-diamond { background-image: url("./assets/benefit-diamond.svg"); }
+.order-complete { background-image: url("./assets/order-complete.svg"); }
 .avatar-small { background-image: url("./assets/avatar-small.svg"); }
 .boarding-plane { --glyph: url("./assets/boarding-plane.svg"); }
 .brand-apple { background-image: url("./assets/brand-apple.svg"); }
 .brand-google { background-image: url("./assets/brand-google.svg"); }
 .brand-kakao { background-image: url("./assets/brand-kakao.svg"); }
 .brand-naver { background-image: url("./assets/brand-naver.svg"); }
+.cart-bag { --glyph: url("./assets/cart-bag.svg"); }
 .guide { background-image: url("./assets/info-guide.svg"); }
 .identity-card { --glyph: url("./assets/identity-card.svg"); }
 .identity-certificate { --glyph: url("./assets/identity-certificate.svg"); }
@@ -66,4 +69,5 @@
 .ticket { --glyph: url("./assets/bottom-ticket.svg"); }
 .ticket-active { --glyph: url("./assets/bottom-ticket-active.svg"); }
 .ticket-fill { --glyph: url("./assets/ticket-fill.svg"); }
-:global(.dark) .notice, :global(.dark) .partner, :global(.dark) .support, :global(.dark) .guide { filter: invert(1); }
+:global(.dark) .notice, :global(.dark) .partner, :global(.dark) .support, :global(.dark) .cart-bag { --glyph: url("./assets/cart-bag.svg"); }
+.guide { filter: invert(1); }

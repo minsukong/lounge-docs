@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Download, QrCode } from "lucide-react";
-import { BannerHighlight, bannerHeroBackgrounds } from "@lounge/ui/banner";
+import { BannerHighlight, bannerHeroBackgrounds, bannerInfoBackgrounds } from "@lounge/ui/banner";
 import { Button } from "@lounge/ui/button";
 import { LoungeIcon } from "@lounge/ui/icon";
 import { sampleBanners, sampleCards, sampleProducts } from "@lounge/ui/home-media";
@@ -90,7 +90,7 @@ export const homeContent: Omit<HomeScreenProps, "personalization" | "products"> 
     ["인천국제공항 라운지 위치", "탑승게이트에서 가까운 라운지는 어디?"],
     ["김포국제공항 라운지 위치", "출발 전 잠깐 쉬어갈 라운지를 찾아보세요."],
     ["김해국제공항 라운지 위치", "국제선 출국장 근처 라운지를 안내해요."],
-  ].map(([heading, text]) => ({ heading, text, artwork: "location" as const })),
+  ].map(([heading, text], index) => ({ heading, text, artwork: "location" as const, background: bannerInfoBackgrounds[index] })),
 };
 /** UI 단계의 고정 콘텐츠. 실제 로그인 상태나 회원 정보로 사용하지 않습니다. */
 export const journeyHome = {

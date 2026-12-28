@@ -4,7 +4,8 @@ import Image from "next/image";
 import { ShieldAlert, ChevronRight, ExternalLink } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
-import { Item, ItemContent } from "./item";
+import { Switch } from "./switch";
+import { Item, ItemContent, ItemList, ItemRow } from "./item";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const avatars = [
@@ -72,6 +73,10 @@ export const Link: StoryObj<typeof meta> = {
     <div className="grid max-w-md gap-2"><a href="#docs"><Item><ItemContent title="문서 보기">컴포넌트 사용을 시작하는 방법을 알아보세요.</ItemContent><ChevronRight aria-hidden className="size-5 self-center" /></Item></a><a href="https://ui.shadcn.com/" target="_blank" rel="noopener noreferrer"><Item><ItemContent title="외부 리소스">보안 속성을 적용해 새 탭에서 엽니다.</ItemContent><ExternalLink aria-hidden className="size-5 self-center" /></Item></a></div>
   ),
 };
+
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const SettingRows: Story = { name: "설정 목록", render: () => <ItemList title="개인설정" className="w-full max-w-96"><ItemRow label="회원정보 변경" onClick={() => {}} /><ItemRow label="앱 버전" value="1.0.0" /><ItemRow label="문자" trailing={<Switch label="문자" hideLabel defaultChecked />} /></ItemList>, parameters: { design: figmaDesign(["8471-30", "설정 목록"]) } };
+export const SettingRowsDivided: Story = { name: "설정 목록 · 구분선", render: () => <ItemList divided className="w-full max-w-96"><ItemRow label="이용약관" onClick={() => {}} /><ItemRow label="개인정보처리방침" onClick={() => {}} /></ItemList>, parameters: { design: figmaDesign(["8471-30", "설정 목록 · 구분선"]) } };
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-4487", "Flex"]) };

@@ -1,7 +1,8 @@
 import { Bold, Italic, Underline } from "lucide-react";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import { LoungeIcon } from "./icon";
-import { Toggle, ToggleOptions } from "./toggle-group";
+import { useState } from "react";
+import { Toggle, ToggleChips, ToggleOptions } from "./toggle-group";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 
@@ -63,6 +64,9 @@ export const DisabledLayout: StoryObj<typeof meta> = {
     <ToggleOptions disabled label="보기" options={["카드","그리드","목록"]} />
   ),
 };
+
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const Chips: Story = { name: "떨어진 선택지", render: function Chips() { const [value, setValue] = useState(["카카오톡"]); return <ToggleChips label="받는 방법" value={value} onChange={setValue} options={["카카오톡", "휴대폰", "이메일"]} />; }, parameters: { design: figmaDesign(["8427-13326", "떨어진 선택지"]) } };
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-7717", "단일 토글"]) };

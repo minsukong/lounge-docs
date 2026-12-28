@@ -7,6 +7,7 @@ import { Indicator } from "./indicator";
 import { Banner, BannerArtwork } from "./banner";
 import { Button } from "./button";
 import { Heading, type HeadingLevel } from "../lib/heading";
+import { cn } from "../lib/utils";
 
 type RegisteredCard = {
   id: string;
@@ -24,7 +25,7 @@ type EsimDetails = {
   updated?: string;
   onRefresh?: () => void;
 };
-type Journey = {
+export type Journey = {
   passenger: string;
   passLabel?: string;
   countdown?: string;
@@ -78,7 +79,7 @@ function CardCollection({
                     {(c.allowance || c.uses) && (
                       <p className="flex flex-wrap gap-x-2 text-sm">
                         {c.allowance && <span>{c.allowance}</span>}
-                        {c.uses && <span className="text-primary">{c.uses}</span>}
+                        {c.uses && <span className="text-info">{c.uses}</span>}
                       </p>
                     )}
                   </div>
@@ -113,7 +114,7 @@ function EsimSummary({ data, headingLevel }: { data: EsimDetails; headingLevel: 
             type="button"
             aria-label="잔여 데이터 새로고침"
             onClick={data.onRefresh}
-            className="flex items-center gap-1 text-xs text-muted-foreground"
+            className="flex items-center gap-1 text-xs text-bottom-menu-foreground"
           >
             {data.updated}
             <LoungeIcon name="rotate-ccw" size={14} />
@@ -135,22 +136,23 @@ function EsimSummary({ data, headingLevel }: { data: EsimDetails; headingLevel: 
       </div>
       <div className="flex justify-between text-sm">
         <strong>{data.remaining}</strong>
-        {data.total}
+        <span className="text-bottom-menu-foreground">{data.total}</span>
       </div>
     </article>
   );
 }
 
-function BoardingPass({ journey }: { journey: Journey }) {
+/** 탑승권. 본문과 아래 정보 칸이 점선 절취선과 둥근 모서리로 나뉜 티켓 모양입니다(홈, 이용권 QR 화면에서 함께 씁니다). */
+export function BoardingPass({ journey }: { journey: Journey }) {
   return (
     <article
       data-tone={journey.tone ?? "default"}
-      className="group/journey min-h-[11.0625rem] overflow-hidden rounded-md border bg-card text-card-foreground [--journey-color:var(--primary)] data-[tone=today]:[--journey-color:var(--journey-today)]"
+      className="group/journey min-h-[11.0625rem] text-card-foreground [--journey-color:var(--primary)] data-[tone=today]:[--journey-color:var(--journey-today)]"
     >
-      <header className="flex h-8 items-center justify-between bg-(--journey-color) px-5 text-sm text-primary-foreground">
+      <header className="flex h-8 items-center justify-between rounded-t-md bg-(--journey-color) px-5 text-sm text-primary-foreground">
         <b>{journey.passenger}</b>{journey.passLabel ?? "탑승권"}
       </header>
-      <div className="grid gap-4 px-5 py-4">
+      <div className={cn("grid gap-4 rounded-b-md border border-t-0 border-muted-foreground/65 bg-card px-5 py-4", journey.details && "[border-bottom-style:dashed]")}>
         <div className="flex flex-wrap items-center gap-2 text-sm">
           {journey.countdown && (
             <span className="inline-flex h-6 items-center rounded-full bg-(--journey-color) px-2 text-xs font-bold text-primary-foreground">
@@ -169,7 +171,7 @@ function BoardingPass({ journey }: { journey: Journey }) {
         </div>
       </div>
       {journey.details && (
-        <dl className="flex min-h-10 flex-wrap items-center justify-between gap-y-1 border-t border-dashed px-5 py-2 text-sm">
+        <dl className="flex min-h-10 flex-wrap items-center justify-between gap-y-1 rounded-md border border-t-transparent border-muted-foreground/65 bg-card px-5 py-2 text-sm">
           {journey.details.map(({ label, value }, index) => (
             <div key={label} className="flex gap-1">
               <dt className="flex items-center gap-1 text-xs text-bottom-menu-foreground">{index > 0 && <LoungeIcon name="chevron-right" aria-hidden size={12} />}{label}</dt>
@@ -205,7 +207,7 @@ export function Personalization({
 }) {
   const registeredCards = cards ?? (card ? [{ id: card, name: card }] : []);
   return (
-    <section aria-label="나의 여행" className="grid min-w-0 gap-4">
+    <section aria-label="나의 여행" className="grid min-w-0 gap-9">
       {registeredCards.length ? (
         <CardCollection cards={registeredCards} onAddCard={onAddCard} headingLevel={headingLevel} />
       ) : (
@@ -253,13 +255,13 @@ export function Personalization({
           <span className="flex min-w-0 flex-col gap-3 text-base">
             <span>항공편 등록하시면,</span>
             <span>
-              <b>체크인카운터 · 출국장 · 탑승구</b>
+              <b className="tracking-tight whitespace-nowrap @max-[22.5rem]:text-sm">체크인카운터 · 출국장 · 탑승구</b>
               <br />
               탑승시작, 파이널콜 등<br />
               항공정보를 알려드려요.
             </span>
           </span>
-          <span aria-hidden className="aspect-square w-[min(34%,6.25rem)] bg-contain bg-center bg-no-repeat"
+          <span aria-hidden className="-mr-2 aspect-square w-[min(30%,5.5rem)] shrink-0 bg-contain bg-center bg-no-repeat"
             style={{backgroundImage: `url("${new URL("./assets/journey-pass.png", import.meta.url).href}")`}}
           />
         </button>

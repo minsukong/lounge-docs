@@ -20,7 +20,7 @@ export function MainMenu({ current, items = mainMenuItems }: { current: string; 
                   href={item.href}
                   aria-current={active ? "page" : undefined}
                   className={cn(
-                    "flex h-12 items-center border-b-3 border-transparent pt-0.75 text-base leading-normal whitespace-nowrap text-muted-foreground outline-none focus-visible:bg-primary/15",
+                    "flex h-12 items-center border-b-3 border-transparent pt-0.75 text-base leading-normal whitespace-nowrap text-bottom-menu-foreground outline-none focus-visible:bg-primary/15",
                     active && "border-primary font-bold text-primary",
                   )}
                 >

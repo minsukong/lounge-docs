@@ -19,19 +19,22 @@ import { useAppLayerOpen } from "./app-layer";
  * 모달·시트·드로어·퀵 메뉴처럼 뒤 화면을 멈추는 층이 열리면 본문 스크롤을 잠그고 스크롤바를 숨깁니다(layer-state).
  * Top 버튼 노출 기준 스크롤 거리는 기획 확정 전까지 '조금이라도 내려갔을 때'로 둡니다(TBD).
  */
-export function AppLayout({ header, footer, floating, children, className, width = "app" }: {
+export function AppLayout({ header, footer, floating, topButton = true, children, className, width = "app" }: {
   header: ReactNode;
   /** 하단 고정 영역(메인은 하단 메뉴). 없으면 기기 하단 안전 영역만 둡니다. */
   footer?: ReactNode;
   /** Top 버튼 위에 함께 띄울 버튼(메인은 퀵 메뉴) */
   floating?: ReactNode;
+  /** 스크롤하면 나타나는 Top 버튼. 입력·확인처럼 짧은 화면은 끄면 본문 끝 여유 공간도 함께 빠집니다. */
+  topButton?: boolean;
   children: ReactNode;
   className?: string;
   /** app: 앱 화면 틀(최대 48rem, 태블릿까지) · full: 최대 폭 없이 화면을 끝까지 채움 */
   width?: "app" | "full";
 }) {
   const content = useRef<HTMLElement>(null);
-  const floatingHidden = useAppLayerOpen("all-menu");
+  const allMenuOpen = useAppLayerOpen("all-menu");
+  const floatingHidden = allMenuOpen || (!topButton && !floating);
   const [scrolled, setScrolled] = useState(false);
   const floatingStack = useRef<HTMLDivElement>(null);
   const [floatingHeight, setFloatingHeight] = useState(0);
@@ -84,7 +87,7 @@ export function AppLayout({ header, footer, floating, children, className, width
         {/* 플로팅 버튼은 본문 위 요소(가로 스크롤 흐림 z-1 등)보다 위에 둡니다. */}
         <div ref={floatingStack} className="absolute right-5 bottom-full z-20 mb-3 flex flex-col items-end gap-2">
           {!floatingHidden && floating}
-          {!floatingHidden && scrolled && (
+          {!floatingHidden && topButton && scrolled && (
             <FloatingButton
               variant="outline"
               aria-label="맨 위로"

@@ -1,3 +1,12 @@
+/** 이용권 QR 예시(연동 전 표시용) */
+export const samplePassQr = new URL("./assets/sample-qr.png", import.meta.url).href;
+
+export const sampleJourneyPass = new URL("./assets/journey-pass.png", import.meta.url).href;
+export const samplePassLogos = [
+  { name: "DRAGONPASS", src: new URL("./assets/pass-dragonpass.svg", import.meta.url).href, width: 96 },
+  { name: "PLAZA PREMIUM LOUNGE", src: new URL("./assets/pass-plaza-premium.svg", import.meta.url).href, width: 48 },
+];
+
 /** 메인 화면과 공통 UI Story에서 공유하는 시안 이미지입니다. */
 export const sampleProducts = {
   worldLounge: new URL("./assets/world-lounge.jpg", import.meta.url).href,
@@ -11,9 +20,27 @@ export const sampleCards = {
   shinhan: new URL("./assets/card-sh-best.png", import.meta.url).href,
   marriott: new URL("./assets/card-marriott.png", import.meta.url).href,
   diners: new URL("./assets/card-diners.png", import.meta.url).href,
+  hanaJade: new URL("./assets/card-hana-jade.jpg", import.meta.url).href,
+  hanaJadePortrait: new URL("./assets/card-hana-jade-portrait.jpg", import.meta.url).href,
+  ibkK22Portrait: new URL("./assets/card-ibk-k22-portrait.jpg", import.meta.url).href,
+  hanaMilePortrait: new URL("./assets/card-hana-mile1-portrait.jpg", import.meta.url).href,
+  shinhanBest: new URL("./assets/card-shinhan-best.jpg", import.meta.url).href,
+  marriottWide: new URL("./assets/card-marriott-samsung.jpg", import.meta.url).href,
+  ibkK22: new URL("./assets/card-ibk-k22.jpg", import.meta.url).href,
+  hanaMile: new URL("./assets/card-hana-mile1.jpg", import.meta.url).href,
+  dinersPortrait: new URL("./assets/card-diners-portrait.png", import.meta.url).href,
+  shinhanMarriott: new URL("./assets/card-shinhan-marriott.png", import.meta.url).href,
+};
+
+/** 배경이 투명한 상품 그림(리무진, eSIM) */
+export const sampleProductArtworks = {
+  limousine: new URL("./assets/product-limousine.png", import.meta.url).href,
+  esim: new URL("./assets/product-esim.png", import.meta.url).href,
 };
 
 export const sampleBanners = {
+  heroTraveler: new URL("./assets/banner-hero-traveler.png", import.meta.url).href,
+  points: new URL("./assets/banner-points.png", import.meta.url).href,
   heroArtwork: new URL("./assets/banner-hero-lounge.png", import.meta.url).href,
   ads: [
     {

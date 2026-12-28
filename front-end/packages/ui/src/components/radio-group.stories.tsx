@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
-import { RadioGroup } from "./radio-group";
+import { useState } from "react";
+import { RadioCardGroup, RadioGroup } from "./radio-group";
 import { figmaDesign, figmaFrame } from "../dev/figma-design";
 
 const options = [
@@ -34,6 +35,10 @@ export const Fieldset: StoryObj<typeof meta> = {
     <fieldset><legend>구독 요금제</legend><p>연간 및 평생 요금제를 이용하면 비용을 줄일 수 있습니다.</p><RadioGroup hideLabel label="구독 요금제" options={["월간($9.99/월)","연간($99.99/년)","평생 이용권($299.99)"]} /></fieldset>
   ),
 };
+
+// 제휴카드·마이페이지·판매채널 화면에서 쓰는 형태
+export const Horizontal: Story = { name: "가로 배치", render: () => <RadioGroup orientation="horizontal" label="결제방법" options={["간편결제", "일반결제", "해외결제"]} defaultValue="간편결제" />, parameters: { design: figmaDesign(["8347-52122", "가로 배치"]) } };
+export const Cards: Story = { name: "카드형 선택", render: function Cards() { const [value, setValue] = useState("a"); return <RadioCardGroup label="카드 선택" showControl value={value} onChange={setValue} options={[{ value: "a", content: "메리어트 본보이" }, { value: "b", content: "JADE Classic" }]} />; }, parameters: { design: figmaDesign(["8059-3291", "카드형 선택"]) } };
 
 // Figma 원본 프레임 연결(Storybook Design 탭)
 Default.parameters = { ...Default.parameters, design: figmaDesign(["5843-6138", "RadioGroup"]) };
