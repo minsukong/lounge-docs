@@ -5,6 +5,7 @@
   "exports": {
     "./styles.css": "./src/styles.css",
     "./utils": "./src/lib/utils.ts",
+    "./layer-state": "./src/lib/layer-state.ts",
     "./badge": "./src/components/badge.tsx",
     "./button": "./src/components/button.tsx",
     "./card": "./src/components/card.tsx",

@@ -14,6 +14,7 @@ import {
   type ReactNode,
 } from "react";
 import { Heading, type HeadingLevel } from "../lib/heading";
+import { useBackgroundHeld } from "../lib/layer-state";
 import { cn } from "../lib/utils";
 import { Indicator } from "./indicator";
 import { Swiper, SwiperContent, SwiperSlide, useSwiper } from "./swiper";
@@ -175,23 +176,28 @@ function BannerSwiperControls({ type, showToggle }: { type: BannerSwiperType; sh
   const [paused, setPaused] = useState<boolean | null>(null);
   const autoplay = api?.plugins().autoplay;
   const playing = paused === null ? Boolean(autoplay?.options.playOnInit) : !paused;
+  // 모달류가 떠 있는 동안에는 버튼 표시는 그대로 두고 넘김만 멈췄다가, 닫히면 이어서 넘깁니다.
+  const held = useBackgroundHeld();
+  const running = playing && !held;
   useEffect(() => {
     if (!api || !autoplay) return;
-    // 끌기를 마치면 플러그인이 자동 넘김을 다시 켜므로, 사용자가 정지했다면 다시 멈춥니다.
-    const keepPaused = () => {
-      if (!playing) autoplay.stop();
-    };
-    api.on("pointerUp", keepPaused);
+    if (running) {
+      autoplay.play();
+      return;
+    }
+    autoplay.stop();
+    // 끌기를 마치거나 포커스가 빠지거나 탭으로 돌아오면 플러그인이 자동 넘김을 다시 켜므로, 켜지는 즉시 다시 멈춥니다.
+    let active = true;
+    const keepStopped = () => queueMicrotask(() => {
+      if (active) autoplay.stop();
+    });
+    api.on("autoplay:timerset", keepStopped);
     return () => {
-      api.off("pointerUp", keepPaused);
+      active = false;
+      api.off("autoplay:timerset", keepStopped);
     };
-  }, [api, autoplay, playing]);
-  const toggle = () => {
-    if (!autoplay) return;
-    if (playing) autoplay.stop();
-    else autoplay.play();
-    setPaused(playing);
-  };
+  }, [api, autoplay, running]);
+  const toggle = () => setPaused(playing);
   const position = { hero: "right-3 bottom-3", ad: "right-[0.6875rem] bottom-3", info: "right-2 bottom-2" }[type];
   return (
     <Indicator

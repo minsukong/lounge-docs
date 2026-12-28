@@ -113,6 +113,13 @@ UI를 먼저 만들고 기능별로 묶는 과정에서 다음 기준으로 파�
 - 드로어 손잡이는 [공통 Drawer](../../front-end/packages/ui/src/components/drawer.tsx)의 `DrawerGrip`을 사용합니다. 드로어의 기준 방향에 맞춰 손잡이를 배치하고, 하단 드로어는 손잡이를 아래로 끌어 닫습니다. 닫힌 상태에서 끌어 열려면 해당 화면의 제스처 시작 영역에 `DrawerSwipeArea`를 연결합니다.
 - 드로어 본문은 `DrawerBody` 안에 두어 읽기·스크롤 동작과 손잡이 제스처를 분리합니다. 열기·닫기 버튼과 Escape 경로를 함께 제공하고, 터치·마우스·키보드에서 확인합니다.
 
+## 화면 층 열림 상태
+
+- 전체 메뉴처럼 다른 영역의 UI가 함께 알아야 하는 열림 상태는 [app-layer.ts](../../front-end/web/src/components/layout/app-layer.ts)에서 공통으로 관리합니다. 여는 컴포넌트는 `useRegisterAppLayer("all-menu")`로 알리고, 반응할 UI는 `useAppLayerOpen("all-menu")`로 읽습니다. 화면마다 열림 여부를 Props로 넘기거나 따로 저장하지 않습니다.
+- 전체 메뉴가 열린 동안 `AppLayout`은 플로팅 버튼(퀵 메뉴·Top)과 그 여유 공간을 뺍니다. 하단 메뉴는 유지합니다.
+- 딤이 깔리거나 뒤 화면을 막는 층(Dialog·Alert Dialog·Sheet·Drawer·Select·메뉴·퀵 메뉴)이 열리면 [layer-state.ts](../../front-end/packages/ui/src/lib/layer-state.ts)를 통해 `AppLayout` 본문 스크롤이 잠기고 스크롤바가 숨으며 배너 자동 넘김이 멈춥니다. 공통 부품에 이미 들어 있으므로 화면에서 따로 `overflow`를 바꾸지 않습니다. Base UI 부품을 직접 조합할 때만 Portal 안에 `BackgroundHold`를 둡니다. Popover·Combobox·Tooltip·Toast는 뒤 화면을 막지 않습니다.
+- `AppLayout` 밖에서 따로 스크롤 영역을 만드는 화면 틀은 `useBackgroundHeld()`로 같은 처리를 합니다.
+
 ## 공통 UI의 기본 모션
 
 - 화면과 공통 컴포넌트를 구현할 때 [TLDS Components](https://www.figma.com/design/1Qe6U3JD2oHDmofvcKr4ho/TLDS3.0?node-id=2429-55)에서 시작·종료 상태, 트리거와 방향을 확인합니다. 별도 모션 명세가 없으면 `components.json`에 지정된 shadcn/ui `base-nova`의 같은 부품을 기준으로 기본 전환을 함께 구현합니다. 화면에서 공통 부품을 조합하면 해당 부품의 모션을 그대로 사용합니다.

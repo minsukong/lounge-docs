@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { Dialog as SheetPrimitive } from "@base-ui/react/dialog"
+import { BackgroundHold } from "../lib/layer-state"
 import { cn } from "../lib/utils"
 
 import { Button } from "./button"
@@ -19,8 +20,13 @@ function SheetClose({ ...props }: SheetPrimitive.Close.Props) {
   return <SheetPrimitive.Close data-slot="sheet-close" {...props} />
 }
 
-function SheetPortal({ ...props }: SheetPrimitive.Portal.Props) {
-  return <SheetPrimitive.Portal data-slot="sheet-portal" {...props} />
+function SheetPortal({ children, ...props }: SheetPrimitive.Portal.Props) {
+  return (
+    <SheetPrimitive.Portal data-slot="sheet-portal" {...props}>
+      <BackgroundHold />
+      {children}
+    </SheetPrimitive.Portal>
+  )
 }
 
 function SheetOverlay({ className, motion = "fade", ...props }: SheetPrimitive.Backdrop.Props & { motion?: "fade" | "none" }) {

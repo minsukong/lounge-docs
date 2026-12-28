@@ -3,6 +3,7 @@
 import { Menu as Primitive } from "@base-ui/react/menu";
 import { LoungeIcon } from "./icon";
 import { Button } from "./button";
+import { BackgroundHold } from "../lib/layer-state";
 import { cn } from "../lib/utils";
 
 export type DropdownAction = {
@@ -56,6 +57,7 @@ export function MenuItems({ actions }: { actions: DropdownAction[] }) {
 function MenuPanel({ actions, heading, wide }: { actions: DropdownAction[]; heading?: string; wide?: boolean }) {
   return (
     <Primitive.Portal>
+      <BackgroundHold />
       <Primitive.Positioner sideOffset={4} align="start" className="z-50">
         <Primitive.Popup className={cn("tlds-popup !block !gap-0 !p-1", wide && "w-64")}>
           {heading && <div className="px-1.5 py-1 text-xs text-muted-foreground">{heading}</div>}

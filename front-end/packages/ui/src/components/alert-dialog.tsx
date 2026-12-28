@@ -3,6 +3,7 @@
 import type { ReactNode } from "react";
 import { AlertDialog as Primitive } from "@base-ui/react/alert-dialog";
 import { Button } from "./button";
+import { BackgroundHold } from "../lib/layer-state";
 import { cn } from "../lib/utils";
 
 type AlertDialogProps = {
@@ -41,6 +42,7 @@ export function AlertDialog({
     <Primitive.Root defaultOpen={defaultOpen} open={open} onOpenChange={next => onOpenChange?.(next)} onOpenChangeComplete={onOpenChangeComplete}>
       {trigger != null && <Primitive.Trigger render={<Button variant="outline" />}>{trigger}</Primitive.Trigger>}
       <Primitive.Portal>
+        <BackgroundHold />
         <Primitive.Backdrop data-motion="fade" className="fixed inset-0 z-50 bg-black/40 supports-backdrop-filter:backdrop-blur-xs" />
         <Primitive.Popup
           data-motion="scale" data-motion-position="center" initialFocus={initialFocus}

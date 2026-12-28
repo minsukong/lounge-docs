@@ -1,6 +1,7 @@
 "use client";
 
 import { Fragment, type ReactNode } from "react";
+import { BackgroundHold } from "../lib/layer-state";
 import { LoungeIcon } from "./icon";
 import { Menu } from "@base-ui/react/menu";
 
@@ -31,7 +32,7 @@ export function Breadcrumb({ items, separator = "chevron", collapse, renderLink 
             <li>{item ? (renderLink?.(item) ?? <CrumbLink item={item} />) : (
               <Menu.Root>
                 <Menu.Trigger aria-label="생략된 경로" className="grid size-[1.3125rem] place-items-center rounded-sm hover:bg-muted"><LoungeIcon name="ellipsis" size={14} aria-hidden /></Menu.Trigger>
-                <Menu.Portal><Menu.Positioner align="start" sideOffset={4} className="z-50"><Menu.Popup className="tlds-popup">
+                <Menu.Portal><BackgroundHold /><Menu.Positioner align="start" sideOffset={4} className="z-50"><Menu.Popup className="tlds-popup">
                   {folded.map(crumb => <Menu.LinkItem key={crumb.href} href={crumb.href} className="tlds-option">{crumb.label}</Menu.LinkItem>)}
                 </Menu.Popup></Menu.Positioner></Menu.Portal>
               </Menu.Root>

@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { Dialog as DialogPrimitive } from "@base-ui/react/dialog"
+import { BackgroundHold } from "../lib/layer-state"
 import { cn } from "../lib/utils"
 
 import { Button } from "./button"
@@ -15,8 +16,13 @@ function DialogTrigger({ ...props }: DialogPrimitive.Trigger.Props) {
   return <DialogPrimitive.Trigger data-slot="dialog-trigger" {...props} />
 }
 
-function DialogPortal({ ...props }: DialogPrimitive.Portal.Props) {
-  return <DialogPrimitive.Portal data-slot="dialog-portal" {...props} />
+function DialogPortal({ children, ...props }: DialogPrimitive.Portal.Props) {
+  return (
+    <DialogPrimitive.Portal data-slot="dialog-portal" {...props}>
+      <BackgroundHold />
+      {children}
+    </DialogPrimitive.Portal>
+  )
 }
 
 function DialogClose({ ...props }: DialogPrimitive.Close.Props) {
@@ -39,6 +45,11 @@ function DialogOverlay({
       {...props}
     />
   )
+}
+
+/** 배치·모양이 없는 창. 가운데 모달(DialogContent)이 아니라 제자리에 띄우는 퀵 메뉴 같은 곳에서 DialogPortal·DialogOverlay와 조합합니다. */
+function DialogPopup({ ...props }: DialogPrimitive.Popup.Props) {
+  return <DialogPrimitive.Popup data-slot="dialog-popup" {...props} />
 }
 
 function DialogContent({
@@ -161,6 +172,7 @@ export {
   DialogFooter,
   DialogHeader,
   DialogOverlay,
+  DialogPopup,
   DialogPortal,
   DialogTitle,
   DialogTrigger,

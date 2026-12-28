@@ -2,6 +2,7 @@
 
 import type { ComponentProps } from "react";
 import { Drawer as DrawerPrimitive } from "@base-ui/react/drawer";
+import { BackgroundHold } from "../lib/layer-state";
 import { cn } from "../lib/utils";
 
 const Drawer = DrawerPrimitive.Root;
@@ -15,6 +16,7 @@ function DrawerPanel({ className, overlayClassName, children, ...props }: Drawer
 }) {
   return (
     <DrawerPrimitive.Portal>
+      <BackgroundHold />
       <DrawerPrimitive.Backdrop
         data-slot="drawer-overlay"
         data-motion="fade"

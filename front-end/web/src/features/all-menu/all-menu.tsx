@@ -3,10 +3,15 @@
 import { useId, useRef, useState, type KeyboardEvent } from "react";
 import { LoungeIcon } from "@lounge/ui/icon";
 import { cn } from "@lounge/ui/utils";
+import { useRegisterAppLayer } from "../../components/layout/app-layer";
 import { allMenuCategories, allMenuSns } from "./all-menu.data";
 
-/** 전체 메뉴 본문: 왼쪽 상위 메뉴를 고르면 오른쪽에 하위 메뉴를 보여 줍니다. */
+/**
+ * 전체 메뉴 본문: 왼쪽 상위 메뉴를 고르면 오른쪽에 하위 메뉴를 보여 줍니다.
+ * 화면에 있는 동안 앱 공통 상태에 전체 메뉴가 열렸다고 알려, 화면 틀이 플로팅 버튼을 숨깁니다.
+ */
 export function AllMenu() {
+  useRegisterAppLayer("all-menu");
   const [selected, setSelected] = useState(0);
   const baseId = useId();
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { BackgroundHold } from "../lib/layer-state";
 import { LoungeIcon } from "./icon";
 import { Menu } from "@base-ui/react/menu";
 import { Button } from "./button";
@@ -54,7 +55,7 @@ export function DataTable({ headers, rows, pageSize = 5, filterColumn, filterPla
       {(filterColumn !== undefined || allowColumnSelection) && <div className="flex items-center justify-between gap-3 py-4">
         {filterColumn !== undefined && <Input className="max-w-xs" aria-label={filterPlaceholder} placeholder={filterPlaceholder} value={query} onChange={event => { setQuery(event.target.value); setPage(0); }} />}
         {allowColumnSelection && <Menu.Root><Menu.Trigger render={<Button variant="secondary" />} className="ms-auto">{labels?.columns ?? "표시할 열"} <LoungeIcon name="chevron-down" aria-hidden /></Menu.Trigger>
-          <Menu.Portal><Menu.Positioner align="end" sideOffset={4} className="z-50"><Menu.Popup className="tlds-popup">
+          <Menu.Portal><BackgroundHold /><Menu.Positioner align="end" sideOffset={4} className="z-50"><Menu.Popup className="tlds-popup">
             {headers.map((name, index) => <Menu.CheckboxItem className="tlds-option" key={name} checked={!hidden.includes(index)} disabled={columns.length === 1 && !hidden.includes(index)} onCheckedChange={checked => setHidden(previous => checked ? previous.filter(i => i !== index) : [...previous, index])}>{name}</Menu.CheckboxItem>)}
           </Menu.Popup></Menu.Positioner></Menu.Portal></Menu.Root>}
       </div>}
