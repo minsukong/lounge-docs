@@ -39,7 +39,7 @@ export function PinScreen({ mode, filledSlots = 0, onAction }: {
   return (
     <div className="flex flex-1 flex-col">
       <div className="flex min-h-48 flex-1 flex-col items-center justify-center gap-9 py-5">
-        <AuthHeading>{mode === "confirm" ? "간편 비밀번호 재입력" : "간편 비밀번호 입력"}</AuthHeading>
+        <AuthHeading>{mode === "login" ? "간편 비밀번호 입력" : mode === "confirm" ? "잠금 비밀번호 재입력" : "잠금 비밀번호 입력"}</AuthHeading>
         <div className="flex flex-col items-center gap-2">
           <div aria-hidden className="flex gap-2 min-[22.5rem]:gap-3">
             {Array.from({ length: pinLength }, (_, index) => (
@@ -55,9 +55,9 @@ export function PinScreen({ mode, filledSlots = 0, onAction }: {
             ))}
           </div>
           <span className="sr-only" role="status">{pinLength}자리 중 {filled}자리 입력됨</span>
-          <Button type="button" variant="link" onClick={() => onAction({ type: "reset-pin" })}>
+          {mode === "login" && <Button type="button" variant="link" onClick={() => onAction({ type: "reset-pin" })}>
             간편 비밀번호 재설정 <LoungeIcon name="pencil" className="size-4" aria-hidden />
-          </Button>
+          </Button>}
         </div>
       </div>
       <div className="-mx-5 grid grid-cols-3 gap-px rounded-t-xl bg-primary text-primary-foreground" role="group" aria-label="간편 비밀번호 숫자 키패드">

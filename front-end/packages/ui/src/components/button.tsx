@@ -22,7 +22,7 @@ const buttonVariants = cva(
         default: "h-[var(--button-height-default)] text-(length:--button-font-size-default)",
         xs: "h-[var(--button-height-xs)] text-(length:--button-font-size-small) [&_svg:not([class*='size-'])]:size-(--button-icon-size-xs)",
         sm: "h-[var(--button-height-small)] text-(length:--button-font-size-small)",
-        lg: "h-[var(--button-height-large)] text-(length:--button-font-size-default) font-bold",
+        lg: "h-[var(--button-height-large)] text-(length:--button-font-size-large) font-bold",
         icon: "size-(--icon-button-size-default)",
         "icon-xs":
           "size-(--icon-button-size-xs) [&_svg:not([class*='size-'])]:size-(--icon-button-icon-size-xs)",

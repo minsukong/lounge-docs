@@ -10,8 +10,8 @@ import { useCountdown, VerificationCodeField } from "./verification-code";
 import type { AuthActionHandler, AuthView, Channel, ContactFields, RecoveryKind, VerificationView } from "./auth.types";
 
 const channels = [
-  { value: "phone", label: "휴대폰 번호" },
-  { value: "email", label: "이메일 주소" },
+  { value: "phone", label: "휴대폰 번호로 찾기" },
+  { value: "email", label: "이메일로 찾기" },
 ] as const;
 
 const instructions = {
@@ -38,8 +38,8 @@ function RecoveryContactForm({ kind, channel, verification, onAction }: Recovery
   const isPassword = kind === "reset-password";
   const isRequest = verification.step === "request";
   const values = isRequest ? verification.values : verification.destination;
-  const remaining = useCountdown(isRequest ? undefined : verification.remainingSeconds);
-  const { register, handleSubmit, formState: { errors } } = useForm<Fields>({
+  const remaining = useCountdown(isRequest ? undefined : verification.step === "expired" ? 0 : verification.remainingSeconds);
+  const { register, handleSubmit, getValues, trigger, formState: { errors } } = useForm<Fields>({
     defaultValues: {
       accountId: values?.accountId ?? "",
       name: values?.name ?? "",
@@ -47,63 +47,60 @@ function RecoveryContactForm({ kind, channel, verification, onAction }: Recovery
       code: isRequest ? "" : (verification.code ?? ""),
     },
   });
-  const [intro, description] = !isPassword ? instructions.phone : channel === "email" ? instructions.email : instructions.password;
-  const channelLabel = channel === "phone" ? "휴대폰 번호" : "이메일 주소";
+  const [intro, description] = isPassword ? instructions.password : instructions[channel];
+  const channelLabel = channel === "phone" ? "휴대폰 번호" : "이메일";
   const contactPlaceholder = channel === "phone" ? "휴대폰 번호를 입력해주세요." : "이메일 주소를 입력해주세요.";
+  const expired = remaining === 0;
 
-  function sendCode(destination: ContactFields) {
-    onAction({ type: "send-code", purpose: kind, channel, destination });
+  async function sendCode() {
+    if (!await trigger(["accountId", "name", "contact"])) return;
+    const [accountId, name, contact] = getValues(["accountId", "name", "contact"]);
+    onAction({ type: "send-code", purpose: kind, channel, destination: { accountId, name, contact } });
   }
 
-  const stacked = isRequest && (verification.stacked ?? channel === "email");
-  const contactAction = isRequest && !stacked ? <Button type="submit" variant="secondary">인증번호 발송</Button> : undefined;
   return (
-    <>
+    <form className="flex flex-1 flex-col" noValidate onSubmit={handleSubmit(({ code, ...destination }) => {
+      if (!isRequest && !expired) onAction({ type: "confirm-code", purpose: kind, channel, code, destination });
+    })}>
       <p className="pt-5 text-center font-bold">{intro}<br className="hidden min-[21.875rem]:block" />{" "}{description}</p>
-      <form className="mt-9 flex flex-col gap-2" noValidate onSubmit={handleSubmit(({ code, ...destination }) => {
-        if (isRequest) sendCode(destination);
-        else if (remaining !== 0) onAction({ type: "confirm-code", purpose: kind, channel, code, destination });
-      })}>
+      <div className="mt-9 flex flex-col gap-4">
         {isPassword && (
-          <AuthField label="아이디" hideLabel placeholder="아이디를 입력해주세요." autoComplete="username" readOnly={!isRequest}
+          <AuthField label="아이디" requiredMark placeholder="아이디를 입력해주세요." autoComplete="username"
             {...register("accountId", { required: "아이디를 입력해주세요." })} error={errors.accountId?.message}
           />
         )}
-        <AuthField label="이름" hideLabel placeholder="이름을 입력해주세요." autoComplete="name" readOnly={!isRequest}
+        <AuthField label="이름" requiredMark placeholder="이름을 입력해주세요." autoComplete="name"
           {...register("name", { required: "이름을 입력해주세요." })} error={errors.name?.message}
         />
-        <AuthField label={channelLabel} hideLabel placeholder={contactPlaceholder}
+        <AuthField label={channelLabel} requiredMark placeholder={contactPlaceholder}
           type={channel === "email" ? "email" : "tel"} autoComplete={channel === "email" ? "email" : "tel"}
-          readOnly={!isRequest} action={contactAction}
+          action={<Button type="button" variant="secondary" className="min-w-24" onClick={sendCode}>{isRequest ? "인증번호 발송" : "재발송"}</Button>}
           {...register("contact", {
             required: contactPlaceholder,
             validate: (value) => channel !== "email" || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) || "이메일 주소를 확인해주세요.",
           })} error={errors.contact?.message}
         />
-        {stacked && <Button type="submit" variant="secondary">인증번호 발송</Button>}
         {!isRequest && (
           <VerificationCodeField
             field={register("code", { required: "인증번호를 입력해주세요." })}
-            error={errors.code?.message} remaining={remaining} hideLabel
-            onResend={() => sendCode(verification.destination)}
+            error={errors.code?.message} remaining={remaining}
           />
         )}
-      </form>
-      {(!isPassword || channel === "phone") && (
+      </div>
+      {!isPassword && (
         <div className="mt-9 text-center">
           <AuthTextButton onClick={() => onAction({ type: "show-recovery", kind: "reset-password" })}>비밀번호 찾기</AuthTextButton>
         </div>
       )}
       <AuthActions>
-        <Button type="button" variant="secondary" size="lg" onClick={() => onAction({ type: "cancel" })}>취소</Button>
-        <Button type="button" size="lg" disabled>확인</Button>
+        <Button type="submit" size="lg" disabled={isRequest || expired}>확인</Button>
       </AuthActions>
-    </>
+    </form>
   );
 }
 
 function ResetPassword({ accountId, onAction }: { accountId: string; onAction: AuthActionHandler }) {
-  const { register, handleSubmit, getValues, formState: { errors } } = useForm<{ password: string; confirmation: string }>();
+  const { register, handleSubmit, getValues, formState: { errors, isValid } } = useForm<{ password: string; confirmation: string }>({ mode: "onChange" });
   return (
     <form className="flex flex-1 flex-col" noValidate onSubmit={handleSubmit(({ password }) => onAction({ type: "reset-password", password }))}>
       <AuthHeading className="mt-5 leading-[1.3] font-normal">
@@ -112,14 +109,14 @@ function ResetPassword({ accountId, onAction }: { accountId: string; onAction: A
       <div className="mt-9">
         <PasswordPair
           password={register("password", passwordRules)}
-          confirmation={register("confirmation", { validate: (value) => value === getValues("password") || "비밀번호가 일치하지 않습니다." })}
+          confirmation={register("confirmation", { validate: (value) => value === getValues("password") || "새 비밀번호와 비밀번호 확인이 일치하지 않습니다." })}
           errors={{ password: errors.password?.message, confirmation: errors.confirmation?.message }}
-          hideLabel
+          labels={["새 비밀번호", "새 비밀번호 확인"]}
+          help="아이디와 같은 문자열, 현재 사용 중인 비밀번호는 사용할 수 없어요."
         />
       </div>
       <AuthActions>
-        <Button type="button" variant="secondary" size="lg" onClick={() => onAction({ type: "cancel" })}>취소</Button>
-        <Button type="submit" size="lg">확인</Button>
+        <Button type="submit" size="lg" disabled={!isValid}>확인</Button>
       </AuthActions>
     </form>
   );
@@ -145,9 +142,11 @@ export function RecoveryScreen({ view, onAction }: {
       content = <RecoveryContactForm key={channel + verification.step} verification={verification} channel={channel} kind={view.kind} onAction={onAction} />;
   }
 
+  // 결과·새 비밀번호·완료 화면은 탭 없이 내용만(Figma C-5, D-3, D-5).
+  const tabbed = verification.step === "request" || verification.step === "verify" || verification.step === "expired";
   return (
     <div className="flex flex-1 flex-col pt-5">
-      <AuthTabs label="인증 방법" options={channels} value={channel} onChange={setChannel}>{content}</AuthTabs>
+      {tabbed ? <AuthTabs label="인증 방법" options={channels} value={channel} onChange={setChannel}>{content}</AuthTabs> : content}
     </div>
   );
 }

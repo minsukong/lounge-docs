@@ -22,41 +22,44 @@ export function useCountdown(seconds?: number) {
   return remaining;
 }
 
-export function VerificationCodeField({ field, remaining, onResend, error, hideLabel }: {
+export const expiredMessage = "유효시간이 만료되었습니다. 인증번호를 재발송해주세요.";
+
+/** 인증 남은 시간: 입력칸 오른쪽 바깥, 시계 아이콘 + 빨간 mm:ss(Figma C-2). */
+export function CountdownTimer({ remaining }: { remaining: number }) {
+  return (
+    <p className="flex shrink-0 items-center gap-1 text-sm leading-normal tabular-nums text-destructive">
+      <LoungeIcon name="timer" className="size-4 text-muted-foreground" aria-hidden />
+      <span className="sr-only">인증번호 남은 시간</span>
+      <time dateTime={"PT" + remaining + "S"}>
+        {String(Math.floor(remaining / 60)).padStart(2, "0")}:{String(remaining % 60).padStart(2, "0")}
+      </time>
+    </p>
+  );
+}
+
+export function VerificationCodeField({ field, remaining, error, hideLabel, confirm, defaultValue }: {
   field: Pick<ComponentProps<"input">, "name" | "onChange" | "onBlur" | "ref">;
   remaining?: number;
-  onResend?: () => void;
   error?: string;
   hideLabel?: boolean;
+  /** 입력칸 옆 확인 버튼(회원가입 이메일 인증). 찾기 화면은 아래 큰 확인 버튼으로 제출합니다. */
+  confirm?: boolean;
+  defaultValue?: string;
 }) {
-  const expired = remaining === 0 && onResend !== undefined;
+  const expired = remaining === 0;
   return (
-    <div className="flex min-w-0 flex-col gap-2">
-      <AuthField
-        {...field}
-        label="인증번호" hideLabel={hideLabel} inputMode="numeric" autoComplete="one-time-code"
-        placeholder={hideLabel ? "인증번호를 입력해주세요." : "인증번호를 입력하세요."}
-        error={error}
-        action={(
-          <Button
-            type={expired ? "button" : "submit"}
-            variant="secondary"
-            className="min-w-[4.375rem]"
-            onClick={expired ? onResend : undefined}
-          >
-            {expired ? "재발송" : "확인"}
-          </Button>
-        )}
-      />
-      {remaining !== undefined && (
-        <p className="flex items-center gap-2 text-sm tabular-nums text-muted-foreground">
-          <LoungeIcon name="timer" className="size-4" aria-hidden />
-          <span className="sr-only">인증번호 남은 시간</span>
-          <time dateTime={"PT" + remaining + "S"}>
-            {String(Math.floor(remaining / 60)).padStart(2, "0")}:{String(remaining % 60).padStart(2, "0")}
-          </time>
-        </p>
+    <AuthField
+      {...field}
+      defaultValue={defaultValue}
+      label="인증번호" requiredMark hideLabel={hideLabel} inputMode="numeric" autoComplete="one-time-code"
+      placeholder="인증번호를 입력해주세요."
+      error={error ?? (expired ? expiredMessage : undefined)}
+      action={(remaining !== undefined || confirm) && (
+        <>
+          {remaining !== undefined && <CountdownTimer remaining={remaining} />}
+          {confirm && <Button type="submit" variant="secondary" className="min-w-[5.125rem]" disabled={expired}>확인</Button>}
+        </>
       )}
-    </div>
+    />
   );
 }

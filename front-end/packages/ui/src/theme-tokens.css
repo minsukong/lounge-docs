@@ -41,7 +41,8 @@
   --button-padding-inline-compact: 1rem;
   --button-gap: 0.25rem;
   --button-font-size-small: 0.875rem;
-  --button-font-size-default: 1rem;
+  --button-font-size-default: 0.875rem;
+  --button-font-size-large: 1rem;
   --button-font-size-compact: 0.75rem;
   --button-line-height: 1.5;
   --button-icon-size-xs: 0.75rem;

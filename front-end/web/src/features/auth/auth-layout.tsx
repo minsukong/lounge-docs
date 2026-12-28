@@ -5,25 +5,35 @@ import { useRef } from "react";
 import { Button } from "@lounge/ui/button";
 import { Header } from "@lounge/ui/header";
 import { Tabs } from "@lounge/ui/tabs";
-import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from "@lounge/ui/dialog";
+import { AlertDialog } from "@lounge/ui/alert-dialog";
 import { cn } from "@lounge/ui/utils";
 import { LoungeIcon } from "@lounge/ui/icon";
 import type { AuthNotice } from "./auth.types";
 
-export function AuthLayout({ title, onBack, children }: {
+export function AuthLayout({ title, onBack, closeOnly = false, children }: {
   title: string;
   onBack: () => void;
+  /** 제목·뒤로 가기 없이 오른쪽 닫기(X)만 두는 헤더. */
+  closeOnly?: boolean;
   children: ReactNode;
 }) {
   return (
     <div className="mx-auto flex min-h-0 w-full max-w-md flex-1 flex-col bg-background">
       {/* 공통 Header(서브 페이지형, 화면 제목 h1)를 그대로 쓰고 본문은 main으로 둔다. 본문 안내 제목은 AuthHeading(h2). */}
       <div className="shrink-0">
-        <Header title={title} leading={
-          <button type="button" aria-label="뒤로 가기" onClick={onBack} className="-me-1 grid size-6 place-items-center rounded-sm focus-visible:ring-2">
-            <LoungeIcon name="chevron-left" className="size-6" aria-hidden />
-          </button>
-        } />
+        {closeOnly ? (
+          <Header title={title} hideTitle action={
+            <button type="button" aria-label="닫기" onClick={onBack} className="grid size-6 place-items-center rounded-sm text-muted-foreground focus-visible:ring-2">
+              <LoungeIcon name="x" className="size-4" aria-hidden />
+            </button>
+          } />
+        ) : (
+          <Header title={title} leading={
+            <button type="button" aria-label="뒤로 가기" onClick={onBack} className="-me-1 grid size-6 place-items-center rounded-sm focus-visible:ring-2">
+              <LoungeIcon name="chevron-left" className="size-6" aria-hidden />
+            </button>
+          } />
+        )}
       </div>
       <main id="main-content" data-motion="screen-enter" className="flex min-h-0 flex-1 flex-col px-5">{children}</main>
     </div>
@@ -48,7 +58,10 @@ export function PasswordLoginOption({ onClick }: { onClick: () => void }) {
   return (
     <div className="flex flex-col gap-2">
       <AuthDivider>다른 방법 로그인</AuthDivider>
-      <Button type="button" variant="outline" onClick={onClick}>일반 (아이디) 로그인</Button>
+      <Button type="button" variant="outline" className="relative" onClick={onClick}>
+        <LoungeIcon name="user-round" className="absolute left-5 size-4" aria-hidden />
+        일반 (아이디) 로그인
+      </Button>
     </div>
   );
 }
@@ -99,11 +112,11 @@ export function AuthAlert({ open, notice, onDismiss, onConfirm }: {
   onDismiss: () => void;
   onConfirm: () => void;
 }) {
-  const title = useRef<HTMLHeadingElement>(null);
   const confirmAfterClose = useRef<(() => void) | null>(null);
 
+  // 공통 AlertDialog(Figma Dialog 1861:670): 가운데 정렬 제목·설명, 48px 버튼(테두리형 취소 + 기본 확인).
   return (
-    <Dialog
+    <AlertDialog
       open={open}
       onOpenChange={(nextOpen) => { if (!nextOpen) onDismiss(); }}
       onOpenChangeComplete={(nextOpen) => {
@@ -112,25 +125,11 @@ export function AuthAlert({ open, notice, onDismiss, onConfirm }: {
         confirmAfterClose.current = null;
         confirm?.();
       }}
-    >
-      <DialogContent
-        showCloseButton={notice.closable ?? false}
-        initialFocus={title}
-        overlayClassName="bg-black/30 supports-backdrop-filter:backdrop-blur-sm"
-        className="max-w-[min(20.9375rem,calc(100%-2.5rem))] gap-0 p-0 sm:max-w-[20.9375rem]"
-        role="alertdialog"
-      >
-        <div className="flex flex-col gap-2 p-4">
-          <DialogTitle ref={title} tabIndex={-1} className="leading-normal outline-none">{notice.title ?? "알림"}</DialogTitle>
-          <DialogDescription className="whitespace-pre-line">{notice.message}</DialogDescription>
-        </div>
-        <div className="flex gap-2 border-t border-border bg-muted/30 p-4 [&>*]:flex-1">
-          {notice.cancelLabel && <DialogClose render={<Button variant="secondary" />}>{notice.cancelLabel}</DialogClose>}
-          <DialogClose render={<Button />} onClick={() => { confirmAfterClose.current = onConfirm; }}>
-            {notice.confirmLabel ?? "확인"}
-          </DialogClose>
-        </div>
-      </DialogContent>
-    </Dialog>
+      title={notice.title ?? "알림"}
+      description={notice.message}
+      cancelLabel={notice.cancelLabel ?? null}
+      confirmLabel={notice.confirmLabel ?? "확인"}
+      onConfirm={() => { confirmAfterClose.current = onConfirm; }}
+    />
   );
 }

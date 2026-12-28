@@ -39,11 +39,15 @@ export function TermsScreen({ view, onAction }: {
     <div className="flex flex-1 flex-col pt-5">
       <AuthHeading>더 라운지 약관에 동의해주세요.</AuthHeading>
       <div className="mt-9">
-        <AuthCheck className="min-h-10 items-center" label="전체 동의" checked={allChecked} onChange={(checked) => setAccepted(checked ? terms.map(({ id }) => id) : [])} />
-        <ul className="divide-y divide-dashed divide-border border-y border-border">
+        <AuthCheck className="min-h-10 items-center px-5 font-bold" label="전체 동의" checked={allChecked} onChange={(checked) => setAccepted(checked ? terms.map(({ id }) => id) : [])} />
+        {/* Figma E-7: 항목 사이 선 없이 위아래 실선, 동의 전 글자는 회색, 상세를 본 항목은 연보라 배경. */}
+        <ul className="border-y border-border">
           {terms.map(({ id, required, label }) => (
-            <li key={id} className={cn("flex min-h-10 items-center justify-between gap-2 px-2 pl-6", detailsOpen && "min-h-[2.5625rem]", focusedTerm === id && "bg-primary/10")}>
-              <AuthCheck label={(required ? "[필수] " : "[선택] ") + label} checked={accepted.includes(id)} onChange={(checked) => updateTerm(id, checked)} />
+            <li key={id} className={cn("flex min-h-10 items-center justify-between gap-2 pr-2 pl-5", focusedTerm === id && "bg-primary-hover")}>
+              <AuthCheck
+                className={cn(!accepted.includes(id) && focusedTerm !== id && "text-muted-foreground")}
+                label={(required ? "[필수] " : "[선택] ") + label} checked={accepted.includes(id)} onChange={(checked) => updateTerm(id, checked)}
+              />
               <Button
                 type="button"
                 variant="ghost"
@@ -61,7 +65,12 @@ export function TermsScreen({ view, onAction }: {
       <AuthActions>
         <Button type="button" size="lg" disabled={!requiredChecked} onClick={() => onAction({ type: "accept-terms", member: view.member, terms: accepted })}>다음</Button>
       </AuthActions>
-      <AuthSheet open={detailsOpen} title={document?.label ?? "약관 상세"} fullHeight onDismiss={() => setDetailsOpen(false)}>
+      <AuthSheet
+        open={detailsOpen}
+        title={document ? (document.required ? "[필수] " : "[선택] ") + document.label : "약관 상세"}
+        description={document && view.effectiveDates?.[document.id] ? "시행일 " + view.effectiveDates[document.id] : undefined}
+        fullHeight onDismiss={() => setDetailsOpen(false)}
+      >
         <div className="min-h-0 flex-1 overflow-auto text-sm whitespace-pre-line">
           {document && view.documents?.[document.id]}
         </div>

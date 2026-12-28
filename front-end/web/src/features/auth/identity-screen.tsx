@@ -36,8 +36,11 @@ export function IdentityScreen({ subject = "member", onAction }: {
 }) {
   return (
     <div className="flex flex-col gap-9 py-5">
-      <AuthHeading>본인확인을 해주세요.</AuthHeading>
-      <ul className="flex flex-wrap justify-center gap-x-2 gap-y-7">
+      <div className="flex flex-col gap-2 text-center">
+        <AuthHeading>{subject === "guardian" ? "보호자 본인확인을 진행해주세요" : "본인확인을 진행해주세요"}</AuthHeading>
+        <p className="text-sm leading-normal text-muted-foreground">본인확인은 최초 1회에 한합니다.</p>
+      </div>
+      <ul className="flex flex-wrap justify-center gap-x-2 gap-y-5">
         {identityMethods.map(({ method, label }) => (
           <li key={method} className="w-[calc((100%-1rem)/3)] max-w-[6.25rem]">
             <button
@@ -52,7 +55,6 @@ export function IdentityScreen({ subject = "member", onAction }: {
         ))}
       </ul>
       <ul className="list-disc space-y-3 border-t border-border pt-9 pl-5 text-sm text-muted-foreground marker:text-[0.625rem]">
-        <li>본인확인은 최초 1회에 한합니다.</li>
         <li>본인확인 시 성명, 생년월일, 휴대폰번호 (카드 본인확인 제외)를 저장합니다.</li>
         <li>
           휴대폰 및 카드 본인확인이 잘 되지 않으면 본인확인기관 고객센터로 문의해주세요.

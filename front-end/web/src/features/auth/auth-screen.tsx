@@ -19,22 +19,13 @@ function titleFor(view: AuthView) {
   switch (view.screen) {
     case "login":
     case "password-login":
-    case "pin":
       return "로그인";
+    case "pin":
+      return view.mode === "login" ? "로그인" : "잠금 비밀번호 설정";
     case "recovery":
       return view.kind === "find-id" ? "아이디 찾기" : "비밀번호 찾기";
-    case "identity":
-      return view.subject === "guardian" || view.social ? "회원가입" : "회원가입 (본인확인)";
-    case "existing-account":
-      return "회원가입 (가입이력 확인)";
-    case "signup-method":
-      return "회원가입 (가입방식)";
-    case "credentials":
-      return view.member === "domestic" ? "회원가입 (ID/PW 설정)" : "회원가입 (ID/PW설정하기)";
-    case "terms":
-      return view.social ? "회원가입" : "회원가입 (약관동의)";
     case "signup-complete":
-      return (view.social ?? Boolean(view.connectedProvider)) ? "회원가입" : "회원가입 완료";
+      return "회원가입 완료";
     default:
       return "회원가입";
   }
@@ -46,11 +37,11 @@ function AuthContent({ view, onAction }: Props) {
     case "password-login": return <PasswordLogin view={view} onAction={onAction} />;
     case "pin": return <PinScreen mode={view.mode} filledSlots={view.filledSlots} onAction={onAction} />;
     case "recovery": return <RecoveryScreen view={view} onAction={onAction} />;
-    case "member-type": return <MemberTypeScreen onAction={onAction} />;
+    case "member-type": return <MemberTypeScreen selected={view.selected} onAction={onAction} />;
     case "identity": return <IdentityScreen subject={view.subject} onAction={onAction} />;
-    case "existing-account": return <ExistingAccount joinedAt={view.joinedAt} maskedId={view.maskedId} onAction={onAction} />;
+    case "existing-account": return <ExistingAccount joinedAt={view.joinedAt} maskedId={view.maskedId} provider={view.provider} onAction={onAction} />;
     case "signup-method": return <SignupMethod member={view.member} onAction={onAction} />;
-    case "credentials": return <SignupCredentials member={view.member} accountId={view.accountId} onAction={onAction} />;
+    case "credentials": return <SignupCredentials member={view.member} accountId={view.accountId} accountIdError={view.accountIdError} onAction={onAction} />;
     case "terms": return <TermsScreen view={view} onAction={onAction} />;
     case "profile": return <ProfileScreen view={view} onAction={onAction} />;
     case "guardian": return <GuardianScreen view={view} onAction={onAction} />;
@@ -64,7 +55,12 @@ export function AuthScreen({ view, onAction, title }: Props) {
   const noticeKey = notice?.id ?? notice?.message;
 
   return (
-    <AuthLayout title={title ?? titleFor(view)} onBack={() => onAction({ type: "back" })}>
+    <AuthLayout
+      title={title ?? titleFor(view)}
+      // 잠금 비밀번호 설정(가입 완료 뒤)은 뒤로 가기 대신 닫기만 있다(Figma G-3).
+      closeOnly={view.screen === "pin" && view.mode !== "login"}
+      onBack={() => onAction({ type: view.screen === "pin" && view.mode !== "login" ? "close" : "back" })}
+    >
       <AuthContent view={view} onAction={onAction} />
       {notice && (
         <AuthAlert

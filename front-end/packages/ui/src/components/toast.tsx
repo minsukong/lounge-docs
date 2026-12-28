@@ -26,13 +26,13 @@ export function Toast({ message, title, status, onDismiss, duration = 5000 }: {
       {(message || lastMessage) && (
         <div inert={!message} aria-hidden={!message} data-open={Boolean(message)}
           onAnimationEnd={event => { if (event.target === event.currentTarget && !message) setLastMessage(""); }}
-          className="fixed right-4 bottom-4 z-50 flex w-[23.875rem] max-w-[calc(100%-2rem)] items-center gap-3 rounded-2xl border bg-popover p-4 text-popover-foreground shadow-lg duration-(--motion-duration-fast) data-[open=true]:animate-in data-[open=true]:slide-in-from-bottom-2 data-[open=true]:fade-in-0 data-[open=false]:animate-out data-[open=false]:slide-out-to-bottom-2 data-[open=false]:fade-out-0">
+          className="fixed right-4 bottom-4 z-50 flex w-[23.875rem] max-w-[calc(100%-2rem)] items-center gap-3 rounded-[1.25rem] border bg-popover p-4 text-popover-foreground shadow-lg duration-(--motion-duration-fast) data-[open=true]:animate-in data-[open=true]:slide-in-from-bottom-2 data-[open=true]:fade-in-0 data-[open=false]:animate-out data-[open=false]:slide-out-to-bottom-2 data-[open=false]:fade-out-0">
           {icon && <LoungeIcon name={icon} aria-hidden className={status === "pending" ? "size-4 shrink-0 motion-safe:animate-spin" : "size-4 shrink-0"} />}
           <div className="min-w-0 flex-1 space-y-1">
-            {title && <p className="text-sm font-medium">{title}</p>}
-            <p className="text-xs leading-normal text-muted-foreground">{message || lastMessage}</p>
+            {title && <p className="text-sm leading-normal font-bold text-muted-foreground">{title}</p>}
+            <p className="text-sm leading-normal text-muted-foreground">{message || lastMessage}</p>
           </div>
-          <Button variant="ghost" size="icon-sm" aria-label="닫기" onClick={onDismiss}><LoungeIcon name="x" aria-hidden className="size-4 text-muted-foreground" /></Button>
+          <Button variant="ghost" size="icon-sm" aria-label="닫기" className="shrink-0" onClick={onDismiss}><LoungeIcon name="x" aria-hidden className="size-4 text-muted-foreground" /></Button>
         </div>
       )}
     </div>

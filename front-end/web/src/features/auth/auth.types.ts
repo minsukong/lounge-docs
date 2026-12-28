@@ -40,8 +40,8 @@ export type AuthNotice = {
   message: string;
   confirmLabel?: string;
   cancelLabel?: string;
-  onConfirmAction?: "start-social-signup" | "back-to-login";
-  closable?: boolean;
+  /** 확인 버튼을 누르면 이어서 보낼 동작. */
+  onConfirmAction?: "start-social-signup" | "back-to-login" | "signup" | "link-social" | "home";
 };
 
 export type ProfileDetails = {
@@ -55,24 +55,24 @@ export type ProfileDetails = {
 export type AuthView =
   | { screen: "login"; audience?: Audience; providers?: readonly SocialProvider[]; recent?: SocialProvider; notice?: AuthNotice }
   | { screen: "password-login"; accountId?: string; rememberId?: boolean; notice?: AuthNotice }
-  | { screen: "pin"; mode: PinMode; filledSlots?: number }
+  | { screen: "pin"; mode: PinMode; filledSlots?: number; notice?: AuthNotice }
   | { screen: "recovery"; kind: RecoveryKind; channel?: Channel; verification: VerificationView; notice?: AuthNotice }
-  | { screen: "member-type" }
+  | { screen: "member-type"; selected?: MemberType }
   | { screen: "identity"; subject?: "member" | "guardian"; social?: boolean; notice?: AuthNotice }
-  | { screen: "existing-account"; joinedAt?: string; maskedId: string }
+  | { screen: "existing-account"; joinedAt?: string; maskedId: string; provider?: SocialProvider }
   | { screen: "signup-method"; member: MemberType }
-  | { screen: "credentials"; member: MemberType; accountId?: string }
-  | { screen: "terms"; member: MemberType; social?: boolean; detail?: TermId; highlightedTerm?: TermId; accepted?: TermId[]; documents?: Partial<Record<TermId, string>> }
-  | { screen: "profile"; member: MemberType; details?: ProfileDetails; verifiedEmail?: string }
+  | { screen: "credentials"; member: MemberType; accountId?: string; accountIdError?: string }
+  | { screen: "terms"; member: MemberType; social?: boolean; detail?: TermId; highlightedTerm?: TermId; accepted?: TermId[]; documents?: Partial<Record<TermId, string>>; effectiveDates?: Partial<Record<TermId, string>> }
+  | { screen: "profile"; member: MemberType; details?: ProfileDetails; passportName?: string; email?: string; codeSent?: boolean; remainingSeconds?: number; verifiedEmail?: string; notice?: AuthNotice }
   | { screen: "guardian"; email?: string; consentOpen?: boolean; consentChecked?: boolean }
-  | { screen: "signup-complete"; social?: boolean; member: MemberType; name: string; connectedProvider?: SocialProvider };
+  | { screen: "signup-complete"; social?: boolean; member: MemberType; name: string; connectedProvider?: SocialProvider; toast?: string };
 
 export type TermId =
   | "service" | "privacy" | "third-party" | "overseas"
   | "email" | "sms" | "push" | "marketing";
 
 export type AuthAction =
-  | { type: "back" | "cancel" | "home" | "back-to-login" | "start-social-signup" | "signup" | "register-card" }
+  | { type: "back" | "close" | "cancel" | "home" | "back-to-login" | "start-social-signup" | "signup" | "register-card" | "link-social" }
   | { type: "show-recovery"; kind: RecoveryKind }
   | { type: "select-member"; member: MemberType }
   | { type: "select-password"; member?: MemberType }

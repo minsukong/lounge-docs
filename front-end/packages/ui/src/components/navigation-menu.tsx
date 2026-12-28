@@ -8,7 +8,7 @@ import { ScrollAreaHorizontal } from "./scroll-area";
 type Destination = { label: string; href: string; current?: boolean };
 type NavigationItem = Destination | { label: string; children: Destination[] };
 
-const linkStyle = "flex min-h-12 items-center whitespace-nowrap border-b-[0.1875rem] border-transparent px-4 pt-0.75 text-base leading-normal text-muted-foreground transition-colors focus-visible:bg-primary/15 focus-visible:outline-2 focus-visible:outline-ring focus-visible:-outline-offset-2";
+const linkStyle = "flex min-h-12 items-center whitespace-nowrap border-b-[0.1875rem] border-transparent px-4 pt-0.75 text-base leading-normal text-muted-foreground transition-colors focus-visible:rounded-sm focus-visible:outline-3 focus-visible:outline-(--focus-ring-color) focus-visible:-outline-offset-3";
 function Link({ item }: { item: Destination }) {
   return (
     <Primitive.Link

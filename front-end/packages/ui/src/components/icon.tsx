@@ -30,6 +30,7 @@ import {
   Fingerprint,
   Folder,
   GalleryVerticalEnd,
+  Globe,
   Heart,
   House,
   Inbox,
@@ -57,7 +58,9 @@ import {
   SquareTerminal,
   Timer,
   TriangleAlert,
+  UserCheck,
   UserRound,
+  UsersRound,
   X,
 } from "lucide-react";
 import styles from "./icon.module.css";
@@ -93,6 +96,7 @@ const lineIcons = {
   "fingerprint": Fingerprint,
   "folder": Folder,
   "gallery-vertical-end": GalleryVerticalEnd,
+  "globe": Globe,
   "heart": Heart,
   "house": House,
   "inbox": Inbox,
@@ -120,7 +124,9 @@ const lineIcons = {
   "square-terminal": SquareTerminal,
   "timer": Timer,
   "triangle-alert": TriangleAlert,
+  "user-check": UserCheck,
   "user-round": UserRound,
+  "users-round": UsersRound,
   "x": X,
 };
 

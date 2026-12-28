@@ -86,34 +86,16 @@
     "key": "5843-598",
     "story": "components-a-alert-dialog--opened",
     "width": 320,
-    "height": 205,
+    "height": 204,
     "image": true
   },
   {
     "component": "Alert Dialog",
-    "label": "작은 크기",
-    "key": "5851-4013",
-    "story": "components-a-alert-dialog--small",
-    "width": 320,
-    "height": 181,
-    "image": true
-  },
-  {
-    "component": "Alert Dialog",
-    "label": "미디어",
-    "key": "5851-4037",
-    "story": "components-a-alert-dialog--media",
-    "width": 424,
-    "height": 181,
-    "image": true
-  },
-  {
-    "component": "Alert Dialog",
-    "label": "미디어가 있는 작은 크기",
+    "label": "아이콘",
     "key": "5851-4064",
-    "story": "components-a-alert-dialog--small-with-media",
-    "width": 320,
-    "height": 235,
+    "story": "components-a-alert-dialog--media",
+    "width": 322,
+    "height": 217,
     "image": true
   },
   {
@@ -121,8 +103,26 @@
     "label": "위험 동작",
     "key": "5851-4091",
     "story": "components-a-alert-dialog--destructive",
-    "width": 320,
-    "height": 253,
+    "width": 322,
+    "height": 238,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "보조 링크",
+    "key": "7556-12893",
+    "story": "components-a-alert-dialog--with-link",
+    "width": 322,
+    "height": 212,
+    "image": true
+  },
+  {
+    "component": "Alert Dialog",
+    "label": "버튼 1개",
+    "key": "1861-670",
+    "story": "components-a-alert-dialog--single-action",
+    "width": 322,
+    "height": 239,
     "image": true
   },
   {
