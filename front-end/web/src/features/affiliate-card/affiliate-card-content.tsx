@@ -26,9 +26,11 @@ const marriottCard: MyCard = {
   ...marriott, maskedNumber: "5363 26** **** 4321", simplePay: "ready", primary: true, passes,
   backSummary: ["전세계 라운지 연 2회 무료 (본인)", "전월 이용금액 30만원 이상 시 제공", "동반인은 유료 이용"],
 };
+// 시안의 옆 카드 뒷면은 자리표시 문구입니다. 카드별 혜택 문구를 받으면 바꿉니다(TBD).
+const backPlaceholder = [1, 2, 3].map((order) => `혜택 내용 ${order}(TBD)`);
 const sideCards: [MyCard, MyCard] = [
-  { id: "diners", name: "우리카드 다이너스클럽 포인트", issuer: "woori", detail: "우리카드 · 7788", image: sampleCards.dinersPortrait, wideImage: sampleCards.diners, maskedNumber: "3600 12** **** 7788", passes: passes.slice(0, 1) },
-  { ...skypass, maskedNumber: "4364 20** **** 4321", passes: passes.slice(0, 2) },
+  { id: "diners", name: "우리카드 다이너스클럽 포인트", issuer: "woori", detail: "우리카드 · 7788", image: sampleCards.dinersPortrait, wideImage: sampleCards.diners, maskedNumber: "3600 12** **** 7788", simplePay: "ready", backSummary: backPlaceholder, passes: passes.slice(0, 2) },
+  { ...skypass, maskedNumber: "4364 20** **** 4321", simplePay: "ready", backSummary: backPlaceholder, passes: [] },
 ];
 export const myCards = (center: Partial<MyCard> = {}): MyCard[] => [sideCards[0], { ...marriottCard, ...center }, sideCards[1]];
 /** 간편결제를 다시 등록해야 하는 카드 */

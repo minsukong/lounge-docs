@@ -1,0 +1,21 @@
+/* 카드 앞뒤 뒤집기(Figma 8944:19426). Safari 15는 -webkit- 접두어가 있어야 뒷면을 숨깁니다. */
+.scene { perspective: 56.25rem; }
+.flip {
+  position: relative;
+  display: block;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+.flipped { transform: rotateY(180deg); }
+.face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.back {
+  position: absolute;
+  inset: 0;
+  transform: rotateY(180deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .flip { transition: transform 500ms ease-in-out; }
+}
