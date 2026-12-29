@@ -1,10 +1,12 @@
 """Rewrite the IA v0.8 progress block in progress.md from ia-inventory.csv and Storybook `parameters.ia`.
 
-Story 파일의 `ia: [...]`와 `ia: { pending: ... }`를 읽어 화면 ID별 Story 수를 셉니다.
+Story 파일의 `ia: [...]`, `ia: { pending: ... }`, `screenParameters(노드, 이름, ia)`를 읽어 화면 ID별 Story 수를 셉니다.
+ia 자리에는 값을 바로 쓰거나 같은 파일의 `const ia = [...]` 같은 상수 이름을 쓸 수 있습니다.
 progress.md의 `<!-- ia-progress:start -->`와 `<!-- ia-progress:end -->` 사이만 다시 씁니다.
 """
 import argparse
 import csv
+import json
 import re
 from collections import OrderedDict
 from pathlib import Path
@@ -18,8 +20,12 @@ APP = "TO-BE  FO_APPWEB"
 START, END = "<!-- ia-progress:start -->", "<!-- ia-progress:end -->"
 
 TITLE = re.compile(r'^\s*title:\s*"([^"]+)"', re.M)
-STORY_IA = re.compile(r"ia:\s*\[([^\]]*)\]")
-PENDING = re.compile(r'ia:\s*\{\s*pending:\s*"((?:[^"\\]|\\.)*)"')
+TEXT = r'"(?:[^"\\]|\\.)*"'
+VALUE = rf'(\[[^\]]*\]|\{{\s*"?pending"?:\s*{TEXT}[^}}]*\}}|[A-Za-z_]\w*)'
+STORY_IA = re.compile(rf'\bia:\s*{VALUE}|\bscreenParameters\(\s*{TEXT},\s*{TEXT},\s*{VALUE}')
+SHORTHAND = re.compile(r"[{,]\s*(ia)\s*[,}]")
+CONSTANT = re.compile(rf"\b([A-Za-z_]\w*)\s*=\s*{VALUE}\s*[,;]")
+PENDING = re.compile(rf'"?pending"?:\s*({TEXT})')
 STORY = re.compile(r"^export const \w+\s*:\s*Story\b", re.M)
 
 
@@ -49,26 +55,43 @@ def read_rows():
     return rows
 
 
+def read_ia(block, constants):
+    """block에 적힌 IA 연결을 (화면 ID 목록, 보류 이유)로 돌려줍니다. 적은 것이 없으면 (None, None)입니다."""
+    found = [m.group(1) or m.group(2) for m in STORY_IA.finditer(block)] or [m.group(1) for m in SHORTHAND.finditer(block)]
+    if not found:
+        return None, None
+    values = [constants.get(value, value) for value in found]
+    for value in values:
+        if value[0] not in "[{":
+            raise ValueError(f"ia에 쓴 상수 {value}의 값을 같은 파일에서 찾지 못했습니다.")
+        reason = PENDING.search(value) if value[0] == "{" else None
+        if reason:
+            return [], json.loads(reason.group(1))
+    return [i for value in values for i in re.findall(r'"([^"]+)"', value)], None
+
+
 def read_story_links():
     counts, pending = {}, []
     for path in sorted(STORIES.rglob("*.stories.tsx")):
         text = path.read_text(encoding="utf-8")
         title = (TITLE.search(text) or [None, path.name])[1]
-        meta_ids = []
         meta_end = text.find("export default")
-        meta = text[:meta_end] if meta_end > 0 else ""
-        for match in STORY_IA.finditer(meta):
-            meta_ids += re.findall(r'"([^"]+)"', match.group(1))
-        stories = STORY.split(text[meta_end:])[1:] if meta_end > 0 else []
-        for block in stories:
-            ids = [i for m in STORY_IA.finditer(block) for i in re.findall(r'"([^"]+)"', m.group(1))]
-            reason = PENDING.search(block)
-            if reason:
-                name = re.search(r'name:\s*"([^"]+)"', block)
-                pending.append((f"{title} / {name.group(1)}" if name else title, reason.group(1)))
-                continue
-            for screen_id in ids or meta_ids:
-                counts[screen_id] = counts.get(screen_id, 0) + 1
+        if meta_end <= 0:
+            continue
+        constants = {m.group(1): m.group(2) for m in CONSTANT.finditer(text) if m.group(2)[0] in "[{"}
+        try:
+            meta = read_ia(text[:meta_end], constants)
+            for block in STORY.split(text[meta_end:])[1:]:
+                ids, reason = read_ia(block, constants)
+                if ids is None:
+                    ids, reason = meta
+                if reason:
+                    name = re.search(r'name:\s*"([^"]+)"', block)
+                    pending.append((f"{title} / {name.group(1)}" if name else title, reason))
+                for screen_id in ids or []:
+                    counts[screen_id] = counts.get(screen_id, 0) + 1
+        except ValueError as error:
+            raise SystemExit(f"{path.relative_to(REPO)}: {error}") from error
     return counts, pending
 
 

@@ -72,18 +72,18 @@
 
 _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치지 말고 Story의 `parameters.ia`를 고친 뒤 다시 실행합니다._
 
-`TO-BE  FO_APPWEB` 원본 234행, 고유 화면 ID 220개 중 Story 연결 23개. Web view 표시 화면은 208개 중 22개입니다.
+`TO-BE  FO_APPWEB` 원본 234행, 고유 화면 ID 220개 중 Story 연결 42개. Web view 표시 화면은 208개 중 40개입니다.
 
 | 분류 | 원본 행 | 고유 화면 ID | Story 연결 |
 | --- | ---: | ---: | ---: |
 | 공통 | 19 | 15 | 1 |
 | 설정 | 5 | 5 | 0 |
-| 회원/로그인 | 24 | 24 | 22 |
-| 메인 | 8 | 4 | 0 |
-| 마이페이지 | 53 | 53 | 0 |
+| 회원/로그인 | 24 | 24 | 21 |
+| 메인 | 8 | 4 | 1 |
+| 마이페이지 | 53 | 53 | 12 |
 | 사용처 | 33 | 33 | 0 |
 | 상품 | 38 | 38 | 0 |
-| 제휴카드 | 7 | 7 | 0 |
+| 제휴카드 | 7 | 7 | 7 |
 | 회원 주문/결제 | 17 | 17 | 0 |
 | 비회원 주문/결제 | 7 | 7 | 0 |
 | 프로모션/이벤트 | 6 | 6 | 0 |
@@ -130,28 +130,28 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 
 | 행 | 화면 ID | 메뉴 경로 | 유형 | 구현 표시 | FE 상태 |
 | ---: | --- | --- | --- | --- | --- |
-| 28 | FO-MEM-A010000 | 로그인-로그인 선택 > 기본화면 | Page | Web view | Story 5 |
-| 29 | FO-MEM-A010100 | 로그인-로그인 선택 > ID/비번 로그인 | Page | Web view | Story 2 |
+| 28 | FO-MEM-A010000 | 로그인-로그인 선택 > 기본화면 | Page | Web view | Story 4 |
+| 29 | FO-MEM-A010100 | 로그인-로그인 선택 > ID/비번 로그인 | Page | Web view | Story 4 |
 | 30 | FO-MEM-A010200 | 로그인-로그인 선택 > 생체인증 로그인 | Page | Native | Native |
 | 31 | FO-MEM-A010300 | 로그인-로그인 선택 > SNS 토큰 인증 | Page | Web view | — |
 | 32 | FO-MEM-A010400 | 로그인-로그인 선택 > 잠금 비밀번호 입력 | Layer | Native | Story 1 |
 | 33 | FO-MEM-A020100 | 아이디-비번 찾기 > 아이디 찾기 > 휴대전화번호로 찾기 | Page | Web view | Story 4 |
-| 34 | FO-MEM-A020200 | 아이디-비번 찾기 > 아이디 찾기 > 이메일로 찾기 | Page | Web view | Story 3 |
+| 34 | FO-MEM-A020200 | 아이디-비번 찾기 > 아이디 찾기 > 이메일로 찾기 | Page | Web view | Story 1 |
 | 35 | FO-MEM-A020201 | 아이디-비번 찾기 > 아이디 찾기 > 이메일로 찾기 > ID 찾기 결과 | Page | Web view | Story 1 |
 | 36 | FO-MEM-A030100 | 아이디-비번 찾기 > 비밀번호 찾기 > 휴대전화번호로 찾기 | Page | Web view | Story 3 |
-| 37 | FO-MEM-A030200 | 아이디-비번 찾기 > 비밀번호 찾기 > 이메일로 찾기 | Page | Web view | Story 3 |
+| 37 | FO-MEM-A030200 | 아이디-비번 찾기 > 비밀번호 찾기 > 이메일로 찾기 | Page | Web view | — |
 | 38 | FO-MEM-A030201 | 아이디-비번 찾기 > 비밀번호 찾기 > 이메일로 찾기 > 새 비밀번호 입력 | Page | Web view | Story 2 |
 | 39 | FO-MEM-A030202 | 아이디-비번 찾기 > 비밀번호 찾기 > 이메일로 찾기 > 비밀번호 변경완료 | Page | Web view | Story 1 |
-| 40 | FO-MEM-B010000 | 회원가입-회원 유형 선택 > 기본화면 | Page | Web view | Story 2 |
-| 41 | FO-MEM-B010100 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 본인인증 요청 | External Page | Web view | Story 2 |
-| 42 | FO-MEM-B010200 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 본인인증 결과 | External Page | Web view | Story 2 |
+| 40 | FO-MEM-B010000 | 회원가입-회원 유형 선택 > 기본화면 | Page | Web view | Story 1 |
+| 41 | FO-MEM-B010100 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 본인인증 요청 | External Page | Web view | Story 3 |
+| 42 | FO-MEM-B010200 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 본인인증 결과 | External Page | Web view | Story 1 |
 | 43 | FO-MEM-B010300 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 로그인 방법 선택 | Page | Native · Web view | Story 2 |
 | 44 | FO-MEM-B010400 | 회원가입-회원 유형 선택 > 내국인, 외국인 > ID/PW 설정하기 | Page | Web view | Story 2 |
-| 45 | FO-MEM-B010500 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 약관 동의 | Page | Web view | Story 3 |
-| 46 | FO-MEM-B010501 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 약관 동의 > 약관보기 상세 | Layer | Web view | Story 3 |
-| 47 | FO-MEM-B010600 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 회원정보 추가입력 | Page | Web view | Story 3 |
-| 48 | FO-MEM-B010700 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 회원가입 완료 | Page | Web view | Story 3 |
-| 49 | FO-MEM-B010800 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 핀번호 설정 | Page | Web view | Story 2 |
+| 45 | FO-MEM-B010500 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 약관 동의 | Page | Web view | Story 1 |
+| 46 | FO-MEM-B010501 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 약관 동의 > 약관보기 상세 | Layer | Web view | Story 1 |
+| 47 | FO-MEM-B010600 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 회원정보 추가입력 | Page | Web view | Story 4 |
+| 48 | FO-MEM-B010700 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 회원가입 완료 | Page | Web view | Story 2 |
+| 49 | FO-MEM-B010800 | 회원가입-회원 유형 선택 > 내국인, 외국인 > 핀번호 설정 | Page | Web view | Story 3 |
 | 50 | FO-MEM-B020100 | 회원가입-회원 유형 선택 > 어린이 회원 > 보호자 결제 동의 | Page | Web view | Story 1 |
 | 51 | FO-MEM-B020200 | 회원가입-회원 유형 선택 > 어린이 회원 > 보호자(법정 대리인) 동의 | Layer | Web view | Story 1 |
 
@@ -159,11 +159,11 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 
 | 행 | 화면 ID | 메뉴 경로 | 유형 | 구현 표시 | FE 상태 |
 | ---: | --- | --- | --- | --- | --- |
-| 52 | FO-MAI-A010000 | 홈 > 기본화면 | Page | Native · Web view | — |
+| 52 | FO-MAI-A010000 | 홈 > 기본화면 | Page | Native · Web view | Story 6 |
 | 53 | (ID 없음) | 홈 > 팝업 | Layer | Native · Web view | — |
 | 54 | (ID 없음) | 홈 > 스플래시 | Layer | Native · Web view | — |
 | 55 | (ID 없음) | 홈 > 전체 보기 | Layer | Native · Web view | — |
-| 56 | FO-MAI-A010000 | 홈 > 회원가입 혜택 | Layer | Native · Web view | — |
+| 56 | FO-MAI-A010000 | 홈 > 회원가입 혜택 | Layer | Native · Web view | Story 6 |
 | 57 | FO-MAI-A010100 | 홈 > 개인화 서비스 안내 | Layer | Native · Web view | — |
 | 58 | FO-MAI-A010200 | 홈 > GPS 감지 안내 (공항 내) | Layer | Native · Web view | — |
 | 59 | FO-MAI-A010300 | 홈 > GPS 감지 안내 (공항 외) | Layer | Native · Web view | — |
@@ -174,26 +174,26 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 | ---: | --- | --- | --- | --- | --- |
 | 60 | FO-MYP-A000000 | 마이페이지 > 기본화면 | Page | Web view | — |
 | 61 | FO-MYP-A010100 | 마이페이지 > 내 번호 | Layer | Native · Web view | — |
-| 62 | FO-MYP-A010101 | 마이페이지 > 내 정보관리 내 정보 보기 > 간편 로그인 연결 > 생체인증 | Page | Native | Native |
-| 63 | FO-MYP-A010102 | 마이페이지 > 내 정보관리 내 정보 보기 > 간편 로그인 연결 > 간편비밀번호 | Page | Native · Web view | — |
-| 64 | FO-MYP-A010200 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원정보 변경 | Page | Web view | — |
-| 65 | FO-MYP-A010201 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원정보 변경 > 본인인증 정보 변경 | Page | Web view | — |
-| 66 | FO-MYP-A010300 | 마이페이지 > 내 정보관리 내 정보 보기 > 비밀번호 변경 | Page | Web view | — |
-| 67 | FO-MYP-A010400 | 마이페이지 > 내 정보관리 내 정보 보기 > 정보수신 설정 | Page | Web view | — |
+| 62 | FO-MYP-A010101 | 마이페이지 > 내 정보관리 내 정보 보기 > 간편 로그인 연결 > 생체인증 | Page | Native | Story 7 |
+| 63 | FO-MYP-A010102 | 마이페이지 > 내 정보관리 내 정보 보기 > 간편 로그인 연결 > 간편비밀번호 | Page | Native · Web view | Story 3 |
+| 64 | FO-MYP-A010200 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원정보 변경 | Page | Web view | Story 6 |
+| 65 | FO-MYP-A010201 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원정보 변경 > 본인인증 정보 변경 | Page | Web view | Story 1 |
+| 66 | FO-MYP-A010300 | 마이페이지 > 내 정보관리 내 정보 보기 > 비밀번호 변경 | Page | Web view | Story 4 |
+| 67 | FO-MYP-A010400 | 마이페이지 > 내 정보관리 내 정보 보기 > 정보수신 설정 | Page | Web view | Story 4 |
 | 68 | FO-MYP-A010500 | 마이페이지 > 내 정보관리 내 정보 보기 > 기업회원 설정 | Page | Web view | — |
-| 69 | FO-MYP-A010700 | 마이페이지 > 내 정보관리 내 정보 보기 > 이용약관 | Page | Web view | — |
+| 69 | FO-MYP-A010700 | 마이페이지 > 내 정보관리 내 정보 보기 > 이용약관 | Page | Web view | Story 1 |
 | 70 | FO-MYP-A010800 | 마이페이지 > 내 정보관리 내 정보 보기 > 개인정보처리방침 | Page | Web view | — |
 | 71 | FO-MYP-A011000 | 마이페이지 > 내 정보관리 내 정보 보기 > 로그아웃 | function | Web view | — |
-| 72 | FO-MYP-A011100 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원탈퇴 | Page | Web view | — |
+| 72 | FO-MYP-A011100 | 마이페이지 > 내 정보관리 내 정보 보기 > 회원탈퇴 | Page | Web view | Story 5 |
 | 73 | FO-MYP-A020100 | 마이페이지 > 이용권 > 이용권 보관함 | Swipe View | Native · Web view | — |
 | 74 | FO-MYP-A020201 | 마이페이지 > 이용권 > 사용내역 > 목록 | Page | Web view | — |
-| 75 | FO-MYP-A020202 | 마이페이지 > 이용권 > 사용내역 > 상세_카드 혜택용 | Page | Web view | — |
+| 75 | FO-MYP-A020202 | 마이페이지 > 이용권 > 사용내역 > 상세_카드 혜택용 | Page | Web view | Story 2 |
 | 76 | FO-MYP-A020203 | 마이페이지 > 이용권 > 사용내역 > 상세_구매/증정용 | Page | Web view | — |
 | 77 | FO-MYP-A020300 | 마이페이지 > 이용권 > 이용권 등록 | Page | Web view | — |
 | 78 | FO-MYP-A020301 | 마이페이지 > 이용권 > 이용권 등록 > QR/바코드 스캔 | Page | Web view | — |
 | 79 | FO-MYP-A020400 | 마이페이지 > 이용권 > 유효기간 연장 | Layer | Web view | — |
-| 80 | FO-MYP-A030100 | 마이페이지 > 내 카드 > 목록 | Page | Web view | — |
-| 81 | FO-MYP-A030200 | 마이페이지 > 내 카드 > 상세 | Page | Web view | — |
+| 80 | FO-MYP-A030100 | 마이페이지 > 내 카드 > 목록 | Page | Web view | Story 6 |
+| 81 | FO-MYP-A030200 | 마이페이지 > 내 카드 > 상세 | Page | Web view | Story 10 |
 | 82 | FO-MYP-A030201 | 마이페이지 > 내 카드 > 상세 > 이용권 발급 내역 | Layer | Web view | — |
 | 83 | FO-MYP-A040101 | 마이페이지 > 내 주문관리 주문 내역 > 주문 내역 > 주문 목록 | Page | Web view | — |
 | 84 | FO-MYP-A040102 | 마이페이지 > 내 주문관리 주문 내역 > 주문 내역 > 주문 상세 | Page | Web view | — |
@@ -207,7 +207,7 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 | 92 | FO-MYP-A050301 | 마이페이지 > 내 활동관리 활동 내역 > 1:1문의 > 목록 | Page | Web view | — |
 | 93 | FO-MYP-A050302 | 마이페이지 > 내 활동관리 활동 내역 > 1:1문의 > 상세 | Page | Web view | — |
 | 94 | FO-MYP-A050400 | 마이페이지 > 내 활동관리 활동 내역 > 참여 이벤트 | Page | Web view | — |
-| 95 | FO-MYP-A060000 | 마이페이지 > 포인트 현황 | Page | Web view | — |
+| 95 | FO-MYP-A060000 | 마이페이지 > 포인트 현황 | Page | Web view | Story 4 |
 | 96 | FO-MYP-A070000 | 마이페이지 > 등급 혜택 | Page | Web view | — |
 | 97 | FO-MYP-A080100 | 마이페이지 > 선물함 > 보낸 선물 목록 | Page | Web view | — |
 | 98 | FO-MYP-A080201 | 마이페이지 > 선물함 > 보낸 선물 목록 > 이용권 | Page | Web view | — |
@@ -311,13 +311,13 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 
 | 행 | 화면 ID | 메뉴 경로 | 유형 | 구현 표시 | FE 상태 |
 | ---: | --- | --- | --- | --- | --- |
-| 184 | FO-PLC-A010000 | 제휴카드 > 제휴카드 등록 | Page | Web view | — |
-| 185 | FO-PLC-A010100 | 제휴카드 > 제휴카드 등록 > OCR 스캔 | Page | Native · Web view | — |
-| 186 | FO-PLC-A010101 | 제휴카드 > 제휴카드 등록 > OCR 스캔 > 추가정보 입력 | Page | Native · Web view | — |
-| 187 | FO-PLC-A010200 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 | Page | Native · Web view | — |
-| 188 | FO-PLC-A010201 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 > 검색된 카드 | Page | Web view | — |
-| 189 | FO-PLC-A010202 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 > 제휴카드 등록완료 | Page | Web view | — |
-| 190 | FO-PLC-A020000 | 제휴카드 > 제휴카드 검색 | Page | Web view | — |
+| 184 | FO-PLC-A010000 | 제휴카드 > 제휴카드 등록 | Page | Web view | Story 7 |
+| 185 | FO-PLC-A010100 | 제휴카드 > 제휴카드 등록 > OCR 스캔 | Page | Native · Web view | Story 4 |
+| 186 | FO-PLC-A010101 | 제휴카드 > 제휴카드 등록 > OCR 스캔 > 추가정보 입력 | Page | Native · Web view | Story 1 |
+| 187 | FO-PLC-A010200 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 | Page | Native · Web view | Story 5 |
+| 188 | FO-PLC-A010201 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 > 검색된 카드 | Page | Web view | Story 7 |
+| 189 | FO-PLC-A010202 | 제휴카드 > 제휴카드 등록 > 카드번호 직접입력 > 제휴카드 등록완료 | Page | Web view | Story 4 |
+| 190 | FO-PLC-A020000 | 제휴카드 > 제휴카드 검색 | Page | Web view | Story 5 |
 
 ### 회원 주문/결제
 
@@ -403,21 +403,21 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 
 ### IA 대응 보류 Story
 
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이1-유형: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이2-방식: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이3-ID/PW 설정: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이4-약관동의: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이5-약관동의-약관상세: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이8-보호자본인확인: 보호자 본인확인. IA에는 내국인·외국인 본인인증(FO-MEM-B010100)만 있고 어린이 보호자 본인확인 행이 없음(GAP-MEM-002)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이9-추가정보입력: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/07 어린이 가입 / 회원가입-어린이10-가입완료: 어린이 가입 화면. IA 어린이 회원 행은 보호자 동의 2개뿐이라 대응 행 없음(GAP-MEM-003)
-- Screens/로그인·회원가입/02 SNS 로그인 후 가입 / 로그인-가입정보없음-알림: SNS 로그인 후 가입정보 없음 알림. 로그인 기본화면(FO-MEM-A010000)과 SNS 토큰 인증(FO-MEM-A010300) 중 어디에 속하는지 IA 대응 확인 필요(GAP-MEM-001)
+- Screens/로그인·회원가입/B SNS 로그인 / B-1 가입정보 없음 알림: SNS 로그인 후 알림. 로그인 기본화면(FO-MEM-A010000)과 SNS 토큰 인증(FO-MEM-A010300) 중 어디에 속하는지 IA 대응 확인 필요(GAP-MEM-001)
+- Screens/로그인·회원가입/B SNS 로그인 / B-2a 기존 계정에 SNS 연결 알림: SNS 로그인 후 알림. 로그인 기본화면(FO-MEM-A010000)과 SNS 토큰 인증(FO-MEM-A010300) 중 어디에 속하는지 IA 대응 확인 필요(GAP-MEM-001)
+- Screens/로그인·회원가입/B SNS 로그인 / B-2b SNS 연결 불가 알림: SNS 로그인 후 알림. 로그인 기본화면(FO-MEM-A010000)과 SNS 토큰 인증(FO-MEM-A010300) 중 어디에 속하는지 IA 대응 확인 필요(GAP-MEM-001)
+- Screens/마이페이지/내 정보 / J-1 앱 잠금 (OFF): 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
+- Screens/마이페이지/내 정보 / J-2 앱 잠금 (ON): 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
+- Screens/마이페이지/내 정보 / J-3 앱 잠금 OFF에서 생체ID 선택: 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
+- Screens/마이페이지/내 정보 / J-4 현재 잠금 비밀번호 입력: 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
+- Screens/마이페이지/내 정보 / J-5 잠금 비밀번호 입력: 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
+- Screens/마이페이지/내 정보 / J-6 생체인식 사용 확인: 앱 잠금 설정은 IA에 화면 ID가 없습니다(시안 J).
 
 ### 다른 TO-BE 시트
 
 | 시트 | 원본 행 | 고유 화면 ID | Story 연결 | 비고 |
 | --- | ---: | ---: | ---: | --- |
-| `TO-BE  FO_판매채널` | 18 | 18 | 0 | DEC-006 |
+| `TO-BE  FO_판매채널` | 18 | 18 | 16 | DEC-006 |
 | `TO-BE  PO-PO-K` | 28 | 28 | 0 | WBS `2.4.1.2` 비고에 따라 우리 FE 범위·실적에서 제외 |
 | `TO-BE  OO` | 14 | 13 | 0 | DEC-007 |
 | `TO-BE  OO_K` | 11 | 11 | 0 | DEC-007 |
@@ -438,6 +438,7 @@ _`python docs/workflow/scripts/ia_progress.py`로 생성합니다. 직접 고치
 
 | 날짜 | 변경 |
 |------|------|
+| 2026-12-29 | `ia_progress.py`가 `screenParameters(...)`와 `const ia = [...]`로 적은 IA 연결도 읽도록 고치고 표를 다시 생성. Story 연결 화면 ID 23개 → 42개, 판매채널 시트 0개 → 16개 |
 | 2026-12-14 | IA v0.2 기반 Phase 후보 표를 IA v0.8 화면별 FE 진행 표로 교체. Story `parameters.ia` 연결·검사 테스트·Storybook `검수/IA 진행률`·`ia_progress.py` 추가. 인프라 표는 기술 기반 섹션으로 유지 |
 | 2026-12-08 | Drive 원본 기준으로 IA 305행을 다시 대조하고 WBS 계획·비고와 lounge 공통 UI 재구성 카드를 연결 |
 | 2026-10-23 | WebView·website를 `front-end/web/` 단일 앱으로 통합(TASK-P0-WEB-INTEGRATION-001, DEC-012). 실행 기반 행과 Phase 0 구조 문서의 위치 표기를 갱신. 과거 카드·검증 기록은 원본대로 보존하고 후속 카드로 연결 |
